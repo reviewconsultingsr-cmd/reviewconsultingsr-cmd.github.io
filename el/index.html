@@ -558,6 +558,9 @@ q.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up(
     <label>Email<input name="email" type="email" required autocomplete="email"></label>
    </div>
    <label>Κινητό τηλέφωνο<input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[+0-9 \(\)\-]{8,20}" dir="ltr" placeholder="π.χ. +30 69XXXXXXXX"></label>
+   <label>Πώς μας βρήκατε;
+    <select name="source" required><option value="" disabled selected>Επιλέξτε</option><option value="Google search">Αναζήτηση στο Google</option><option value="YouTube">YouTube</option><option value="TikTok">TikTok</option><option value="Instagram">Instagram</option><option value="LinkedIn">LinkedIn</option><option value="ResearchGate">ResearchGate</option><option value="Facebook">Facebook</option><option value="A friend or colleague">Από φίλο ή συνάδελφο</option><option value="Other">Άλλο</option></select>
+   </label>
    <div class="r2">
     <label>Είδος ανασκόπησης
      <select name="review_type">
@@ -607,7 +610,7 @@ q.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up(
  if(!f) return;
  f.addEventListener('submit', function(e){
   e.preventDefault();
-  var d=new FormData(f), b=f.querySelector('button[type=submit]');
+  var d=new FormData(f), b=f.querySelector('button[type=submit]'); var src=d.get('source')||''; if(src){d.set('message','How did you find us: '+src+'\n\n'+(d.get('message')||''));}
   b.disabled=true; b.textContent=T('Sending...'); st.style.color='#1F8F82'; st.textContent='';
   var body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nPhone: '+d.get('phone')+'\nType of review: '+d.get('review_type')+'\nStage: '+d.get('stage')+'\n\n'+d.get('message');
   var mailto='mailto:info@reviewconsulting.eu?subject='+encodeURIComponent('Free assessment request from '+d.get('name'))+'&body='+encodeURIComponent(body);
