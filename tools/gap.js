@@ -42,7 +42,7 @@
   root.innerHTML = h;
   var out = el('gap-out'), btn = el('gap-go');
 
-  function yearsBetween(d) { return (Date.now() - d.getTime()) / (365.25 * 864e5); }
+  function yearsBetween(d) { return Math.max(0, (Date.now() - d.getTime()) / (365.25 * 864e5)); }
   function parseDate(s) { var m = String(s || '').match(/(\d{4})\/(\d{2})\/(\d{2})/); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
 
   function run() {
@@ -59,7 +59,7 @@
     .then(function (j) {
       R.list = [];
       if (j && j.result) R.ids.forEach(function (id) { var x = j.result[id]; if (x) R.list.push({ id: id, title: x.title, journal: x.source, date: x.pubdate, sort: parseDate(x.sortpubdate) }); });
-      var dates = R.list.map(function (x) { return x.sort; }).filter(Boolean).sort(function (a, b) { return b - a; });
+      var now = new Date(); var dates = R.list.map(function (x) { return x.sort && x.sort > now ? now : x.sort; }).filter(Boolean).sort(function (a, b) { return b - a; });
       R.latest = dates[0] || null;
       if (!R.latest) return null;
       var d = R.latest, ds = d.getFullYear() + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + '/' + ('0' + d.getDate()).slice(-2);
@@ -87,6 +87,7 @@
     var v = verdict(R), V = T.V[v], o = '';
     var nf = (R.err.phrasesnotfound || []).concat(R.err.fieldsnotfound || []);
     if (nf.length) o += '<p class="gap-warn">' + esc(T.notFound) + ' ' + nf.map(function (x) { return '<code>' + esc(x) + '</code>'; }).join(', ') + '</p>';
+    if (R.sr > 50) o += '<p class="gap-warn">' + esc(fill(T.crowded, { sr: fmt(R.sr) })) + '</p>';
     o += '<div class="gap-v gap-' + v + '"><strong>' + esc(V[0]) + '</strong><p>' + esc(fill(V[1], { sr: fmt(R.sr), yrs: R.yrs !== undefined ? R.yrs.toLocaleString(document.documentElement.lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 }) : '', n: fmt(R.newN || 0), all: fmt(R.all),
       what: R.useRct ? T.rcts : T.studies })) + '</p></div>';
     o += '<div class="gap-stats">' +
