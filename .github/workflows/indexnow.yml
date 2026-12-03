@@ -1,0 +1,71 @@
+name: IndexNow ping
+
+# Tells Bing, Yandex and other IndexNow engines about changed pages
+# after every commit to main. Run it by hand to submit the whole sitemap.
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml', 'llms.txt']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Submit every URL in sitemap.xml'
+        type: boolean
+        default: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        if: github.event_name == 'push'
+        run: sleep 90
+      - name: Send changed URLs to IndexNow
+        env:
+          ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.all }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request
+          HOST = 'reviewconsulting.eu'
+          KEY = '4817c487d82cd45d28b8a905c0a15a3a'
+          BASE = 'https://' + HOST
+          skip = {'googlef97df7e1618335ff.html', 'yandex_56a53e584dfac41d.html'}
+          urls = []
+          if os.environ.get('ALL') == 'true':
+              sm = open('sitemap.xml', encoding='utf-8').read()
+              urls = re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', sm)
+              urls.append(BASE + '/llms.txt')
+          else:
+              out = subprocess.run(['git', 'diff', '--name-only', '--diff-filter=AM', 'HEAD~1', 'HEAD'],
+                                   capture_output=True, text=True).stdout.split()
+              for p in out:
+                  if p in skip or p.startswith('.github/'):
+                      continue
+                  if p.endswith('index.html'):
+                      urls.append(BASE + '/' + p[:-len('index.html')])
+                  elif p.endswith('.html'):
+                      urls.append(BASE + '/' + p[:-len('.html')])
+                  elif p in ('sitemap.xml', 'llms.txt'):
+                      urls.append(BASE + '/' + p)
+          urls = sorted(set(u for u in urls if u.startswith(BASE)))[:10000]
+          if not urls:
+              print('Nothing to submit.')
+              raise SystemExit(0)
+          body = json.dumps({'host': HOST, 'key': KEY,
+                             'keyLocation': BASE + '/' + KEY + '.txt',
+                             'urlList': urls}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body,
+                                       headers={'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              r = urllib.request.urlopen(req, timeout=30)
+              print('IndexNow status', r.status, 'for', len(urls), 'URLs')
+          except urllib.error.HTTPError as e:
+              print('IndexNow error', e.code, e.read()[:300])
+              raise SystemExit(1)
+          for u in urls:
+              print(u)
+          PY
