@@ -44,6 +44,7 @@
 ## Free tools
 
 - [Search String Doctor](https://reviewconsulting.eu/tools/search-string-doctor/): free PubMed search checker. Explains syntax errors in plain language, gives a cleaned-up search, live PubMed counts per concept block and a dated search log (CSV). Also in Greek, Spanish, French, Turkish and Arabic.
+- [PRISMA Consistency Check](https://reviewconsulting.eu/tools/prisma-consistency-check/): free tool that checks the arithmetic of a PRISMA 2020 flow diagram (every box, exclusion reasons, studies vs reports) and compares it with the abstract. Runs in the browser; also in Greek, Spanish, French, Turkish and Arabic.
 
 ## Author
 

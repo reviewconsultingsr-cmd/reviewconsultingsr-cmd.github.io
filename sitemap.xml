@@ -1206,4 +1206,82 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tools/prisma-consistency-check/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/verificar-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/prisma-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/elegchos-prisma/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/verificar-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/prisma-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/es/verificar-prisma/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/verificar-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/prisma-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/verifier-prisma/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/verificar-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/prisma-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tr/prisma-kontrolu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/verificar-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/prisma-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/fahs-prisma/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/verificar-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/prisma-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-prisma/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/prisma-consistency-check/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
