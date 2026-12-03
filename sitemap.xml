@@ -1284,4 +1284,82 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tools/review-gap-finder/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/yparchei-anaskopisi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/existe-revision/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/revue-existe-deja/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/derleme-var-mi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/hal-tujad-murajaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/yparchei-anaskopisi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/yparchei-anaskopisi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/existe-revision/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/revue-existe-deja/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/derleme-var-mi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/hal-tujad-murajaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/es/existe-revision/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/yparchei-anaskopisi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/existe-revision/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/revue-existe-deja/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/derleme-var-mi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/hal-tujad-murajaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/revue-existe-deja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/yparchei-anaskopisi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/existe-revision/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/revue-existe-deja/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/derleme-var-mi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/hal-tujad-murajaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tr/derleme-var-mi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/yparchei-anaskopisi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/existe-revision/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/revue-existe-deja/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/derleme-var-mi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/hal-tujad-murajaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/hal-tujad-murajaa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/yparchei-anaskopisi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/existe-revision/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/revue-existe-deja/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/derleme-var-mi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/hal-tujad-murajaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/review-gap-finder/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
