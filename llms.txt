@@ -48,6 +48,7 @@
 - [Search String Doctor](https://reviewconsulting.eu/tools/search-string-doctor/): free PubMed search checker. Explains syntax errors in plain language, gives a cleaned-up search, live PubMed counts per concept block and a dated search log (CSV). Also in Greek, Spanish, French, Turkish and Arabic.
 - [PRISMA Consistency Check](https://reviewconsulting.eu/tools/prisma-consistency-check/): free tool that checks the arithmetic of a PRISMA 2020 flow diagram (every box, exclusion reasons, studies vs reports) and compares it with the abstract. Runs in the browser; also in Greek, Spanish, French, Turkish and Arabic.
 - [Review Gap Finder](https://reviewconsulting.eu/tools/review-gap-finder/): free tool that checks PubMed for existing systematic reviews and meta-analyses on a topic, how recent they are and how many new trials appeared since, and signals open topic, update opportunity or recently covered. Also in Greek, Spanish, French, Turkish and Arabic.
+- [Grey Literature Finder](https://reviewconsulting.eu/tools/grey-literature-finder/): free grey literature search by field (medicine, nursing, psychology, education, social sciences). Searches ClinicalTrials.gov, ERIC, DataCite and Crossref automatically, gives one-click searches for WHO ICTRP, ISRCTN, medRxiv, PsyArXiv, SSRN, OATD, BASE, CORE and others, and builds a dated search log for PRISMA-S. Also in Greek, Spanish, French, Turkish and Arabic.
 
 ## Author
 
