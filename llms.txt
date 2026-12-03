@@ -39,4 +39,4 @@
 
 ## Free templates
 
-- [Free systematic review templates](https://reviewconsulting.eu/templates/): PRISMA 2020 flow diagram (PowerPoint), protocol template for PROSPERO (Word), search strategy template (Word), data extraction form (Excel), pre-submission checklist (Word).
+- [Free systematic review templates](https://reviewconsulting.eu/templates/): search strategy template (Word), data extraction form (Excel), pre-submission checklist (Word).
