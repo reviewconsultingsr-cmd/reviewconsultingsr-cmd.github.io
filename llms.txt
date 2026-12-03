@@ -41,6 +41,10 @@
 
 - [Free systematic review templates](https://reviewconsulting.eu/templates/): search strategy template (Word), data extraction form (Excel), pre-submission checklist (Word).
 
+## Free tools
+
+- [Search String Doctor](https://reviewconsulting.eu/tools/search-string-doctor/): free PubMed search checker. Explains syntax errors in plain language, gives a cleaned-up search, live PubMed counts per concept block and a dated search log (CSV). Also in Greek, Spanish, French, Turkish and Arabic.
+
 ## Author
 
 - [About Dr. Stylianos Sergios Chatziioannou](https://reviewconsulting.eu/about/): MD, MBA, 2 MSc, PhD candidate; medical doctor, peer reviewer and systematic review methodologist. ORCID 0009-0008-6394-1891.

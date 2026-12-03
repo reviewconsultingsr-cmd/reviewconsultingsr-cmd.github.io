@@ -1128,4 +1128,82 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tools/search-string-doctor/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-anazitisis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/revisar-busqueda-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-recherche-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-bahth-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/elegchos-anazitisis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-anazitisis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/revisar-busqueda-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-recherche-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-bahth-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/es/revisar-busqueda-pubmed/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-anazitisis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/revisar-busqueda-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-recherche-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-bahth-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/verifier-recherche-pubmed/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-anazitisis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/revisar-busqueda-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-recherche-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-bahth-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-anazitisis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/revisar-busqueda-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-recherche-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-bahth-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/fahs-bahth-pubmed/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/elegchos-anazitisis/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/revisar-busqueda-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/verifier-recherche-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/pubmed-arama-kontrolu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/fahs-bahth-pubmed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/search-string-doctor/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
