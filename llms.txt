@@ -40,3 +40,7 @@
 ## Free templates
 
 - [Free systematic review templates](https://reviewconsulting.eu/templates/): search strategy template (Word), data extraction form (Excel), pre-submission checklist (Word).
+
+## Author
+
+- [About Dr. Stylianos Sergios Chatziioannou](https://reviewconsulting.eu/about/): MD, MBA, 2 MSc, PhD candidate; medical doctor, peer reviewer and systematic review methodologist. ORCID 0009-0008-6394-1891.
