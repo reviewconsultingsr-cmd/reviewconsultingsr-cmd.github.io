@@ -100,10 +100,11 @@
       '<label class="gl-max">' + esc(T.dl.max) + ' <select id="gl-max"><option>100</option><option selected>250</option><option>500</option><option>1000</option></select></label>' +
       '<div class="gl-bar"><button class="btn" type="button" data-fmt="ris">RIS</button><button class="btn ghost" type="button" data-fmt="xml">EndNote XML</button>' +
       '<button class="btn ghost" type="button" data-fmt="html">' + esc(T.dl.html) + '</button><button class="btn ghost" type="button" data-fmt="csv">CSV</button></div>' +
-      '<p class="gl-d" id="gl-dlmsg" aria-live="polite"></p><p class="gl-d">' + esc(T.dl.hint) + '</p></div>';
+      '<p class="gl-d" id="gl-dlmsg" aria-live="polite"></p><p class="gl-d">' + esc(T.dl.hint) + '</p>' +
+      '<p class="gl-warn"><strong>' + esc(T.dl.manualT) + '</strong> ' + esc(T.dl.manual) + ' ' + links.filter(function (s) { return s.kind !== 'none'; }).map(function (s) { return esc(s.name); }).join(', ') + '.</p></div>';
     o += '<h3>' + esc(T.linkT) + '</h3><p class="gl-d">' + esc(T.linkD) + '</p><table class="gl-t"><thead><tr><th>' + esc(T.cols[0]) + '</th><th></th><th>' + esc(T.cols[1]) + '</th></tr></thead><tbody>';
     links.forEach(function (s, i) {
-      o += '<tr><td><strong>' + esc(s.name) + '</strong>' + (s.note ? '<small>' + esc(T.notes[s.note]) + '</small>' : '') + '</td><td><a class="btn ghost gl-open" target="_blank" rel="noopener" href="' + esc(s.u(B.q, B.w)) + '">' + esc(T.open) + '</a></td>' +
+      o += '<tr><td><strong>' + esc(s.name) + '</strong>' + (s.note ? '<small>' + esc(T.notes[s.note]) + '</small>' : '') + (s.kind !== 'none' ? '<small class="gl-own">' + esc(T.dl.row) + '</small>' : '') + '</td><td><a class="btn ghost gl-open" target="_blank" rel="noopener" href="' + esc(s.u(B.q, B.w)) + '">' + esc(T.open) + '</a></td>' +
         '<td>' + (s.kind === 'none' ? '' : '<input class="gl-in" data-k="' + s.kind + '" data-name="' + esc(s.name) + '" inputmode="numeric" placeholder="' + esc(T.found) + '">') + '</td></tr>';
     });
     o += '</tbody></table><div id="gl-sum"></div><p class="gl-note">' + esc(T.note) + '</p>';
