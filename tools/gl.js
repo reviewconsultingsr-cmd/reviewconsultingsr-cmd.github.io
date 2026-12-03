@@ -95,7 +95,13 @@
     state = { B: B, field: field, date: today(), rows: {} };
     var o = '<p class="gl-d">' + esc(T.queryUsed) + ' <code dir="ltr">' + esc(B.q) + '</code></p><h3>' + esc(T.autoT) + '</h3><div class="gl-cards">';
     autos.forEach(function (s) { o += '<div class="gl-card" id="gl-a-' + s.id + '"><div class="gl-head"><strong>' + esc(s.name) + '</strong><span class="gl-n">' + esc(T.searching) + '</span></div><ol></ol></div>'; });
-    o += '</div><h3>' + esc(T.linkT) + '</h3><p class="gl-d">' + esc(T.linkD) + '</p><table class="gl-t"><thead><tr><th>' + esc(T.cols[0]) + '</th><th></th><th>' + esc(T.cols[1]) + '</th></tr></thead><tbody>';
+    o += '</div><div class="gl-dl"><h3>' + esc(T.dl.t) + '</h3><p class="gl-d">' + esc(T.dl.d) + '</p><div class="gl-srcs">' +
+      autos.map(function (s) { return '<label><input type="checkbox" class="gl-src" value="' + s.id + '" checked> ' + esc(s.name) + '</label>'; }).join('') + '</div>' +
+      '<label class="gl-max">' + esc(T.dl.max) + ' <select id="gl-max"><option>100</option><option selected>250</option><option>500</option><option>1000</option></select></label>' +
+      '<div class="gl-bar"><button class="btn" type="button" data-fmt="ris">RIS</button><button class="btn ghost" type="button" data-fmt="xml">EndNote XML</button>' +
+      '<button class="btn ghost" type="button" data-fmt="html">' + esc(T.dl.html) + '</button><button class="btn ghost" type="button" data-fmt="csv">CSV</button></div>' +
+      '<p class="gl-d" id="gl-dlmsg" aria-live="polite"></p><p class="gl-d">' + esc(T.dl.hint) + '</p></div>';
+    o += '<h3>' + esc(T.linkT) + '</h3><p class="gl-d">' + esc(T.linkD) + '</p><table class="gl-t"><thead><tr><th>' + esc(T.cols[0]) + '</th><th></th><th>' + esc(T.cols[1]) + '</th></tr></thead><tbody>';
     links.forEach(function (s, i) {
       o += '<tr><td><strong>' + esc(s.name) + '</strong>' + (s.note ? '<small>' + esc(T.notes[s.note]) + '</small>' : '') + '</td><td><a class="btn ghost gl-open" target="_blank" rel="noopener" href="' + esc(s.u(B.q, B.w)) + '">' + esc(T.open) + '</a></td>' +
         '<td>' + (s.kind === 'none' ? '' : '<input class="gl-in" data-k="' + s.kind + '" data-name="' + esc(s.name) + '" inputmode="numeric" placeholder="' + esc(T.found) + '">') + '</td></tr>';
@@ -117,6 +123,135 @@
       });
     })).then(function () { btn.disabled = false; btn.textContent = T.go; summary(); });
   }
+
+
+  // ---------- record export ----------
+  var cache = {};
+  function strip(x) { return String(x || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function crType(t) { return t === 'dissertation' ? 'thesis' : t === 'report' ? 'report' : t === 'proceedings-article' ? 'conf' : t === 'posted-content' ? 'preprint' : 'other'; }
+  function dcType(t) { t = String(t || '').toLowerCase(); return t === 'dissertation' ? 'thesis' : t === 'report' ? 'report' : t === 'conferencepaper' ? 'conf' : t === 'preprint' ? 'preprint' : 'other'; }
+  function ericType(a) { a = (a || []).join(' '); return /Dissertation/.test(a) ? 'thesis' : /Meeting/.test(a) ? 'conf' : /Reports/.test(a) ? 'report' : 'other'; }
+  function fetchSource(id, max) {
+    var B = state.B, s = AUTO.filter(function (x) { return x.id === id; })[0];
+    if (id === 'ctg') {
+      var recs = [], token = null;
+      var page = function () {
+        var u = 'https://clinicaltrials.gov/api/v2/studies?query.term=' + E(B.q) + '&pageSize=' + Math.min(max - recs.length, 1000) +
+          '&fields=NCTId,BriefTitle,OfficialTitle,OverallStatus,StartDate,BriefSummary,LeadSponsorName,StudyType' + (token ? '&pageToken=' + E(token) : '');
+        return getJSON(u).then(function (j) {
+          (j.studies || []).forEach(function (x) {
+            var m = x.protocolSection || {}, id = (m.identificationModule || {}).nctId, st = m.statusModule || {}, sp = ((m.sponsorCollaboratorsModule || {}).leadSponsor || {}).name;
+            recs.push({ src: s.name, type: 'trial', title: (m.identificationModule || {}).briefTitle || (m.identificationModule || {}).officialTitle, authors: sp ? [sp] : [],
+              year: ((st.startDateStruct || {}).date || '').slice(0, 4), abstract: (m.descriptionModule || {}).briefSummary, id: id, url: 'https://clinicaltrials.gov/study/' + id,
+              note: [id, st.overallStatus, (m.designModule || {}).studyType].filter(Boolean).join('; ') });
+          });
+          token = j.nextPageToken;
+          return token && recs.length < max ? page() : recs;
+        });
+      };
+      return page();
+    }
+    if (id === 'eric') return getJSON('https://api.ies.ed.gov/eric/?search=' + E('(' + B.q + ') AND (publicationtype:"Dissertations/Theses" OR publicationtype:"Reports - Research" OR publicationtype:"Reports - Evaluative" OR publicationtype:"Reports - Descriptive" OR publicationtype:"Speeches/Meeting Papers")') +
+      '&rows=' + Math.min(max, 2000) + '&format=json&fields=id,title,author,publicationdateyear,publicationtype,description,source,url').then(function (j) {
+      return ((j.response || {}).docs || []).map(function (x) { return { src: s.name, type: ericType(x.publicationtype), title: x.title, authors: x.author || [], year: x.publicationdateyear, abstract: x.description,
+        id: x.id, url: 'https://eric.ed.gov/?id=' + x.id, journal: x.source, note: [x.id].concat(x.publicationtype || []).join('; ') }; });
+    });
+    if (id === 'dc') return getJSON('https://api.datacite.org/dois?query=' + E(B.q) + '&resource-type-id=dissertation,report,preprint,conference-paper&page%5Bsize%5D=' + Math.min(max, 1000)).then(function (j) {
+      return (j.data || []).map(function (x) { var a = x.attributes || {}, ab = (a.descriptions || []).filter(function (d) { return d.descriptionType === 'Abstract'; })[0];
+        return { src: s.name, type: dcType((a.types || {}).resourceTypeGeneral), title: ((a.titles || [])[0] || {}).title, authors: (a.creators || []).map(function (c) { return c.name; }),
+          year: a.publicationYear, abstract: ab && ab.description, doi: a.doi, url: 'https://doi.org/' + a.doi, journal: a.publisher && (a.publisher.name || a.publisher), note: (a.types || {}).resourceTypeGeneral }; });
+    });
+    return getJSON('https://api.crossref.org/works?query.bibliographic=' + E(B.all) + '&filter=type:' + s.type + '&rows=' + Math.min(max, 1000) + '&select=DOI,title,author,issued,abstract,type,container-title,publisher').then(function (j) {
+      return ((j.message || {}).items || []).map(function (x) { return { src: s.name, type: crType(x.type), title: (x.title || [])[0], year: ((((x.issued || {})['date-parts'] || [[]])[0]) || [])[0],
+        authors: (x.author || []).map(function (a) { return a.family ? a.family + (a.given ? ', ' + a.given : '') : a.name; }).filter(Boolean), abstract: strip(x.abstract), doi: x.DOI, url: 'https://doi.org/' + x.DOI,
+        journal: (x['container-title'] || [])[0] || x.publisher, note: x.type }; });
+    });
+  }
+  function collect() {
+    var ids = Array.prototype.map.call(document.querySelectorAll('.gl-src:checked'), function (c) { return c.value; }), max = +el('gl-max').value;
+    var key = state.B.q + '|' + ids.join(',') + '|' + max;
+    if (cache[key]) return Promise.resolve(cache[key]);
+    var all = [], fails = [];
+    return Promise.all(ids.map(function (id) { return fetchSource(id, max).then(function (r) { all = all.concat(r); }, function () { fails.push(AUTO.filter(function (x) { return x.id === id; })[0].name); }); }))
+      .then(function () {
+        var seen = {}, out = [], dup = 0;
+        all.forEach(function (r) {
+          r.title = strip(r.title); r.abstract = strip(r.abstract);
+          var k = r.doi ? 'doi:' + String(r.doi).toLowerCase() : r.id ? 'id:' + r.id : 't:' + r.title.toLowerCase().replace(/[^a-z0-9]+/g, '');
+          if (!r.title || seen[k]) { if (r.title) dup++; return; } seen[k] = 1; out.push(r);
+        });
+        return (cache[key] = { recs: out, dup: dup, fails: fails });
+      });
+  }
+  var RIS = { trial: 'GEN', thesis: 'THES', report: 'RPRT', conf: 'CPAPER', preprint: 'UNPB', other: 'GEN' };
+  var ENX = { trial: ['Generic', 13], thesis: ['Thesis', 32], report: ['Report', 27], conf: ['Conference Paper', 47], preprint: ['Unpublished Work', 34], other: ['Generic', 13] };
+  function xe(x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, ''); }
+  function toRIS(R) {
+    return R.map(function (r) {
+      var L = ['TY  - ' + RIS[r.type], 'TI  - ' + r.title];
+      r.authors.forEach(function (a) { L.push('AU  - ' + a); });
+      if (r.year) L.push('PY  - ' + r.year); if (r.abstract) L.push('AB  - ' + r.abstract); if (r.journal) L.push('T2  - ' + r.journal);
+      if (r.doi) L.push('DO  - ' + r.doi); L.push('UR  - ' + r.url); L.push('DB  - ' + r.src); if (r.note) L.push('N1  - ' + r.note);
+      L.push('ER  - '); return L.join('\r\n');
+    }).join('\r\n\r\n') + '\r\n';
+  }
+  function toXML(R) {
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<xml><records>\n' + R.map(function (r) {
+      var t = ENX[r.type];
+      return '<record><database name="' + xe(r.src) + '">' + xe(r.src) + '</database><ref-type name="' + t[0] + '">' + t[1] + '</ref-type>' +
+        '<contributors><authors>' + r.authors.map(function (a) { return '<author>' + xe(a) + '</author>'; }).join('') + '</authors></contributors>' +
+        '<titles><title>' + xe(r.title) + '</title>' + (r.journal ? '<secondary-title>' + xe(r.journal) + '</secondary-title>' : '') + '</titles>' +
+        (r.year ? '<dates><year>' + xe(r.year) + '</year></dates>' : '') + (r.abstract ? '<abstract>' + xe(r.abstract) + '</abstract>' : '') +
+        (r.doi ? '<electronic-resource-num>' + xe(r.doi) + '</electronic-resource-num>' : '') + '<urls><related-urls><url>' + xe(r.url) + '</url></related-urls></urls>' +
+        (r.note ? '<notes>' + xe(r.note) + '</notes>' : '') + '<remote-database-name>' + xe(r.src) + '</remote-database-name></record>';
+    }).join('\n') + '\n</records></xml>\n';
+  }
+  function toCSV(R) {
+    var rows = [['Title', 'Authors', 'Year', 'Type', 'Source', 'DOI', 'URL', 'Abstract', 'Notes']].concat(R.map(function (r) { return [r.title, r.authors.join('; '), r.year, r.type, r.src, r.doi || '', r.url, r.abstract || '', r.note || '']; }));
+    return '\uFEFF' + rows.map(function (r) { return r.map(function (c) { return '"' + String(c == null ? '' : c).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n');
+  }
+  function toHTML(R) {
+    var S = T.sheet, lang = document.documentElement.lang || 'en', dir = document.documentElement.dir || 'ltr';
+    var rows = R.map(function (r, i) {
+      return '<tr data-i="' + i + '"><td class="n">' + (i + 1) + '</td><td><a href="' + xe(r.url) + '" target="_blank" rel="noopener">' + xe(r.title) + '</a><div class="m">' +
+        xe([r.authors.slice(0, 6).join('; ') + (r.authors.length > 6 ? ' et al.' : ''), r.year, r.journal, r.src, r.doi ? 'doi:' + r.doi : ''].filter(Boolean).join(' · ')) + '</div>' +
+        (r.abstract ? '<details><summary>' + xe(S.abs) + '</summary><p>' + xe(r.abstract) + '</p></details>' : '') + '</td><td class="d">' +
+        ['i', 'm', 'e'].map(function (v) { return '<label><input type="radio" name="d' + i + '" value="' + v + '"> ' + xe(S[v]) + '</label>'; }).join('') + '</td><td><input class="nt" placeholder="' + xe(S.note) + '"></td></tr>';
+    }).join('\n');
+    var data = JSON.stringify(R.map(function (r) { return [r.title, r.authors.join('; '), r.year, r.src, r.doi || '', r.url]; })).replace(/</g, '\\u003c');
+    return '<!DOCTYPE html><html lang="' + lang + '" dir="' + dir + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + xe(S.title) + '</title><style>' +
+      'body{font:15px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#0E2038;margin:0;padding:24px;background:#F5F7FA}h1{font-size:22px;margin:0 0 6px}.top{position:sticky;top:0;background:#F5F7FA;padding:10px 0;z-index:2}' +
+      'table{width:100%;border-collapse:collapse;background:#fff}td,th{border-bottom:1px solid #D6DDE6;padding:10px 8px;vertical-align:top;text-align:start}.n{color:#4E5D71;width:36px}.m{color:#4E5D71;font-size:13px;margin-top:3px}' +
+      '.d label{display:block;white-space:nowrap}.nt{width:100%;min-width:140px;padding:6px;border:1px solid #B9C4D2;border-radius:4px}tr.i{background:#E3F3F1}tr.e{background:#FBE9E7;opacity:.75}tr.m{background:#FFF4DB}' +
+      'button{background:#0E2038;color:#fff;border:0;border-radius:4px;padding:10px 16px;font:inherit;cursor:pointer}.c{margin:0 12px;font-weight:600}a{color:#14548F}details{margin-top:4px}summary{cursor:pointer;color:#1C7A70}.f{color:#4E5D71;font-size:13px;margin-top:18px}</style></head><body>' +
+      '<h1>' + xe(S.title) + '</h1><div class="m">' + xe(S.search) + ': <code>' + xe(state.B.q) + '</code> · ' + xe(state.date) + ' · ' + R.length + ' ' + xe(S.records) + '</div>' +
+      '<div class="top"><span class="c" id="ci">0</span>' + xe(S.i) + '<span class="c" id="cm">0</span>' + xe(S.m) + '<span class="c" id="ce">0</span>' + xe(S.e) + ' <button id="dl">' + xe(S.dl) + '</button></div>' +
+      '<table><thead><tr><th>#</th><th>' + xe(S.rec) + '</th><th>' + xe(S.dec) + '</th><th>' + xe(S.note) + '</th></tr></thead><tbody>' + rows + '</tbody></table>' +
+      '<p class="f">' + xe(S.foot) + ' https://reviewconsulting.eu</p><script>var D=' + data + ',K="rc_screen_' + Date.now() + '";' +
+      'function cnt(){var c={i:0,m:0,e:0};document.querySelectorAll("tbody tr").forEach(function(t){var v=t.querySelector("input:checked");t.className=v?v.value:"";if(v)c[v.value]++;});["i","m","e"].forEach(function(k){document.getElementById("c"+k).textContent=c[k];});}' +
+      'document.addEventListener("change",cnt);document.getElementById("dl").onclick=function(){var L=[["#","Title","Authors","Year","Source","DOI","URL","Decision","Note"]];' +
+      'document.querySelectorAll("tbody tr").forEach(function(t){var i=+t.dataset.i,v=t.querySelector("input:checked"),d=D[i];L.push([i+1].concat(d).concat([v?{i:"include",m:"maybe",e:"exclude"}[v.value]:"",t.querySelector(".nt").value]));});' +
+      'var csv="\\ufeff"+L.map(function(r){return r.map(function(c){return "\\""+String(c).replace(/"/g,"\\"\\"")+"\\"";}).join(",");}).join("\\r\\n");' +
+      'var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="screening-decisions.csv";document.body.appendChild(a);a.click();};</' + 'script></body></html>';
+  }
+  function save(text, name, type) {
+    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: type })); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+  }
+  function exportAs(fmt, b) {
+    if (!state) return; var msg = el('gl-dlmsg'), old = b.textContent;
+    if (!document.querySelector('.gl-src:checked')) { msg.textContent = T.dl.pick; return; }
+    b.disabled = true; b.textContent = T.dl.working; msg.textContent = T.dl.working;
+    collect().then(function (res) {
+      var R = res.recs, stamp = state.date, base = 'grey-literature-' + stamp;
+      if (fmt === 'ris') save(toRIS(R), base + '.ris', 'application/x-research-info-systems');
+      else if (fmt === 'xml') save(toXML(R), base + '.xml', 'application/xml');
+      else if (fmt === 'html') save(toHTML(R), base + '-screening.html', 'text/html');
+      else save(toCSV(R), base + '.csv', 'text/csv;charset=utf-8');
+      msg.textContent = T.dl.done.replace('{n}', fmt0(R.length)).replace('{d}', fmt0(res.dup)) + (res.fails.length ? ' ' + T.dl.failed + ' ' + res.fails.join(', ') : '');
+    }).catch(function () { msg.textContent = T.failed; }).then(function () { b.disabled = false; b.textContent = old; });
+  }
+  function fmt0(n) { return fmt(n); }
 
   function summary() {
     if (!state) return;
@@ -142,6 +277,7 @@
   root.addEventListener('input', function (e) { if (e.target.classList.contains('gl-in')) summary(); });
   root.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) return;
+    if (b.getAttribute('data-fmt')) { exportAs(b.getAttribute('data-fmt'), b); return; }
     var all = function () { return [T.logCols].concat(state.log || []); };
     if (b.id === 'gl-ex') { EX.forEach(function (v, i) { el('gl-c' + i).value = v; }); el('gl-field').value = 'med'; run(); }
     else if (b.id === 'gl-clr') { [0, 1, 2].forEach(function (i) { el('gl-c' + i).value = ''; }); out.innerHTML = ''; state = null; }
