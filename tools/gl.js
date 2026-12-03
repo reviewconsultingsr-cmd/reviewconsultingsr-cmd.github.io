@@ -44,8 +44,10 @@
   var CRM = 'info@reviewconsulting.eu', crQ = Promise.resolve();
   function getJSON(u) {
     if (/api\.crossref\.org/.test(u) && u.indexOf('mailto=') < 0) {
-      var p = crQ.then(function () { return fetchJSON(u + '&mailto=' + encodeURIComponent(CRM)); });
-      crQ = p.then(function () {}, function () {}); return p;
+      var cu = u + '&mailto=' + encodeURIComponent(CRM), wait = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+      var p = crQ.then(function () { return fetchJSON(cu).catch(function () { return wait(2000).then(function () { return fetchJSON(cu); }); }); });
+      var gap = function () { return wait(1100); };
+      crQ = p.then(gap, gap); return p;
     }
     return fetchJSON(u);
   }
