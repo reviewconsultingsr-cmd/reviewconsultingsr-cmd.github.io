@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Before our call | Review Consulting</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E2038;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--glow:#40C4B4;--white:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--mist);color:var(--ink);font:400 17px/1.5 Commissioner,system-ui,sans-serif}
+header{background:var(--ink);color:var(--white);padding:14px 20px;display:flex;align-items:center;gap:12px}
+header a{color:var(--white);text-decoration:none;font-weight:600;display:flex;align-items:center;gap:10px}
+header svg{width:30px;height:30px}
+.bar{height:5px;background:#1d3354}
+.bar i{display:block;height:100%;width:0;background:var(--glow);transition:width .3s ease}
+main{max-width:640px;margin:0 auto;padding:28px 20px 60px}
+.meta{display:flex;justify-content:space-between;color:var(--slate);font-size:14px;margin-bottom:10px}
+h1,h2{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.25;margin:0 0 8px}
+h1{font-size:30px}
+h2{font-size:24px}
+.hint{color:var(--slate);margin:0 0 20px;font-size:15px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--white);border:1.5px solid var(--rule);border-radius:10px;padding:13px 16px;font:inherit;color:inherit;cursor:pointer}
+.opt:hover{border-color:var(--teal)}
+.opt:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.opt .k{flex:none;width:26px;height:26px;border-radius:6px;border:1.5px solid var(--rule);display:grid;place-items:center;font-size:13px;color:var(--slate)}
+.opt[aria-pressed=true]{border-color:var(--teal);background:#E6F4F2}
+.opt[aria-pressed=true] .k{background:var(--teal);border-color:var(--teal);color:var(--white)}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--rule);border-radius:10px;background:var(--white);margin-top:6px}
+label{display:block;margin:0 0 14px;font-weight:500}
+.other{margin-top:8px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:12px}
+.btn{font:600 16px Commissioner,sans-serif;border:0;border-radius:10px;padding:13px 24px;cursor:pointer;background:var(--teal);color:var(--white)}
+.btn[disabled]{opacity:.45;cursor:default}
+.link{background:none;border:0;font:inherit;color:var(--slate);cursor:pointer;padding:8px 0;text-decoration:underline}
+.step{display:none}
+.step.on{display:block}
+.note{font-size:14px;color:var(--slate);margin-top:22px}
+.err{color:#B42318;font-size:14px;min-height:20px;margin-top:8px}
+.done{text-align:center;padding-top:30px}
+.done a{color:var(--teal)}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><a href="https://reviewconsulting.eu"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E2038"/><polygon points="100,30 124,66 76,66" fill="#40C4B4"/><polygon points="73,72 127,72 148,104 52,104" fill="#F5F7FA"/><polygon points="48,110 152,110 172,142 28,142" fill="#F5F7FA" fill-opacity=".7"/></svg>Review Consulting</a></header>
+<div class="bar" aria-hidden="true"><i id="prog"></i></div>
+<main>
+<form id="q" novalidate>
+<div id="steps"></div>
+<div class="err" id="err" role="alert"></div>
+<div class="nav" id="nav">
+ <button type="button" class="link" id="back">Back</button>
+ <button type="button" class="btn" id="next">Next</button>
+</div>
+</form>
+<div class="done step" id="done">
+ <h1>Thank you!</h1>
+ <p>Your answers were sent. We will use them to prepare for our call, so we can spend the 30 minutes on your project.</p>
+ <p>Meanwhile, you can find short guides on <a href="https://www.youtube.com/@ReviewConsultingSR" target="_blank" rel="noopener">YouTube</a> (please like and subscribe) and <a href="https://www.tiktok.com/@review_consulting" target="_blank" rel="noopener">TikTok</a> (please follow).</p>
+ <p><a href="https://reviewconsulting.eu">https://reviewconsulting.eu</a></p>
+</div>
+</main>
+<script>
+var Q=[
+ {id:'type',t:'What kind of project do you need support with?',o:['Systematic review without meta-analysis','Systematic review with meta-analysis','Scoping review','Narrative or literature review','Thesis or dissertation (bachelor, master or PhD)','Original research manuscript','Responding to reviewer comments','Statistical analysis only','Other']},
+ {id:'level',t:'What is your academic or professional level?',o:['Bachelor student','Master student','PhD candidate','Clinician or healthcare professional','Researcher or academic staff','Other']},
+ {id:'field',t:'Which field is your project in?',o:['Medicine','Nursing or midwifery','Psychology or mental health','Public health or epidemiology','Other health sciences','Education or social sciences','Other']},
+ {id:'stage',t:'Where are you right now?',o:['I only have a topic idea','I have a research question','I have a protocol or proposal','I have run the search and I am screening','I have extracted data and need analysis','I have a full draft that needs improvement','I have submitted and received reviewer comments']},
+ {id:'question',t:'How clear is your research question?',o:['Not yet defined','Defined, but not in PICO, PCC or a similar format','Written in PICO, PCC or a similar format','Approved by my supervisor or co-authors']},
+ {id:'registration',t:'Is your review registered, or does it need to be?',o:['Registered (PROSPERO, OSF or other)','Not yet, but it needs to be','Not required','I don\'t know']},
+ {id:'deadline',t:'When is your deadline?',o:['Less than 2 weeks','2 to 4 weeks','1 to 3 months','More than 3 months','No fixed deadline']},
+ {id:'guidelines',t:'Which guidelines or formats must you follow?',m:1,o:['PRISMA 2020','PRISMA-ScR','JBI methodology','Cochrane Handbook','APA 7 referencing','Vancouver referencing','My university\'s template','A specific journal\'s author guidelines','I don\'t know']},
+ {id:'parts',t:'Which parts do you need support with?',m:1,o:['Refining the topic and research question','Writing the protocol','Building the search strategy','Screening and the PRISMA flow diagram','Data extraction','Risk of bias or quality appraisal','Meta-analysis and statistics','Writing up results and discussion','Formatting, references and journal submission','Answering reviewers']},
+ {id:'stats',t:'Do you need statistical analysis?',o:['Yes, meta-analysis','Yes, other statistics (for example, survey or clinical data)','No','Not sure']},
+ {id:'team',t:'Who else is involved?',o:['I work alone','I have a supervisor','I have co-authors','Supervisor and co-authors']},
+ {id:'language',t:'In which language must the final document be written?',o:['English','Greek','Other']},
+ {id:'model',t:'What kind of support would suit you best?',o:['Support through the whole project, stage by stage','Support with specific stages only','Coaching sessions so I can do it myself','A methodological review of work I have already done']},
+ {id:'challenge',t:'What is your biggest challenge right now?',o:['I don\'t know where to start','The methods feel confusing','Lack of time','Statistics','Writing in academic English','Feedback from my supervisor or reviewers','Other']},
+ {id:'files',t:'What can you share before the call?',m:1,o:['Topic or title','Protocol or proposal','Search results or included studies','Draft manuscript or thesis chapter','Reviewer comments','University or journal guidelines','Nothing yet']}
+];
+var A={}, O={}, cur=0, N=Q.length+2, steps=document.getElementById('steps');
+var P=new URLSearchParams(location.search);
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var h='<section class="step" data-i="0"><h1>Before our call</h1><p class="hint">15 quick questions, about 3 minutes. Tap an answer to move on. This helps us spend our 30 minutes on your project, not on basics.</p>'+
+ '<label>Your name<input type="text" id="f_name" autocomplete="name" value="'+esc(P.get('name')||'')+'"></label>'+
+ '<label>Your email<input type="email" id="f_email" autocomplete="email" value="'+esc(P.get('email')||'')+'"></label></section>';
+Q.forEach(function(q,i){
+ h+='<section class="step" data-i="'+(i+1)+'"><h2>'+esc(q.t)+'</h2><p class="hint">'+(q.m?'Tick all that apply, then press Next.':'Tap one answer.')+'</p><div class="opts">';
+ q.o.forEach(function(o,j){h+='<button type="button" class="opt" aria-pressed="false" data-q="'+q.id+'" data-v="'+esc(o)+'"><span class="k">'+String.fromCharCode(65+j)+'</span>'+esc(o)+'</button>';});
+ h+='</div>'+(q.o.indexOf('Other')>-1?'<input type="text" class="other" data-q="'+q.id+'" placeholder="If other, please describe" hidden>':'')+'</section>';
+});
+h+='<section class="step" data-i="'+(N-1)+'"><h2>Anything else we should know?</h2><p class="hint">Optional. A title, a link or a short note.</p><input type="text" id="f_note" placeholder="Optional"><p class="note">Our support is methodological: the work, ideas and authorship stay yours, in line with your institution\'s rules.</p></section>';
+steps.innerHTML=h;
+var S=steps.querySelectorAll('.step'), next=document.getElementById('next'), back=document.getElementById('back'), err=document.getElementById('err');
+function show(i){
+ cur=i; S.forEach(function(s,k){s.classList.toggle('on',k===i)});
+ document.getElementById('prog').style.width=(i/(N-1)*100)+'%';
+ back.style.visibility=i?'visible':'hidden';
+ next.textContent=i===N-1?'Send answers':(i===0?'Start':'Next');
+ err.textContent=''; window.scrollTo(0,0);
+ var q=Q[i-1]; next.hidden=!!(q&&!q.m&&!A[q.id]);
+ var f=S[i].querySelector('input:not([hidden]),.opt'); if(f&&i>0) f.focus({preventScroll:true});
+}
+steps.addEventListener('click',function(e){
+ var b=e.target.closest('.opt'); if(!b) return;
+ var id=b.dataset.q, q=Q.filter(function(x){return x.id===id})[0], v=b.dataset.v, oth=S[cur].querySelector('.other');
+ if(q.m){
+  var on=b.getAttribute('aria-pressed')!=='true'; b.setAttribute('aria-pressed',on);
+  A[id]=[].map.call(S[cur].querySelectorAll('.opt[aria-pressed=true]'),function(x){return x.dataset.v});
+ }else{
+  S[cur].querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  A[id]=v;
+  if(v==='Other'&&oth){oth.hidden=false;oth.focus();next.hidden=false;return;}
+  if(oth) oth.hidden=true;
+  setTimeout(function(){show(cur+1)},180);
+ }
+});
+steps.addEventListener('input',function(e){if(e.target.classList.contains('other')) O[e.target.dataset.q]=e.target.value;});
+back.onclick=function(){if(cur>0) show(cur-1)};
+next.onclick=function(){
+ if(cur===0){
+  var n=document.getElementById('f_name').value.trim(), m=document.getElementById('f_email').value.trim();
+  if(!n||!/^\S+@\S+\.\S+$/.test(m)){err.textContent='Please add your name and a valid email.';return;}
+  return show(1);
+ }
+ var q=Q[cur-1];
+ if(q&&q.m&&!(A[q.id]||[]).length){err.textContent='Please tick at least one answer.';return;}
+ if(cur<N-1) return show(cur+1);
+ send();
+};
+function val(q){var v=A[q.id]; if(!v) return '(no answer)'; if(Array.isArray(v)) v=v.join('; '); if(O[q.id]&&/Other/.test(v)) v+=': '+O[q.id]; return v;}
+function send(){
+ next.disabled=true; next.textContent='Sending...';
+ var name=document.getElementById('f_name').value.trim(), email=document.getElementById('f_email').value.trim();
+ var msg='PRE-CALL QUESTIONNAIRE\n\n'+Q.map(function(q,i){return (i+1)+'. '+q.t+'\n   '+val(q)}).join('\n\n');
+ var note=document.getElementById('f_note').value.trim(); if(note) msg+='\n\nNote: '+note;
+ var d=new URLSearchParams();
+ d.set('name',name); d.set('email',email); d.set('phone',P.get('phone')||'');
+ d.set('review_type',val(Q[0])); d.set('stage',val(Q[3])); d.set('source','Pre-call questionnaire');
+ d.set('_subject','Pre-call questionnaire from '+name); d.set('message',msg);
+ var ctrl=new AbortController(), t=setTimeout(function(){ctrl.abort()},15000);
+ fetch('https://script.google.com/macros/s/AKfycbwTPPy3EmPT0bE3Cc7efUi2Nzh9yl2mxcg_EvCCsn5X8-7gh6nbkYyXF2KoEqkT9cbF/exec',{method:'POST',mode:'no-cors',body:d,signal:ctrl.signal})
+ .then(function(){clearTimeout(t);document.getElementById('q').hidden=true;document.getElementById('prog').style.width='100%';var dn=document.getElementById('done');dn.classList.add('on');window.scrollTo(0,0);})
+ .catch(function(){
+  next.disabled=false; next.textContent='Send answers';
+  err.innerHTML='Sending failed. Please <a href="mailto:info@reviewconsulting.eu?subject='+encodeURIComponent('Pre-call questionnaire from '+name)+'&body='+encodeURIComponent(msg)+'">send your answers by email</a> instead.';
+ });
+}
+show(0);
+</script>
+</body>
+</html>
