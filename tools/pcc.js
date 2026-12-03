@@ -150,6 +150,8 @@
     reasons: 'Wrong population: 20\nWrong outcome: 18\nNo control group: 12', inc: '15', rep: '15',
     text: 'The searches identified 1,522 records. After removing duplicates, 1,010 records were screened and 65 full texts were assessed. Fifteen studies were included; the meta-analysis pooled 13 RCTs.' };
 
+  var OK = { db: '1482', reg: '40', dup: '512', auto: '0', oth: '10', scr: '1000', exs: '930', sou: '70', nr: '4', ass: '66', exf: '52',
+    reasons: (T.exReasons || []).join('\n'), inc: '13', rep: '16', o_id: '25', o_sou: '6', o_nr: '1', o_ass: '5', o_exf: '3', text: T.exText || '' };
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function cap(x) { return x.charAt(0).toUpperCase() + x.slice(1); }
   function el(id) { return document.getElementById(id); }
@@ -173,7 +175,7 @@
     h += '<fieldset class="pcc-g' + (g[0] === 'other' ? ' pcc-opt' : '') + '"><legend>' + esc(T.S[g[0]]) + '</legend><div class="pcc-grid">';
     g[1].forEach(function (f) {
       if (f === 'reasons') h += '<label class="pcc-wide"><span>' + esc(label(f)) + '</span><textarea id="pcc-reasons" name="reasons" rows="3" dir="auto"></textarea></label>';
-      else h += '<label><span>' + esc(label(f)) + '</span><input id="pcc-' + f + '" name="' + f + '" inputmode="numeric" autocomplete="off"></label>';
+      else h += '<label><span>' + esc(label(f)) + '</span><input id="pcc-' + f + '" name="' + f + '" inputmode="numeric" autocomplete="off"' + (T.eg ? ' placeholder="' + esc(T.eg + ' ' + OK[f]) + '"' : '') + '></label>';
     });
     h += '</div></fieldset>';
   });
@@ -233,6 +235,10 @@
     else if (b.id === 'pcc-clr') { setData({}); out.innerHTML = ''; if (history.replaceState) history.replaceState(null, '', location.pathname); }
     else if (b.id === 'pcc-rep') copy(lastReport, b);
     else if (b.id === 'pcc-share') copy(shareLink(), b);
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-pcc-example]'); if (!b) return;
+    setData(OK); run(); root.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   if (fromHash()) run();
 })();
