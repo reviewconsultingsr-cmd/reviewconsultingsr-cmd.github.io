@@ -41,7 +41,15 @@
   function el(id) { return document.getElementById(id); }
   function fmt(n) { try { return Number(n).toLocaleString(document.documentElement.lang); } catch (e) { return String(n); } }
   function today() { return new Date().toISOString().slice(0, 10); }
+  var CRM = 'info@reviewconsulting.eu', crQ = Promise.resolve();
   function getJSON(u) {
+    if (/api\.crossref\.org/.test(u) && u.indexOf('mailto=') < 0) {
+      var p = crQ.then(function () { return fetchJSON(u + '&mailto=' + encodeURIComponent(CRM)); });
+      crQ = p.then(function () {}, function () {}); return p;
+    }
+    return fetchJSON(u);
+  }
+  function fetchJSON(u) {
     var c = window.AbortController ? new AbortController() : null, t = c && setTimeout(function () { c.abort(); }, 20000);
     return fetch(u, c ? { signal: c.signal } : {}).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) { if (t) clearTimeout(t); return j; }, function (e) { if (t) clearTimeout(t); throw e; });
@@ -101,13 +109,13 @@
       '<div class="gl-bar"><button class="btn" type="button" data-fmt="ris">RIS</button><button class="btn ghost" type="button" data-fmt="xml">EndNote XML</button>' +
       '<button class="btn ghost" type="button" data-fmt="html">' + esc(T.dl.html) + '</button><button class="btn ghost" type="button" data-fmt="csv">CSV</button></div>' +
       '<p class="gl-d" id="gl-dlmsg" aria-live="polite"></p><p class="gl-d">' + esc(T.dl.hint) + '</p>' +
-      '<p class="gl-warn"><strong>' + esc(T.dl.manualT) + '</strong> ' + esc(T.dl.manual) + ' ' + links.filter(function (s) { return s.kind !== 'none'; }).map(function (s) { return esc(s.name); }).join(', ') + '.</p></div>';
+      '<p class="gl-warn"><strong>' + esc(T.dl.manualT) + '</strong> ' + esc(T.dl.manual) + ' ' + links.filter(function (s) { return s.kind !== 'none'; }).map(function (s) { return esc(s.name); }).join(', ') + '.</p><p class="gl-d">' + esc(T.dl.disc) + '</p></div>';
     o += '<h3>' + esc(T.linkT) + '</h3><p class="gl-d">' + esc(T.linkD) + '</p><table class="gl-t"><thead><tr><th>' + esc(T.cols[0]) + '</th><th></th><th>' + esc(T.cols[1]) + '</th></tr></thead><tbody>';
     links.forEach(function (s, i) {
       o += '<tr><td><strong>' + esc(s.name) + '</strong>' + (s.note ? '<small>' + esc(T.notes[s.note]) + '</small>' : '') + (s.kind !== 'none' ? '<small class="gl-own">' + esc(T.dl.row) + '</small>' : '') + '</td><td><a class="btn ghost gl-open" target="_blank" rel="noopener" href="' + esc(s.u(B.q, B.w)) + '">' + esc(T.open) + '</a></td>' +
         '<td>' + (s.kind === 'none' ? '' : '<input class="gl-in" data-k="' + s.kind + '" data-name="' + esc(s.name) + '" inputmode="numeric" placeholder="' + esc(T.found) + '">') + '</td></tr>';
     });
-    o += '</tbody></table><div id="gl-sum"></div><p class="gl-note">' + esc(T.note) + '</p>';
+    o += '</tbody></table><div id="gl-sum"></div><p class="gl-note">' + esc(T.note) + '</p><p class="gl-note">' + esc(T.dl.disc) + '</p>';
     out.innerHTML = o;
     btn.disabled = true; btn.textContent = T.searching;
     Promise.all(autos.map(function (s) {
@@ -135,7 +143,7 @@
   function fetchSource(id, max) {
     var B = state.B, s = AUTO.filter(function (x) { return x.id === id; })[0];
     if (id === 'ctg') {
-      var recs = [], token = null;
+      var recs = [], token = null, ver = '';
       var page = function () {
         var u = 'https://clinicaltrials.gov/api/v2/studies?query.term=' + E(B.q) + '&pageSize=' + Math.min(max - recs.length, 1000) +
           '&fields=NCTId,BriefTitle,OfficialTitle,OverallStatus,StartDate,BriefSummary,LeadSponsorName,StudyType' + (token ? '&pageToken=' + E(token) : '');
@@ -144,13 +152,13 @@
             var m = x.protocolSection || {}, id = (m.identificationModule || {}).nctId, st = m.statusModule || {}, sp = ((m.sponsorCollaboratorsModule || {}).leadSponsor || {}).name;
             recs.push({ src: s.name, type: 'trial', title: (m.identificationModule || {}).briefTitle || (m.identificationModule || {}).officialTitle, authors: sp ? [sp] : [],
               year: ((st.startDateStruct || {}).date || '').slice(0, 4), abstract: (m.descriptionModule || {}).briefSummary, id: id, url: 'https://clinicaltrials.gov/study/' + id,
-              note: [id, st.overallStatus, (m.designModule || {}).studyType].filter(Boolean).join('; ') });
+              note: [id, st.overallStatus, (m.designModule || {}).studyType, ver && 'Data processed by ClinicalTrials.gov: ' + ver].filter(Boolean).join('; ') });
           });
           token = j.nextPageToken;
           return token && recs.length < max ? page() : recs;
         });
       };
-      return page();
+      return getJSON('https://clinicaltrials.gov/api/v2/version').then(function (v) { ver = String(v.dataTimestamp || '').slice(0, 10); }, function () {}).then(page);
     }
     if (id === 'eric') return getJSON('https://api.ies.ed.gov/eric/?search=' + E('(' + B.q + ') AND (publicationtype:"Dissertations/Theses" OR publicationtype:"Reports - Research" OR publicationtype:"Reports - Evaluative" OR publicationtype:"Reports - Descriptive" OR publicationtype:"Speeches/Meeting Papers")') +
       '&rows=' + Math.min(max, 2000) + '&format=json&fields=id,title,author,publicationdateyear,publicationtype,description,source,url').then(function (j) {
@@ -172,12 +180,12 @@
     var ids = Array.prototype.map.call(document.querySelectorAll('.gl-src:checked'), function (c) { return c.value; }), max = +el('gl-max').value;
     var key = state.B.q + '|' + ids.join(',') + '|' + max;
     if (cache[key]) return Promise.resolve(cache[key]);
-    var all = [], fails = [];
+    var all = [], fails = [], acc = today();
     return Promise.all(ids.map(function (id) { return fetchSource(id, max).then(function (r) { all = all.concat(r); }, function () { fails.push(AUTO.filter(function (x) { return x.id === id; })[0].name); }); }))
       .then(function () {
         var seen = {}, out = [], dup = 0;
         all.forEach(function (r) {
-          r.title = strip(r.title); r.abstract = strip(r.abstract);
+          r.title = strip(r.title); r.abstract = strip(r.abstract); r.acc = acc;
           var k = r.doi ? 'doi:' + String(r.doi).toLowerCase() : r.id ? 'id:' + r.id : 't:' + r.title.toLowerCase().replace(/[^a-z0-9]+/g, '');
           if (!r.title || seen[k]) { if (r.title) dup++; return; } seen[k] = 1; out.push(r);
         });
@@ -192,7 +200,7 @@
       var L = ['TY  - ' + RIS[r.type], 'TI  - ' + r.title];
       r.authors.forEach(function (a) { L.push('AU  - ' + a); });
       if (r.year) L.push('PY  - ' + r.year); if (r.abstract) L.push('AB  - ' + r.abstract); if (r.journal) L.push('T2  - ' + r.journal);
-      if (r.doi) L.push('DO  - ' + r.doi); L.push('UR  - ' + r.url); L.push('DB  - ' + r.src); if (r.note) L.push('N1  - ' + r.note);
+      if (r.doi) L.push('DO  - ' + r.doi); L.push('UR  - ' + r.url); L.push('DB  - ' + r.src); L.push('Y2  - ' + r.acc); if (r.note) L.push('N1  - ' + r.note);
       L.push('ER  - '); return L.join('\r\n');
     }).join('\r\n\r\n') + '\r\n';
   }
@@ -204,33 +212,33 @@
         '<titles><title>' + xe(r.title) + '</title>' + (r.journal ? '<secondary-title>' + xe(r.journal) + '</secondary-title>' : '') + '</titles>' +
         (r.year ? '<dates><year>' + xe(r.year) + '</year></dates>' : '') + (r.abstract ? '<abstract>' + xe(r.abstract) + '</abstract>' : '') +
         (r.doi ? '<electronic-resource-num>' + xe(r.doi) + '</electronic-resource-num>' : '') + '<urls><related-urls><url>' + xe(r.url) + '</url></related-urls></urls>' +
-        (r.note ? '<notes>' + xe(r.note) + '</notes>' : '') + '<remote-database-name>' + xe(r.src) + '</remote-database-name></record>';
+        (r.note ? '<notes>' + xe(r.note) + '</notes>' : '') + '<remote-database-name>' + xe(r.src) + '</remote-database-name><access-date>' + xe(r.acc) + '</access-date></record>';
     }).join('\n') + '\n</records></xml>\n';
   }
   function toCSV(R) {
-    var rows = [['Title', 'Authors', 'Year', 'Type', 'Source', 'DOI', 'URL', 'Abstract', 'Notes']].concat(R.map(function (r) { return [r.title, r.authors.join('; '), r.year, r.type, r.src, r.doi || '', r.url, r.abstract || '', r.note || '']; }));
+    var rows = [['Title', 'Authors', 'Year', 'Type', 'Source', 'DOI', 'URL', 'Abstract', 'Notes', 'Retrieved']].concat(R.map(function (r) { return [r.title, r.authors.join('; '), r.year, r.type, r.src, r.doi || '', r.url, r.abstract || '', r.note || '', r.acc]; }));
     return '\uFEFF' + rows.map(function (r) { return r.map(function (c) { return '"' + String(c == null ? '' : c).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n');
   }
   function toHTML(R) {
     var S = T.sheet, lang = document.documentElement.lang || 'en', dir = document.documentElement.dir || 'ltr';
     var rows = R.map(function (r, i) {
       return '<tr data-i="' + i + '"><td class="n">' + (i + 1) + '</td><td><a href="' + xe(r.url) + '" target="_blank" rel="noopener">' + xe(r.title) + '</a><div class="m">' +
-        xe([r.authors.slice(0, 6).join('; ') + (r.authors.length > 6 ? ' et al.' : ''), r.year, r.journal, r.src, r.doi ? 'doi:' + r.doi : ''].filter(Boolean).join(' · ')) + '</div>' +
+        xe([r.authors.slice(0, 6).join('; ') + (r.authors.length > 6 ? ' et al.' : ''), r.year, r.journal, r.src, r.doi ? 'doi:' + r.doi : '', /^NCT/.test(r.note || '') ? r.note : ''].filter(Boolean).join(' · ')) + '</div>' +
         (r.abstract ? '<details><summary>' + xe(S.abs) + '</summary><p>' + xe(r.abstract) + '</p></details>' : '') + '</td><td class="d">' +
         ['i', 'm', 'e'].map(function (v) { return '<label><input type="radio" name="d' + i + '" value="' + v + '"> ' + xe(S[v]) + '</label>'; }).join('') + '</td><td><input class="nt" placeholder="' + xe(S.note) + '"></td></tr>';
     }).join('\n');
-    var data = JSON.stringify(R.map(function (r) { return [r.title, r.authors.join('; '), r.year, r.src, r.doi || '', r.url]; })).replace(/</g, '\\u003c');
+    var data = JSON.stringify(R.map(function (r) { return [r.title, r.authors.join('; '), r.year, r.src, r.doi || '', r.url, r.acc]; })).replace(/</g, '\\u003c');
     return '<!DOCTYPE html><html lang="' + lang + '" dir="' + dir + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + xe(S.title) + '</title><style>' +
       'body{font:15px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#0E2038;margin:0;padding:24px;background:#F5F7FA}h1{font-size:22px;margin:0 0 6px}.top{position:sticky;top:0;background:#F5F7FA;padding:10px 0;z-index:2}' +
       'table{width:100%;border-collapse:collapse;background:#fff}td,th{border-bottom:1px solid #D6DDE6;padding:10px 8px;vertical-align:top;text-align:start}.n{color:#4E5D71;width:36px}.m{color:#4E5D71;font-size:13px;margin-top:3px}' +
       '.d label{display:block;white-space:nowrap}.nt{width:100%;min-width:140px;padding:6px;border:1px solid #B9C4D2;border-radius:4px}tr.i{background:#E3F3F1}tr.e{background:#FBE9E7;opacity:.75}tr.m{background:#FFF4DB}' +
       'button{background:#0E2038;color:#fff;border:0;border-radius:4px;padding:10px 16px;font:inherit;cursor:pointer}.c{margin:0 12px;font-weight:600}a{color:#14548F}details{margin-top:4px}summary{cursor:pointer;color:#1C7A70}.f{color:#4E5D71;font-size:13px;margin-top:18px}</style></head><body>' +
-      '<h1>' + xe(S.title) + '</h1><div class="m">' + xe(S.search) + ': <code>' + xe(state.B.q) + '</code> · ' + xe(state.date) + ' · ' + R.length + ' ' + xe(S.records) + '</div>' +
+      '<h1>' + xe(S.title) + '</h1><div class="m">' + xe(S.search) + ': <code>' + xe(state.B.q) + '</code> · ' + xe(S.ret) + ': ' + xe(R.length ? R[0].acc : today()) + ' · ' + R.length + ' ' + xe(S.records) + '</div>' +
       '<div class="top"><span class="c" id="ci">0</span>' + xe(S.i) + '<span class="c" id="cm">0</span>' + xe(S.m) + '<span class="c" id="ce">0</span>' + xe(S.e) + ' <button id="dl">' + xe(S.dl) + '</button></div>' +
       '<table><thead><tr><th>#</th><th>' + xe(S.rec) + '</th><th>' + xe(S.dec) + '</th><th>' + xe(S.note) + '</th></tr></thead><tbody>' + rows + '</tbody></table>' +
       '<p class="f">' + xe(S.foot) + ' https://reviewconsulting.eu</p><script>var D=' + data + ',K="rc_screen_' + Date.now() + '";' +
       'function cnt(){var c={i:0,m:0,e:0};document.querySelectorAll("tbody tr").forEach(function(t){var v=t.querySelector("input:checked");t.className=v?v.value:"";if(v)c[v.value]++;});["i","m","e"].forEach(function(k){document.getElementById("c"+k).textContent=c[k];});}' +
-      'document.addEventListener("change",cnt);document.getElementById("dl").onclick=function(){var L=[["#","Title","Authors","Year","Source","DOI","URL","Decision","Note"]];' +
+      'document.addEventListener("change",cnt);document.getElementById("dl").onclick=function(){var L=[["#","Title","Authors","Year","Source","DOI","URL","Retrieved","Decision","Note"]];' +
       'document.querySelectorAll("tbody tr").forEach(function(t){var i=+t.dataset.i,v=t.querySelector("input:checked"),d=D[i];L.push([i+1].concat(d).concat([v?{i:"include",m:"maybe",e:"exclude"}[v.value]:"",t.querySelector(".nt").value]));});' +
       'var csv="\\ufeff"+L.map(function(r){return r.map(function(c){return "\\""+String(c).replace(/"/g,"\\"\\"")+"\\"";}).join(",");}).join("\\r\\n");' +
       'var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="screening-decisions.csv";document.body.appendChild(a);a.click();};</' + 'script></body></html>';
