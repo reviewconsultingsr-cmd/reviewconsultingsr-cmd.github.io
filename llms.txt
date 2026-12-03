@@ -1,0 +1,38 @@
+# Review Consulting
+
+> Online methodological support for systematic reviews, scoping reviews, literature reviews and meta-analysis (in R and SPSS), and for bachelor's, master's and PhD theses and university assignments in every discipline. Led by Dr. Stylianos Sergios Chatziioannou, a physician and methodologist. Clients worldwide, in English, Greek, Spanish, French, Turkish and Arabic. The work and authorship always stay with the student or researcher. Free assessment within 48 hours: https://reviewconsulting.eu/#contact
+
+## Services
+
+- [Systematic review help](https://reviewconsulting.eu/systematic-review-help/): PICO question, PROSPERO protocol, search strategy, screening, risk of bias, GRADE and PRISMA 2020 reporting
+- [Meta-analysis help](https://reviewconsulting.eu/meta-analysis-help/): statistical analysis in R and SPSS, forest and funnel plots, heterogeneity, sensitivity and subgroup analyses
+- [PhD thesis support](https://reviewconsulting.eu/phd-thesis-support/): methodology, systematic reviews and statistics for doctoral theses
+- [Thesis support](https://reviewconsulting.eu/thesis-support/): master's theses and dissertations
+- [Bachelor's thesis help](https://reviewconsulting.eu/bachelor-thesis/): topic, literature review, methodology and statistics
+- [University assignments](https://reviewconsulting.eu/university-assignments/): support in every discipline
+- [Book a free 30-minute call](https://cal.com/reviewconsulting-jp5vvj/free-consultation)
+
+## Free guides
+
+- [All guides](https://reviewconsulting.eu/guides/)
+- [How to do a systematic review: 9 steps](https://reviewconsulting.eu/guides/how-to-do-a-systematic-review/)
+- [Scoping review vs systematic review](https://reviewconsulting.eu/guides/scoping-review-vs-systematic-review/)
+- [How to write a protocol and register it on PROSPERO](https://reviewconsulting.eu/guides/prospero-protocol/)
+- [PRISMA 2020 flow diagram, with an example](https://reviewconsulting.eu/guides/prisma-flow-diagram/)
+- [How to read a forest plot](https://reviewconsulting.eu/guides/how-to-read-a-forest-plot/)
+- [How to write a bachelor's or master's thesis](https://reviewconsulting.eu/guides/how-to-write-a-thesis/)
+- [Thesis topics: 40 ideas and how to choose](https://reviewconsulting.eu/guides/thesis-topics/)
+- [Free Systematic Review Starter Kit](https://reviewconsulting.eu/#kit)
+
+## Other languages
+
+- [Ελληνικά](https://reviewconsulting.eu/el/) and [οδηγοί](https://reviewconsulting.eu/el/odigos/)
+- [Español](https://reviewconsulting.eu/es/) and [guías](https://reviewconsulting.eu/es/guia/)
+- [Français](https://reviewconsulting.eu/fr/) and [guides](https://reviewconsulting.eu/fr/guide/)
+- [Türkçe](https://reviewconsulting.eu/tr/) and [rehberler](https://reviewconsulting.eu/tr/rehber/)
+- [العربية](https://reviewconsulting.eu/ar/) and [أدلة](https://reviewconsulting.eu/ar/dalil/)
+
+## Video tutorials
+
+- [YouTube @ReviewConsultingSR](https://www.youtube.com/@ReviewConsultingSR)
+- [TikTok @review_consulting](https://www.tiktok.com/@review_consulting)
