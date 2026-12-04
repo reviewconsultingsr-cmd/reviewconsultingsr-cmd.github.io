@@ -1,6 +1,7 @@
 /* Review Consulting client portal (Firebase Auth + Cloud Firestore, no-cost Spark plan) */
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
 const ADMIN = 'reviewconsultingsr@gmail.com';
+const NOTIFY = 'https://script.google.com/macros/s/AKfycbyS2VUB3LV9w6w1fUVrwNCHb0rOuppLYg5mIIjm5AsWTMSnztZBIRYUmbmHDxB67LPemw/exec'; /* Google Apps Script: short email notice to the other side */
 const LANGS = ['en', 'el', 'es', 'fr', 'tr', 'ar'];
 const LNAME = { en: 'EN', el: 'ΕΛ', es: 'ES', fr: 'FR', tr: 'TR', ar: 'عربي' };
 const $ = (id) => document.getElementById(id);
@@ -425,9 +426,18 @@ async function start(cfg) {
         ? { lastAdminAt: F.serverTimestamp(), adminSeenAt: F.serverTimestamp() }
         : { lastClientAt: F.serverTimestamp(), clientSeenAt: F.serverTimestamp() });
       $('m-t').value = ''; setPick(null); say('m-msg', '');
+      notify(c.id);
     } catch (e) { console.error(e); say('m-msg', T('err')); }
     bar(null); $('m-go').disabled = false; $('m-f').disabled = false;
   });
+
+  async function notify(cid) {
+    try {
+      if (!/^https:\/\/script\.google\.com\//.test(NOTIFY)) return;
+      const t = await state.user.getIdToken();
+      await fetch(NOTIFY, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ t, cid, lang: L }) });
+    } catch (e) { console.warn(e); }
+  }
 
   /* admin: delete client with messages, files and invite codes */
   async function delAll(docs) {
