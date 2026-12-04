@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client portal | Review Consulting</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--warn:#9A3412;--sans:"Commissioner",system-ui,sans-serif;--serif:"Literata",Georgia,serif}
+[dir=rtl]{--sans:"IBM Plex Sans Arabic","Commissioner",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink2);background:var(--mist)}
+a{color:var(--teal)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.top{background:var(--ink);color:#fff}
+.top-in{max-width:1100px;margin:0 auto;padding:0 20px;min-height:62px;display:flex;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--serif);font-weight:600;font-size:18px}
+.logo svg{width:30px;height:30px}
+.top .sp{flex:1}
+.lang{display:flex;gap:2px;flex-wrap:wrap}
+.lang button{background:none;border:0;color:#AFC0D2;font:inherit;font-size:13px;font-weight:600;padding:6px 6px;cursor:pointer;border-bottom:2px solid transparent}
+.lang button.on{color:#fff;border-bottom-color:var(--teal-l)}
+.who{font-size:14px;color:#D3DDE8;display:flex;align-items:center;gap:12px}
+.lnk{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:28px}
+.auth{max-width:460px;margin:24px auto 0}
+h1,h2,h3{color:var(--ink);margin:0 0 10px;font-family:var(--serif);font-weight:500}
+h1{font-size:30px;line-height:1.2}
+h2{font-size:22px}
+.muted{color:var(--slate);font-size:15px}
+label{display:block;font-weight:600;font-size:14px;color:var(--ink);margin:14px 0 6px}
+input[type=email],input[type=password],input[type=text],input[type=url],textarea,select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #BFC9D5;border-radius:6px;padding:11px 12px}
+textarea{min-height:96px;resize:vertical}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;font:inherit;font-weight:600;font-size:15.5px;border:1px solid var(--ink);border-radius:6px;padding:11px 18px;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--teal);border-color:var(--teal)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:#BFC9D5}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.w{width:100%}
+.btn[disabled]{opacity:.55;cursor:default}
+.or{display:flex;align-items:center;gap:12px;color:var(--slate);font-size:14px;margin:18px 0 4px}
+.or:before,.or:after{content:"";flex:1;height:1px;background:var(--rule)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--slate)}
+.chk input{margin-top:4px;flex:none}
+.msg{margin:14px 0 0;font-size:14.5px;font-weight:600}
+.msg.err{color:var(--warn)}.msg.ok{color:var(--teal)}
+.hide{display:none!important}
+/* layout */
+.grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:22px;align-items:start}
+.list{background:#fff;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.list h2{font-size:18px;padding:16px 18px 6px;margin:0}
+.list ul{list-style:none;margin:0;padding:6px 0}
+.list li button{width:100%;text-align:start;background:none;border:0;border-inline-start:3px solid transparent;padding:11px 18px;font:inherit;cursor:pointer;color:var(--ink)}
+.list li button:hover{background:var(--mist)}
+.list li button.on{background:var(--mist);border-inline-start-color:var(--teal-l)}
+.list li small{display:block;color:var(--slate);font-size:13px}
+.badge{display:inline-block;background:var(--teal);color:#fff;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 8px;margin-inline-start:6px;vertical-align:2px}
+.newc{border-top:1px solid var(--rule);padding:14px 18px 18px}
+.newc summary{cursor:pointer;font-weight:600;color:var(--teal)}
+/* channel */
+.ch-h{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:18px 0 6px;list-style:none;padding:0}
+.steps li{font-size:12px;line-height:1.3;color:var(--slate);padding-top:10px;border-top:4px solid var(--rule)}
+.steps li.done{border-top-color:var(--teal-l);color:var(--ink2)}
+.steps li.cur{border-top-color:var(--teal);color:var(--ink);font-weight:600}
+.adm{background:var(--mist);border-radius:6px;padding:12px 14px;margin-top:14px;display:grid;gap:8px;grid-template-columns:180px 1fr auto;align-items:end}
+.adm label{margin:0 0 4px}
+.feed{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.feed li{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;background:#fff;max-width:88%}
+.feed li.mine{margin-inline-start:auto;background:#EEF7F6;border-color:#CBE6E2}
+.feed .m{font-size:12.5px;color:var(--slate);margin-bottom:4px}
+.feed .t{white-space:pre-wrap;word-wrap:break-word}
+.feed .l{margin-top:6px;font-weight:600;word-break:break-all}
+.compose{margin-top:20px;border-top:1px solid var(--rule);padding-top:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.note{font-size:13.5px;color:var(--slate);margin:10px 0 0}
+.priv{max-width:820px;margin:0 auto}
+.priv h3{font-family:var(--sans);font-size:16px;font-weight:600;margin:20px 0 4px}
+.priv p{margin:0}
+.foot{text-align:center;font-size:13.5px;color:var(--slate);margin-top:28px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:10px}.adm,.two{grid-template-columns:1fr}.feed li{max-width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="logo" href="/"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E2038"/><polygon points="100,30 124,66 76,66" fill="#40C4B4"/><polygon points="73,72 127,72 148,104 52,104" fill="#F5F7FA"/><polygon points="48,110 152,110 172,142 28,142" fill="#F5F7FA" fill-opacity=".7"/></svg><span>Review Consulting</span></a>
+  <span class="sp"></span>
+  <div class="who hide" id="who"><span id="who-e"></span><button class="lnk" id="out" type="button"></button></div>
+  <nav class="lang" id="lang" aria-label="Language"></nav>
+</div></header>
+
+<main class="wrap" id="main">
+  <div id="v-loading" class="muted">…</div>
+
+  <section id="v-config" class="card auth hide"><p id="cfg-t"></p></section>
+
+  <section id="v-auth" class="card auth hide">
+    <h1 data-t="title"></h1>
+    <p class="muted" data-t="sub"></p>
+    <button class="btn ghost w" id="g" type="button" style="margin-top:14px"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span data-t="google"></span></button>
+    <div class="or"><span data-t="or"></span></div>
+    <form id="f-auth" novalidate>
+      <label for="a-e" data-t="email"></label>
+      <input type="email" id="a-e" autocomplete="email" required>
+      <label for="a-p" data-t="pass"></label>
+      <input type="password" id="a-p" autocomplete="current-password" minlength="8" required>
+      <label class="chk hide" id="a-c-w"><input type="checkbox" id="a-c"><span><span data-t="consent"></span> <button type="button" class="lnk" data-priv data-t="privacyLink"></button></span></label>
+      <button class="btn w" id="a-go" type="submit" style="margin-top:18px"></button>
+    </form>
+    <div class="row" style="justify-content:space-between">
+      <button class="lnk" type="button" id="a-sw"></button>
+      <button class="lnk" type="button" id="a-fg" data-t="forgot"></button>
+    </div>
+    <p class="msg" id="a-msg" role="status"></p>
+  </section>
+
+  <section id="v-verify" class="card auth hide">
+    <h1 data-t="verifyT"></h1>
+    <p id="v-txt"></p>
+    <div class="row"><button class="btn" type="button" id="v-ok" data-t="verified"></button><button class="btn ghost" type="button" id="v-re" data-t="resend"></button></div>
+    <p class="msg" id="v-msg" role="status"></p>
+  </section>
+
+  <section id="v-app" class="hide">
+    <div class="grid">
+      <aside class="list" id="side">
+        <h2 id="side-h"></h2>
+        <ul id="clist"></ul>
+        <details class="newc hide" id="newc">
+          <summary data-t="newClient"></summary>
+          <form id="f-new">
+            <label for="n-n" data-t="cname"></label><input type="text" id="n-n" required maxlength="120">
+            <label for="n-t" data-t="ctitle"></label><input type="text" id="n-t" maxlength="300">
+            <label for="n-e" data-t="cemails"></label><input type="text" id="n-e" required>
+            <button class="btn w" type="submit" style="margin-top:12px" data-t="create"></button>
+            <p class="msg" id="n-msg" role="status"></p>
+          </form>
+        </details>
+      </aside>
+      <section class="card" id="chan">
+        <p class="muted" id="ch-empty"></p>
+        <div id="ch" class="hide">
+          <div class="ch-h"><div><h1 id="ch-title"></h1><p class="muted" id="ch-sub"></p></div></div>
+          <h3 style="font-family:var(--sans);font-size:15px;font-weight:600;margin:18px 0 0" data-t="progress"></h3>
+          <ol class="steps" id="steps"></ol>
+          <form class="adm hide" id="f-adm">
+            <div><label for="ad-s" data-t="stage"></label><select id="ad-s"></select></div>
+            <div><label for="ad-e" data-t="cemails"></label><input type="text" id="ad-e"></div>
+            <button class="btn" type="submit" data-t="save"></button>
+            <p class="msg" id="ad-msg" role="status" style="grid-column:1/-1;margin:0"></p>
+          </form>
+          <ul class="feed" id="feed"></ul>
+          <form class="compose" id="f-msg" novalidate>
+            <textarea id="m-t" maxlength="5000"></textarea>
+            <div class="two">
+              <div><label for="m-l" data-t="link"></label><input type="url" id="m-l" maxlength="1000" inputmode="url"></div>
+              <div><label for="m-ll" data-t="linkLabel"></label><input type="text" id="m-ll" maxlength="200"></div>
+            </div>
+            <div class="row"><button class="btn" type="submit" id="m-go" data-t="send"></button></div>
+            <p class="note" data-t="filesNote"></p>
+            <p class="msg" id="m-msg" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section id="v-priv" class="card priv hide">
+    <button class="lnk" type="button" id="p-back" data-t="back"></button>
+    <h1 style="margin-top:14px" data-t="privacyT"></h1>
+    <div id="p-body"></div>
+    <p class="muted" style="margin-top:20px" data-t="updated"></p>
+  </section>
+
+  <p class="foot"><button class="lnk" type="button" data-priv data-t="privacyLink"></button> · <a href="mailto:info@reviewconsulting.eu">info@reviewconsulting.eu</a> · <a href="https://reviewconsulting.eu">https://reviewconsulting.eu</a></p>
+</main>
+
+<script>
+/* Firebase web config: public by design; access is controlled by Firestore security rules. */
+window.RC_FB = null;
+</script>
+<script src="/portal/i18n.js?v=1"></script>
+<script type="module" src="/portal/portal.js?v=1"></script>
+</body>
+</html>
