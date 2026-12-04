@@ -70,9 +70,13 @@ function setAuthMode(m) {
   $('a-go').textContent = T(m === 'signin' ? 'signin' : 'signup');
   $('a-sw').textContent = T(m === 'signin' ? 'toSignup' : 'toSignin');
   $('a-c-w').classList.toggle('hide', m === 'signin');
+  $('a-code-w').classList.toggle('hide', m === 'signin');
   $('a-p').autocomplete = m === 'signin' ? 'current-password' : 'new-password';
 }
 
+const normCode = (c) => String(c || '').toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^(.{4})(.{4})(.{4}).*$/, '$1-$2-$3');
+const urlCode = new URLSearchParams(location.search).get('code');
+if (urlCode) { authMode = 'signup'; $('a-code').value = normCode(urlCode); $('cl-code').value = normCode(urlCode); }
 applyLang();
 
 /* ---------- start ---------- */
@@ -104,9 +108,51 @@ async function start(cfg) {
 
   /* auth UI */
   $('a-sw').addEventListener('click', () => { setAuthMode(authMode === 'signin' ? 'signup' : 'signin'); say('a-msg', ''); });
+  /* invite codes: one use, created by the admin for one client channel */
+  let busy = false, unsubInv = null;
+  state.invites = [];
+  async function readInvite(code) {
+    const c = normCode(code); if (c.length !== 14) return null;
+    try {
+      const snap = await F.getDoc(F.doc(db, 'invites', c));
+      if (!snap.exists()) return null;
+      const d = snap.data();
+      if (d.used || tms(d.exp) < Date.now()) return null;
+      return { code: c, cid: d.cid };
+    } catch (e) { console.warn(e); return null; }
+  }
+  async function claim(inv, user) {
+    const email = (user.email || '').toLowerCase();
+    const b = F.writeBatch(db);
+    b.update(F.doc(db, 'invites', inv.code), { used: true, usedBy: email, usedAt: F.serverTimestamp() });
+    b.update(F.doc(db, 'clients', inv.cid), { emails: F.arrayUnion(email), joinCode: inv.code });
+    await b.commit();
+  }
+  async function finish() { busy = false; handleUser(auth.currentUser); }
+
   $('g').addEventListener('click', async () => {
     say('a-msg', '');
-    try { auth.languageCode = L; await A.signInWithPopup(auth, new A.GoogleAuthProvider()); } catch (e) { say('a-msg', errText(e)); }
+    let inv = null;
+    if (authMode === 'signup') {
+      inv = await readInvite($('a-code').value);
+      if (!inv) return say('a-msg', $('a-code').value.trim() ? T('badCode') : T('needCode'));
+      if (!$('a-c').checked) return say('a-msg', T('needConsent'));
+    }
+    busy = true;
+    try {
+      auth.languageCode = L;
+      const res = await A.signInWithPopup(auth, new A.GoogleAuthProvider());
+      const isNew = !!(A.getAdditionalUserInfo(res) || {}).isNewUser;
+      if (inv) {
+        try { await claim(inv, res.user); }
+        catch (e) { console.error(e); if (isNew) await A.deleteUser(res.user).catch(() => {}); await A.signOut(auth); say('a-msg', T('badCode')); }
+      } else if (isNew && (res.user.email || '').toLowerCase() !== ADMIN) {
+        /* no invite code: do not keep a new account */
+        await A.deleteUser(res.user).catch(() => A.signOut(auth));
+        say('a-msg', T('needCode'));
+      }
+    } catch (e) { say('a-msg', errText(e)); }
+    finish();
   });
   $('f-auth').addEventListener('submit', async (ev) => {
     ev.preventDefault(); say('a-msg', '');
@@ -118,12 +164,18 @@ async function start(cfg) {
       auth.languageCode = L;
       if (authMode === 'signin') await A.signInWithEmailAndPassword(auth, em, pw);
       else {
+        const inv = await readInvite($('a-code').value);
+        if (!inv) { $('a-go').disabled = false; return say('a-msg', $('a-code').value.trim() ? T('badCode') : T('needCode')); }
         if (!$('a-c').checked) { $('a-go').disabled = false; return say('a-msg', T('needConsent')); }
-        const cr = await A.createUserWithEmailAndPassword(auth, em, pw);
+        busy = true;
+        const cr = await A.createUserWithEmailAndPassword(auth, em.toLowerCase(), pw);
+        try { await claim(inv, cr.user); }
+        catch (e) { console.error(e); await A.deleteUser(cr.user).catch(() => A.signOut(auth)); busy = false; $('a-go').disabled = false; return say('a-msg', T('badCode')); }
         try { await A.sendEmailVerification(cr.user); } catch (e) { console.warn(e); }
       }
     } catch (e) { say('a-msg', errText(e)); }
     $('a-go').disabled = false;
+    if (busy) finish();
   });
   $('a-fg').addEventListener('click', async () => {
     const em = $('a-e').value.trim();
@@ -140,7 +192,8 @@ async function start(cfg) {
   });
   $('out').addEventListener('click', () => A.signOut(auth));
 
-  A.onAuthStateChanged(auth, (u) => {
+  A.onAuthStateChanged(auth, () => { if (!busy) handleUser(auth.currentUser); });
+  function handleUser(u) {
     stopListeners();
     state.user = u; state.clients = []; state.cur = null; state.msgs = [];
     $('who').classList.toggle('hide', !u);
@@ -148,9 +201,10 @@ async function start(cfg) {
     if (!u) { show('auth'); return; }
     if (!u.emailVerified) { $('v-txt').textContent = T('verify').replace('{e}', u.email || ''); say('v-msg', ''); show('verify'); return; }
     enter(u);
-  });
+  }
 
   function stopListeners() {
+    watchInvites(null);
     if (state.unsubList) { state.unsubList(); state.unsubList = null; }
     if (state.unsubMsgs) { state.unsubMsgs(); state.unsubMsgs = null; }
   }
@@ -160,6 +214,7 @@ async function start(cfg) {
     state.user = u;
     state.admin = (u.email || '').toLowerCase() === ADMIN && u.emailVerified;
     $('newc').classList.toggle('hide', !state.admin);
+    $('n-e').required = false;
     $('f-adm').classList.toggle('hide', !state.admin);
     show('app');
     const col = F.collection(db, 'clients');
@@ -192,6 +247,7 @@ async function start(cfg) {
 
   function openClient(id) {
     state.cur = id; state.msgs = [];
+    watchInvites(id);
     if (state.unsubMsgs) state.unsubMsgs();
     const q = F.query(F.collection(db, 'clients', id, 'msgs'), F.orderBy('at', 'asc'), F.limitToLast(300));
     state.unsubMsgs = F.onSnapshot(q, (snap) => {
@@ -215,7 +271,8 @@ async function start(cfg) {
     const c = state.clients.find((x) => x.id === state.cur);
     $('ch').classList.toggle('hide', !c);
     $('ch-empty').classList.toggle('hide', !!c);
-    if (!c) { $('ch-empty').textContent = state.admin ? (state.clients.length ? T('allClients') : T('noClients')) : T('noAccess'); return; }
+    $('f-claim').classList.toggle('hide', !!c || state.admin);
+    if (!c) { $('ch-empty').textContent = state.admin ? (state.clients.length ? T('allClients') : T('noClients')) : T('noAccess'); renderInvites(); return; }
     $('ch-title').textContent = c.title || c.name || '';
     $('ch-sub').textContent = c.title ? (c.name || '') : '';
     const st = T('stages'), cur = Math.min(Math.max(c.stage || 0, 0), st.length - 1);
@@ -237,6 +294,61 @@ async function start(cfg) {
         + '</li>';
     }).join('') : `<li class="muted" style="border:0;background:none">${esc(T('empty'))}</li>`;
   };
+
+  /* signed-in client activates an invite code */
+  $('f-claim').addEventListener('submit', async (ev) => {
+    ev.preventDefault(); say('cl-msg', '');
+    const inv = await readInvite($('cl-code').value);
+    if (!inv) return say('cl-msg', T('badCode'));
+    try { await claim(inv, state.user); $('cl-code').value = ''; state.cur = null; enter(state.user); }
+    catch (e) { console.error(e); say('cl-msg', T('badCode')); }
+  });
+
+  /* admin: invite codes */
+  const ABC = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+  function genCode() {
+    const r = new Uint32Array(12); crypto.getRandomValues(r);
+    return normCode(Array.from(r, (x) => ABC[x % ABC.length]).join(''));
+  }
+  async function newInvite(cid) {
+    const code = genCode();
+    await F.setDoc(F.doc(db, 'invites', code), {
+      cid, used: false, usedBy: '', exp: F.Timestamp.fromMillis(Date.now() + 30 * 864e5), createdAt: F.serverTimestamp()
+    });
+    return code;
+  }
+  function watchInvites(cid) {
+    if (unsubInv) { unsubInv(); unsubInv = null; }
+    state.invites = [];
+    if (!state.admin || !cid) return;
+    unsubInv = F.onSnapshot(F.query(F.collection(db, 'invites'), F.where('cid', '==', cid)), (snap) => {
+      state.invites = snap.docs.map((d) => ({ code: d.id, ...d.data() })).sort((a, b) => tms(b.createdAt) - tms(a.createdAt));
+      renderInvites();
+    }, (e) => console.error(e));
+  }
+  function inviteText(inv) {
+    const d = new Date(tms(inv.exp)).toLocaleDateString(L === 'ar' ? 'ar' : L, { dateStyle: 'long' });
+    return T('inviteMsg').replace('{l}', 'https://reviewconsulting.eu/portal/?code=' + inv.code + '&lang=' + L).replace('{c}', inv.code).replace('{d}', d);
+  }
+  function renderInvites() {
+    $('inv').classList.toggle('hide', !state.admin || !state.cur);
+    $('inv-list').innerHTML = state.invites.map((v) => {
+      const st = v.used ? T('codeUsed') + ' ' + (v.usedBy || '') : tms(v.exp) < Date.now() ? T('codeExpired') : T('codeOpen');
+      const live = !v.used && tms(v.exp) >= Date.now();
+      return `<li><code>${esc(v.code)}</code><span class="muted">${esc(st)}</span>${live ? `<button class="lnk" type="button" data-copy="${esc(v.code)}">${esc(T('copy'))}</button>` : ''}</li>`;
+    }).join('');
+  }
+  $('inv-new').addEventListener('click', async () => {
+    if (!state.admin || !state.cur) return;
+    try { await newInvite(state.cur); } catch (e) { console.error(e); say('ad-msg', T('err')); }
+  });
+  $('inv-list').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-copy]'); if (!b) return;
+    const inv = state.invites.find((v) => v.code === b.dataset.copy); if (!inv) return;
+    try { await navigator.clipboard.writeText(inviteText(inv)); b.textContent = T('copied'); }
+    catch (er) { window.prompt(T('copy'), inviteText(inv)); }
+  });
+  window.__rcRenderInvites = renderInvites;
 
   /* send message */
   $('f-msg').addEventListener('submit', async (ev) => {
@@ -267,11 +379,12 @@ async function start(cfg) {
     ev.preventDefault(); say('n-msg', '');
     if (!state.admin) return;
     const name = $('n-n').value.trim(), title = $('n-t').value.trim(), emails = parseEmails($('n-e').value);
-    if (!name || !emails.length) return say('n-msg', T('errEmail'));
+    if (!name) return;
     try {
       const ref = await F.addDoc(F.collection(db, 'clients'), {
         name, title, emails, stage: 0, createdAt: F.serverTimestamp(), adminSeenAt: F.serverTimestamp()
       });
+      await newInvite(ref.id);
       $('f-new').reset(); $('newc').open = false; say('n-msg', '');
       openClient(ref.id);
     } catch (e) { console.error(e); say('n-msg', T('err')); }
@@ -282,7 +395,6 @@ async function start(cfg) {
     ev.preventDefault(); say('ad-msg', '');
     const c = state.clients.find((x) => x.id === state.cur); if (!c || !state.admin) return;
     const emails = parseEmails($('ad-e').value);
-    if (!emails.length) return say('ad-msg', T('errEmail'));
     try {
       await F.updateDoc(F.doc(db, 'clients', c.id), { stage: Number($('ad-s').value) || 0, emails });
       say('ad-msg', T('saved'), true);
