@@ -968,7 +968,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/rehber/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1361,5 +1361,26 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/"/>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

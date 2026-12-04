@@ -31,6 +31,7 @@
 - [Français](https://reviewconsulting.eu/fr/) and [guides](https://reviewconsulting.eu/fr/guide/)
 - [Türkçe](https://reviewconsulting.eu/tr/) and [rehberler](https://reviewconsulting.eu/tr/rehber/)
 - [العربية](https://reviewconsulting.eu/ar/) and [أدلة](https://reviewconsulting.eu/ar/dalil/)
+- Arabic thesis guides: [الدراسات السابقة](https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/), [خطة البحث](https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/), [التحليل الإحصائي SPSS](https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/)
 
 ## Video tutorials
 
