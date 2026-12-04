@@ -1,6 +1,8 @@
 /* Review Consulting client portal: texts in 6 languages */
 window.RCP_T = {
 en: {
+  delCode: "Delete",
+  delCodeQ: "Delete invite code {c}? The client will no longer be able to use it.",
   code: "Invite code",
   codeHelp: "You received it from Review Consulting.",
   needCode: "You need an invite code from Review Consulting to create an account.",
@@ -62,6 +64,8 @@ en: {
   stage: "Stage", allClients: "All clients", noClients: "No clients yet. Create the first channel."
 },
 el: {
+  delCode: "Διαγραφή",
+  delCodeQ: "Να διαγραφεί ο κωδικός {c}; Ο πελάτης δεν θα μπορεί πια να τον χρησιμοποιήσει.",
   code: "Κωδικός πρόσκλησης",
   codeHelp: "Σας τον έδωσε η Review Consulting.",
   needCode: "Για να δημιουργήσετε λογαριασμό χρειάζεστε κωδικό πρόσκλησης από τη Review Consulting.",

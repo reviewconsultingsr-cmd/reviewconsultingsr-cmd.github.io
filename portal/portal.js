@@ -335,7 +335,7 @@ async function start(cfg) {
     $('inv-list').innerHTML = state.invites.map((v) => {
       const st = v.used ? T('codeUsed') + ' ' + (v.usedBy || '') : tms(v.exp) < Date.now() ? T('codeExpired') : T('codeOpen');
       const live = !v.used && tms(v.exp) >= Date.now();
-      return `<li><code>${esc(v.code)}</code><span class="muted">${esc(st)}</span>${live ? `<button class="lnk" type="button" data-copy="${esc(v.code)}">${esc(T('copy'))}</button>` : ''}</li>`;
+      return `<li><code>${esc(v.code)}</code><span class="muted">${esc(st)}</span>${live ? `<button class="lnk" type="button" data-copy="${esc(v.code)}">${esc(T('copy'))}</button>` : ''}${!v.used ? `<button class="lnk del" type="button" data-del="${esc(v.code)}">${esc(T('delCode'))}</button>` : ''}</li>`;
     }).join('');
   }
   $('inv-new').addEventListener('click', async () => {
@@ -343,6 +343,12 @@ async function start(cfg) {
     try { await newInvite(state.cur); } catch (e) { console.error(e); say('ad-msg', T('err')); }
   });
   $('inv-list').addEventListener('click', async (e) => {
+    const d = e.target.closest('[data-del]');
+    if (d) {
+      if (!state.admin || !window.confirm(T('delCodeQ').replace('{c}', d.dataset.del))) return;
+      try { await F.deleteDoc(F.doc(db, 'invites', d.dataset.del)); } catch (er) { console.error(er); say('ad-msg', T('err')); }
+      return;
+    }
     const b = e.target.closest('[data-copy]'); if (!b) return;
     const inv = state.invites.find((v) => v.code === b.dataset.copy); if (!inv) return;
     try { await navigator.clipboard.writeText(inviteText(inv)); b.textContent = T('copied'); }
