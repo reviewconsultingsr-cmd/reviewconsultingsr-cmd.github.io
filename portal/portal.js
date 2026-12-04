@@ -247,10 +247,13 @@ async function start(cfg) {
     $('side').classList.toggle('hide', hideSide);
     $('main').querySelector('.grid').style.gridTemplateColumns = hideSide ? '1fr' : '';
     $('clist').innerHTML = state.clients.length
-      ? state.clients.map((c) => `<li><button type="button" data-c="${esc(c.id)}" class="${c.id === state.cur ? 'on' : ''}">${esc(c.name || c.title || '')}${unread(c) && c.id !== state.cur ? `<span class="badge">${esc(T('newMark'))}</span>` : ''}<small>${esc(state.admin ? (c.emails || []).join(', ') : (T('stages')[c.stage || 0] || ''))}</small></button></li>`).join('')
+      ? state.clients.map((c) => `<li><button type="button" data-c="${esc(c.id)}" class="${c.id === state.cur ? 'on' : ''}">${esc(c.name || c.title || '')}${unread(c) && c.id !== state.cur ? `<span class="badge">${esc(T('newMark'))}</span>` : ''}<small>${esc(state.admin ? (c.emails || []).join(', ') : (T('stages')[c.stage || 0] || ''))}</small></button>${state.admin ? `<button type="button" class="cx" data-x="${esc(c.id)}" title="${esc(T('delClient'))}" aria-label="${esc(T('delClient') + ': ' + (c.name || c.title || ''))}">&times;</button>` : ''}</li>`).join('')
       : `<li style="padding:10px 18px" class="muted">${esc(state.admin ? T('noClients') : '')}</li>`;
   };
-  $('clist').addEventListener('click', (e) => { const b = e.target.closest('button[data-c]'); if (b) openClient(b.dataset.c); });
+  $('clist').addEventListener('click', (e) => {
+    const x = e.target.closest('button[data-x]'); if (x) { delClient(x.dataset.x, x); return; }
+    const b = e.target.closest('button[data-c]'); if (b) openClient(b.dataset.c);
+  });
 
   function openClient(id) {
     state.cur = id; state.msgs = [];
@@ -446,24 +449,30 @@ async function start(cfg) {
       const b = F.writeBatch(db); docs.slice(i, i + 400).forEach((d) => b.delete(d.ref)); await b.commit();
     }
   }
-  $('ad-del').addEventListener('click', async () => {
-    const c = state.clients.find((x) => x.id === state.cur); if (!c || !state.admin) return;
+  async function delClient(id, btn) {
+    const c = state.clients.find((x) => x.id === id); if (!c || !state.admin) return;
     if (!window.confirm(T('delClientQ').replace('{n}', c.name || c.title || ''))) return;
-    $('ad-del').disabled = true; say('ad-msg', T('deleting'), true);
+    if (btn) btn.disabled = true;
+    $('ad-del').disabled = true; if (state.cur === id) say('ad-msg', T('deleting'), true);
     try {
       const files = await F.getDocs(F.collection(db, 'clients', c.id, 'files'));
       for (const f of files.docs) await delAll((await F.getDocs(F.collection(db, 'clients', c.id, 'files', f.id, 'parts'))).docs);
       await delAll(files.docs);
       await delAll((await F.getDocs(F.collection(db, 'clients', c.id, 'msgs'))).docs);
       await delAll((await F.getDocs(F.query(F.collection(db, 'invites'), F.where('cid', '==', c.id)))).docs);
-      if (state.unsubMsgs) { state.unsubMsgs(); state.unsubMsgs = null; }
-      watchInvites(null);
+      if (state.cur === id) {
+        if (state.unsubMsgs) { state.unsubMsgs(); state.unsubMsgs = null; }
+        watchInvites(null);
+      }
       await F.deleteDoc(F.doc(db, 'clients', c.id));
-      state.cur = null; state.msgs = []; say('ad-msg', '');
+      if (state.cur === id) { state.cur = null; state.msgs = []; }
+      say('ad-msg', '');
       renderSide(); renderChannel();
-    } catch (e) { console.error(e); say('ad-msg', T('err')); }
+    } catch (e) { console.error(e); say(state.cur ? 'ad-msg' : 'm-msg', T('err')); window.alert(T('err')); }
+    if (btn) btn.disabled = false;
     $('ad-del').disabled = false;
-  });
+  }
+  $('ad-del').addEventListener('click', () => { if (state.cur) delClient(state.cur, null); });
 
   /* admin: create client */
   $('f-new').addEventListener('submit', async (ev) => {
