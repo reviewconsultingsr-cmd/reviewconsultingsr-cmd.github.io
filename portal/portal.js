@@ -23,6 +23,7 @@ function applyLang() {
   document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
   document.title = T('title') + ' | Review Consulting';
   document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = T(el.dataset.t); });
+  document.querySelectorAll('a[data-t="guideLink"]').forEach((el) => { el.href = '/portal/guide/?lang=' + L; });
   $('lang').innerHTML = LANGS.map((l) => `<button type="button" data-l="${l}" class="${l === L ? 'on' : ''}" lang="${l}">${LNAME[l]}</button>`).join('');
   $('out').textContent = T('logout');
   $('m-t').placeholder = T('msgPh');
@@ -335,7 +336,7 @@ async function start(cfg) {
   }
   function inviteText(inv) {
     const d = new Date(tms(inv.exp)).toLocaleDateString(L === 'ar' ? 'ar' : L, { dateStyle: 'long' });
-    return T('inviteMsg').replace('{l}', 'https://reviewconsulting.eu/portal/?code=' + inv.code + '&lang=' + L).replace('{c}', inv.code).replace('{d}', d);
+    return T('inviteMsg').replace('{l}', 'https://reviewconsulting.eu/portal/?code=' + inv.code + '&lang=' + L).replace('{c}', inv.code).replace('{d}', d).replace('{g}', 'https://reviewconsulting.eu/portal/guide/?lang=' + L);
   }
   function renderInvites() {
     $('inv').classList.toggle('hide', !state.admin || !state.cur);
