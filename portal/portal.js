@@ -74,7 +74,7 @@ function setAuthMode(m) {
   $('a-p').autocomplete = m === 'signin' ? 'current-password' : 'new-password';
 }
 
-const normCode = (c) => String(c || '').toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^(.{4})(.{4})(.{4}).*$/, '$1-$2-$3');
+const normCode = (c) => { const s = String(c || '').toUpperCase(); const m = s.match(/[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}/); return m ? m[0] : s.replace(/[^A-Z0-9]/g, '').replace(/^(.{4})(.{4})(.{4}).*$/, '$1-$2-$3'); };
 const urlCode = new URLSearchParams(location.search).get('code');
 if (urlCode) { authMode = 'signup'; $('a-code').value = normCode(urlCode); $('cl-code').value = normCode(urlCode); }
 applyLang();
@@ -145,7 +145,7 @@ async function start(cfg) {
       const isNew = !!(A.getAdditionalUserInfo(res) || {}).isNewUser;
       if (inv) {
         try { await claim(inv, res.user); }
-        catch (e) { console.error(e); if (isNew) await A.deleteUser(res.user).catch(() => {}); await A.signOut(auth); say('a-msg', T('badCode')); }
+        catch (e) { console.error(e); if (isNew) await A.deleteUser(res.user).catch(() => {}); await A.signOut(auth); say('a-msg', T('badCode') + ' [' + (e.code || 'claim') + ']'); }
       } else if (isNew && (res.user.email || '').toLowerCase() !== ADMIN) {
         /* no invite code: do not keep a new account */
         await A.deleteUser(res.user).catch(() => A.signOut(auth));
@@ -170,7 +170,7 @@ async function start(cfg) {
         busy = true;
         const cr = await A.createUserWithEmailAndPassword(auth, em.toLowerCase(), pw);
         try { await claim(inv, cr.user); }
-        catch (e) { console.error(e); await A.deleteUser(cr.user).catch(() => A.signOut(auth)); busy = false; $('a-go').disabled = false; return say('a-msg', T('badCode')); }
+        catch (e) { console.error(e); await A.deleteUser(cr.user).catch(() => A.signOut(auth)); busy = false; $('a-go').disabled = false; return say('a-msg', T('badCode') + ' [' + (e.code || 'claim') + ']'); }
         try { await A.sendEmailVerification(cr.user); } catch (e) { console.warn(e); }
       }
     } catch (e) { say('a-msg', errText(e)); }
@@ -301,7 +301,7 @@ async function start(cfg) {
     const inv = await readInvite($('cl-code').value);
     if (!inv) return say('cl-msg', T('badCode'));
     try { await claim(inv, state.user); $('cl-code').value = ''; state.cur = null; enter(state.user); }
-    catch (e) { console.error(e); say('cl-msg', T('badCode')); }
+    catch (e) { console.error(e); say('cl-msg', T('badCode') + ' [' + (e.code || 'claim') + ']'); }
   });
 
   /* admin: invite codes */
