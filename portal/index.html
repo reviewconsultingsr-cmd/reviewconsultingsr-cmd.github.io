@@ -79,7 +79,7 @@ textarea{min-height:96px;resize:vertical}
 .pw{position:relative}.pw input{padding-inline-end:96px}.pw-t{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);background:none;border:0;font:inherit;font-size:14px;font-weight:600;color:var(--teal);cursor:pointer;padding:6px 8px;border-radius:4px}.pw-t:focus-visible{outline:2px solid var(--teal)}
 .att{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}.att label.btn{margin:0;display:inline-flex;gap:8px;align-items:center;cursor:pointer}.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.att:focus-within label.btn{outline:2px solid var(--teal);outline-offset:2px}.fn{font-size:14px;color:var(--ink2);word-break:break-all}
 .bar{height:6px;background:var(--rule);border-radius:3px;overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
-.inv{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;margin-top:14px}.inv ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.inv li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}.inv .del,.adm .del{color:var(--warn)}.inv code{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:.06em}
+.inv{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;margin-top:14px}.inv ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.inv li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}.inv .del,.adm .del{color:var(--warn)}.adm-only{display:inline-block;font-size:12px;font-weight:600;color:var(--slate);background:#fff;border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-inline-start:6px}.inv code{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:.06em}
 .compose{margin-top:20px;border-top:1px solid var(--rule);padding-top:16px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .note{font-size:13.5px;color:var(--slate);margin:10px 0 0}
@@ -163,11 +163,11 @@ textarea{min-height:96px;resize:vertical}
             <div><label for="ad-s" data-t="stage"></label><select id="ad-s"></select></div>
             <div><label for="ad-e" data-t="cemails"></label><input type="text" id="ad-e"></div>
             <button class="btn" type="submit" data-t="save"></button>
-            <button class="lnk del" type="button" id="ad-del" data-t="delClient" style="grid-column:1/-1;justify-self:start"></button>
+            <div style="grid-column:1/-1;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="lnk del" type="button" id="ad-del" data-t="delClient"></button><span class="adm-only" data-t="adminOnly"></span></div>
             <p class="msg" id="ad-msg" role="status" style="grid-column:1/-1;margin:0"></p>
           </form>
           <div class="inv hide" id="inv">
-            <div class="row" style="margin-top:0;justify-content:space-between"><strong data-t="invites"></strong><button class="btn ghost" type="button" id="inv-new" data-t="newCode"></button></div>
+            <div class="row" style="margin-top:0;justify-content:space-between"><span><strong data-t="invites"></strong> <span class="adm-only" data-t="adminOnly"></span></span><button class="btn ghost" type="button" id="inv-new" data-t="newCode"></button></div>
             <ul id="inv-list"></ul>
           </div>
           <ul class="feed" id="feed"></ul>
@@ -210,7 +210,7 @@ window.RC_FB = {
   appId: "1:822711424568:web:ace112c392267a8da838cd"
 };
 </script>
-<script src="/portal/i18n.js?v=5"></script>
-<script type="module" src="/portal/portal.js?v=6"></script>
+<script src="/portal/i18n.js?v=6"></script>
+<script type="module" src="/portal/portal.js?v=7"></script>
 </body>
 </html>
