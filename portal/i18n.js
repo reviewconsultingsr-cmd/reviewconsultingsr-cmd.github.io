@@ -322,3 +322,58 @@ ar: {
   updated: "آخر تحديث: ديسمبر 2026"
 }
 };
+/* v5: real file attachments, show password, delete client */
+(function (T) {
+  const add = {
+    en: { sub: "Your project with Review Consulting in one place: updates, files and progress.",
+      p1: "Your name and email address; the sign-in data created when you log in (account ID, sign-in method, date of last sign-in); the messages and files that you and we post in your project channel; the project title and stage; and the date and time of each update.",
+      p3: "The portal runs on Google Firebase. Project messages and files are stored in data centres in the European Union. Sign-in data may be processed by Google in other countries, including the United States; such transfers rely on the EU-U.S. Data Privacy Framework and the Standard Contractual Clauses. We do not sell your data and do not use it for advertising.",
+      filesNote: "Attach files up to 15 MB each (Word, PDF, Excel and others). Do not share data that can identify patients or study participants.",
+      attach: "Attach a file", remove: "Remove", fileTooBig: "This file is larger than 15 MB. Please compress it or send it in parts.",
+      uploading: "Uploading {p}%", download: "Download", preparing: "Preparing…", fileErr: "The file could not be downloaded. Please try again.",
+      show: "Show", hide: "Hide",
+      delClient: "Delete client", delClientQ: "Delete \"{n}\" together with all messages, files and invite codes? This cannot be undone.", deleting: "Deleting…" },
+    el: { sub: "Το έργο σας με τη Review Consulting σε ένα σημείο: ενημερώσεις, αρχεία και πρόοδος.",
+      p1: "Το όνομα και το email σας· τα στοιχεία σύνδεσης που δημιουργούνται όταν συνδέεστε (αναγνωριστικό λογαριασμού, τρόπος σύνδεσης, ημερομηνία τελευταίας σύνδεσης)· τα μηνύματα και τα αρχεία που αναρτάτε εσείς και εμείς στο κανάλι του έργου σας· τον τίτλο και το στάδιο του έργου· και την ημερομηνία και ώρα κάθε ενημέρωσης.",
+      p3: "Η πύλη λειτουργεί στο Google Firebase. Τα μηνύματα και τα αρχεία των έργων αποθηκεύονται σε κέντρα δεδομένων στην Ευρωπαϊκή Ένωση. Τα στοιχεία σύνδεσης μπορεί να τα επεξεργάζεται η Google και σε άλλες χώρες, μεταξύ αυτών και στις ΗΠΑ· οι διαβιβάσεις αυτές στηρίζονται στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ και στις Τυποποιημένες Συμβατικές Ρήτρες. Δεν πουλάμε τα δεδομένα σας και δεν τα χρησιμοποιούμε για διαφήμιση.",
+      filesNote: "Επισυνάψτε αρχεία έως 15 MB το καθένα (Word, PDF, Excel και άλλα). Μην μοιράζεστε δεδομένα που μπορούν να ταυτοποιήσουν ασθενείς ή συμμετέχοντες σε μελέτες.",
+      attach: "Επισύναψη αρχείου", remove: "Αφαίρεση", fileTooBig: "Το αρχείο είναι μεγαλύτερο από 15 MB. Συμπιέστε το ή στείλτε το σε μέρη.",
+      uploading: "Ανέβασμα {p}%", download: "Λήψη", preparing: "Προετοιμασία…", fileErr: "Η λήψη του αρχείου απέτυχε. Δοκιμάστε ξανά.",
+      show: "Εμφάνιση", hide: "Απόκρυψη",
+      delClient: "Διαγραφή πελάτη", delClientQ: "Να διαγραφεί ο πελάτης «{n}» μαζί με όλα τα μηνύματα, τα αρχεία και τους κωδικούς πρόσκλησης; Η διαγραφή δεν αναιρείται.", deleting: "Διαγραφή…" },
+    es: { sub: "Tu proyecto con Review Consulting en un solo lugar: novedades, archivos y progreso.",
+      p1: "Tu nombre y correo electrónico; los datos de acceso que se generan al iniciar sesión (identificador de la cuenta, método de acceso, fecha del último acceso); los mensajes y archivos que tú y nosotros publicamos en el canal de tu proyecto; el título y la fase del proyecto; y la fecha y hora de cada novedad.",
+      p3: "El portal funciona con Google Firebase. Los mensajes y archivos de los proyectos se guardan en centros de datos de la Unión Europea. Los datos de acceso pueden ser tratados por Google en otros países, incluido Estados Unidos; estas transferencias se basan en el Marco de Privacidad de Datos UE-EE. UU. y en las Cláusulas Contractuales Tipo. No vendemos tus datos ni los usamos para publicidad.",
+      filesNote: "Adjunta archivos de hasta 15 MB cada uno (Word, PDF, Excel y otros). No compartas datos que permitan identificar a pacientes o participantes de estudios.",
+      attach: "Adjuntar archivo", remove: "Quitar", fileTooBig: "El archivo supera los 15 MB. Comprímelo o envíalo en partes.",
+      uploading: "Subiendo {p}%", download: "Descargar", preparing: "Preparando…", fileErr: "No se pudo descargar el archivo. Inténtalo de nuevo.",
+      show: "Mostrar", hide: "Ocultar" },
+    fr: { sub: "Votre projet avec Review Consulting au même endroit : nouvelles, fichiers et avancement.",
+      p1: "Votre nom et votre adresse e-mail ; les données de connexion créées lorsque vous vous connectez (identifiant du compte, mode de connexion, date de dernière connexion) ; les messages et fichiers que vous et nous publions dans le canal de votre projet ; le titre et l'étape du projet ; la date et l'heure de chaque nouvelle.",
+      p3: "L'espace client fonctionne sur Google Firebase. Les messages et fichiers des projets sont stockés dans des centres de données situés dans l'Union européenne. Les données de connexion peuvent être traitées par Google dans d'autres pays, y compris les États-Unis ; ces transferts reposent sur le cadre de protection des données UE-États-Unis et sur les clauses contractuelles types. Nous ne vendons pas vos données et ne les utilisons pas à des fins publicitaires.",
+      filesNote: "Joignez des fichiers de 15 Mo maximum chacun (Word, PDF, Excel et autres). Ne partagez pas de données permettant d'identifier des patients ou des participants à une étude.",
+      attach: "Joindre un fichier", remove: "Retirer", fileTooBig: "Ce fichier dépasse 15 Mo. Compressez-le ou envoyez-le en plusieurs parties.",
+      uploading: "Envoi {p} %", download: "Télécharger", preparing: "Préparation…", fileErr: "Le fichier n'a pas pu être téléchargé. Veuillez réessayer.",
+      show: "Afficher", hide: "Masquer" },
+    tr: { sub: "Review Consulting ile projeniz tek bir yerde: güncellemeler, dosyalar ve ilerleme.",
+      p1: "Adınız ve e-posta adresiniz; giriş yaptığınızda oluşan giriş verileri (hesap kimliği, giriş yöntemi, son giriş tarihi); sizin ve bizim proje kanalınıza yazdığımız mesajlar ve dosyalar; proje başlığı ve aşaması; ve her güncellemenin tarihi ve saati.",
+      p3: "Portal Google Firebase üzerinde çalışır. Proje mesajları ve dosyaları Avrupa Birliği'ndeki veri merkezlerinde saklanır. Giriş verileri Google tarafından Amerika Birleşik Devletleri dahil başka ülkelerde de işlenebilir; bu aktarımlar AB-ABD Veri Gizliliği Çerçevesi'ne ve Standart Sözleşme Maddeleri'ne dayanır. Verilerinizi satmayız ve reklam için kullanmayız.",
+      filesNote: "Her biri en fazla 15 MB olan dosyalar ekleyin (Word, PDF, Excel ve diğerleri). Hastaları veya çalışma katılımcılarını tanımlayabilecek veriler paylaşmayın.",
+      attach: "Dosya ekle", remove: "Kaldır", fileTooBig: "Bu dosya 15 MB'tan büyük. Lütfen sıkıştırın veya parçalar halinde gönderin.",
+      uploading: "Yükleniyor %{p}", download: "İndir", preparing: "Hazırlanıyor…", fileErr: "Dosya indirilemedi. Lütfen tekrar deneyin.",
+      show: "Göster", hide: "Gizle" },
+    ar: { sub: "مشروعك مع Review Consulting في مكان واحد: التحديثات والملفات ومراحل التقدّم.",
+      p1: "اسمك وبريدك الإلكتروني؛ وبيانات الدخول التي تُنشأ عند تسجيل الدخول (معرّف الحساب، وطريقة الدخول، وتاريخ آخر دخول)؛ والرسائل والملفات التي تنشرها أنت ونحن في قناة مشروعك؛ وعنوان المشروع ومرحلته؛ وتاريخ ووقت كل تحديث.",
+      p3: "تعمل البوابة على منصة Google Firebase. تُخزَّن رسائل المشاريع وملفاتها في مراكز بيانات داخل الاتحاد الأوروبي. وقد تعالج Google بيانات الدخول في بلدان أخرى، منها الولايات المتحدة؛ وتستند عمليات النقل هذه إلى إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة وإلى البنود التعاقدية القياسية. نحن لا نبيع بياناتك ولا نستخدمها للإعلانات.",
+      filesNote: "أرفق ملفات لا يزيد حجم كل منها على 15 ميغابايت (Word وPDF وExcel وغيرها). لا تشارك بيانات يمكن أن تكشف هوية المرضى أو المشاركين في الدراسات.",
+      attach: "إرفاق ملف", remove: "إزالة", fileTooBig: "حجم هذا الملف أكبر من 15 ميغابايت. يُرجى ضغطه أو إرساله على أجزاء.",
+      uploading: "جارٍ الرفع {p}%", download: "تنزيل", preparing: "جارٍ التحضير…", fileErr: "تعذّر تنزيل الملف. يُرجى المحاولة مرة أخرى.",
+      show: "إظهار", hide: "إخفاء" }
+  };
+  Object.keys(add).forEach((l) => {
+    const a = add[l], t = T[l]; if (!t) return;
+    t.privacy = t.privacy.map((x, i) => (i === 1 ? [x[0], a.p1] : i === 3 ? [x[0], a.p3] : x));
+    delete a.p1; delete a.p3;
+    Object.assign(t, a);
+  });
+})(window.RCP_T);

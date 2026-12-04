@@ -25,7 +25,7 @@ function applyLang() {
   $('lang').innerHTML = LANGS.map((l) => `<button type="button" data-l="${l}" class="${l === L ? 'on' : ''}" lang="${l}">${LNAME[l]}</button>`).join('');
   $('out').textContent = T('logout');
   $('m-t').placeholder = T('msgPh');
-  $('m-l').placeholder = T('linkPh');
+  setPwBtn();
   $('cfg-t').textContent = T('notConfigured');
   setAuthMode(authMode);
   renderPrivacy();
@@ -45,6 +45,11 @@ const tms = (ts) => (ts && typeof ts.toMillis === 'function' ? ts.toMillis() : 0
 const fmt = (ts) => { const ms = tms(ts); if (!ms) return ''; return new Date(ms).toLocaleString(L === 'ar' ? 'ar' : L, { dateStyle: 'medium', timeStyle: 'short' }); };
 const say = (id, text, ok) => { const el = $(id); el.textContent = text || ''; el.className = 'msg ' + (text ? (ok ? 'ok' : 'err') : ''); };
 const parseEmails = (s) => [...new Set(String(s || '').split(/[\s,;]+/).map((x) => x.trim().toLowerCase()).filter((x) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x)))];
+
+/* show / hide password */
+function setPwBtn() { const v = $('a-p').type === 'text'; $('a-pt').textContent = T(v ? 'hide' : 'show'); $('a-pt').setAttribute('aria-pressed', String(v)); }
+$('a-pt').addEventListener('click', () => { $('a-p').type = $('a-p').type === 'password' ? 'text' : 'password'; setPwBtn(); $('a-p').focus(); });
+const fsize = (n) => (n >= 1048576 ? (n / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB');
 
 let curView = 'loading', prevView = 'auth';
 function show(v) {
@@ -291,6 +296,7 @@ async function start(cfg) {
       return `<li class="${mine ? 'mine' : ''}"><div class="m">${esc(who)}${state.admin && m.by === 'client' && m.email ? ' · ' + esc(m.email) : ''} · ${esc(fmt(m.at))}</div>`
         + (m.text ? `<div class="t">${esc(m.text)}</div>` : '')
         + (url ? `<div class="l"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(m.linkLabel || T('openLink'))}</a></div>` : '')
+        + (m.file && m.file.id ? `<div class="f"><button type="button" data-f="${esc(m.id)}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span>${esc(m.file.name || 'file')}</span><small>${esc(fsize(m.file.size || 0))}</small></button></div>` : '')
         + '</li>';
     }).join('') : `<li class="muted" style="border:0;background:none">${esc(T('empty'))}</li>`;
   };
@@ -356,28 +362,96 @@ async function start(cfg) {
   });
   window.__rcRenderInvites = renderInvites;
 
+  /* files: stored in Firestore in chunks of 700 KB (no-cost plan, no Cloud Storage) */
+  const CH = 700 * 1024, MAXF = 15 * 1024 * 1024;
+  let pick = null;
+  function setPick(f) {
+    pick = f || null;
+    $('m-fn').textContent = pick ? pick.name + ' (' + fsize(pick.size) + ')' : '';
+    $('m-fx').classList.toggle('hide', !pick);
+    if (!pick) $('m-f').value = '';
+  }
+  $('m-f').addEventListener('change', () => {
+    const f = $('m-f').files[0]; say('m-msg', '');
+    if (f && f.size > MAXF) { setPick(null); return say('m-msg', T('fileTooBig')); }
+    setPick(f);
+  });
+  $('m-fx').addEventListener('click', () => setPick(null));
+  function bar(p) { $('m-bar').classList.toggle('hide', p == null); $('m-bari').style.width = Math.round((p || 0) * 100) + '%'; }
+
+  async function uploadFile(cid, file, by) {
+    const fref = F.doc(F.collection(db, 'clients', cid, 'files'));
+    const n = Math.max(1, Math.ceil(file.size / CH));
+    const meta = { name: file.name.slice(0, 200), size: file.size, type: (file.type || 'application/octet-stream').slice(0, 100) };
+    await F.setDoc(fref, { ...meta, n, by, uid: state.user.uid, email: (state.user.email || '').toLowerCase(), at: F.serverTimestamp() });
+    for (let i = 0; i < n; i++) {
+      const buf = new Uint8Array(await file.slice(i * CH, (i + 1) * CH).arrayBuffer());
+      await F.setDoc(F.doc(db, 'clients', cid, 'files', fref.id, 'parts', String(i).padStart(3, '0')), { i, d: F.Bytes.fromUint8Array(buf) });
+      bar((i + 1) / n); say('m-msg', T('uploading').replace('{p}', Math.round(((i + 1) / n) * 100)), true);
+    }
+    return { id: fref.id, ...meta };
+  }
+
+  $('feed').addEventListener('click', async (e) => {
+    const b = e.target.closest('button[data-f]'); if (!b || b.disabled) return;
+    const m = state.msgs.find((x) => x.id === b.dataset.f); if (!m || !m.file) return;
+    const lab = b.querySelector('small'), old = lab.textContent;
+    b.disabled = true; lab.textContent = T('preparing');
+    try {
+      const snap = await F.getDocs(F.query(F.collection(db, 'clients', state.cur, 'files', m.file.id, 'parts'), F.orderBy('i', 'asc')));
+      const blob = new Blob(snap.docs.map((d) => d.data().d.toUint8Array()), { type: m.file.type || 'application/octet-stream' });
+      if (!snap.size || blob.size !== m.file.size) throw new Error('incomplete');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = m.file.name || 'file';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    } catch (er) { console.error(er); say('m-msg', T('fileErr')); }
+    lab.textContent = old; b.disabled = false;
+  });
+
   /* send message */
   $('f-msg').addEventListener('submit', async (ev) => {
     ev.preventDefault(); say('m-msg', '');
     const c = state.clients.find((x) => x.id === state.cur); if (!c) return;
-    const text = $('m-t').value.trim(), raw = $('m-l').value.trim(), label = $('m-ll').value.trim();
-    if (!text && !raw) return;
+    const text = $('m-t').value.trim();
+    if (!text && !pick) return;
     if (text.length > 5000) return say('m-msg', T('tooLong'));
-    let link = '';
-    if (raw) { link = safeUrl(raw); if (!link) return say('m-msg', T('badLink')); }
+    if (pick && pick.size > MAXF) return say('m-msg', T('fileTooBig'));
     const by = state.admin ? 'admin' : 'client';
-    $('m-go').disabled = true;
+    $('m-go').disabled = true; $('m-f').disabled = true;
     try {
-      await F.addDoc(F.collection(db, 'clients', c.id, 'msgs'), {
-        text, link, linkLabel: link ? label.slice(0, 200) : '', by,
-        uid: state.user.uid, email: (state.user.email || '').toLowerCase(), at: F.serverTimestamp()
-      });
+      const msg = { text, link: '', linkLabel: '', by, uid: state.user.uid, email: (state.user.email || '').toLowerCase(), at: F.serverTimestamp() };
+      if (pick) { bar(0); msg.file = await uploadFile(c.id, pick, by); }
+      await F.addDoc(F.collection(db, 'clients', c.id, 'msgs'), msg);
       await F.updateDoc(F.doc(db, 'clients', c.id), by === 'admin'
         ? { lastAdminAt: F.serverTimestamp(), adminSeenAt: F.serverTimestamp() }
         : { lastClientAt: F.serverTimestamp(), clientSeenAt: F.serverTimestamp() });
-      $('m-t').value = ''; $('m-l').value = ''; $('m-ll').value = '';
+      $('m-t').value = ''; setPick(null); say('m-msg', '');
     } catch (e) { console.error(e); say('m-msg', T('err')); }
-    $('m-go').disabled = false;
+    bar(null); $('m-go').disabled = false; $('m-f').disabled = false;
+  });
+
+  /* admin: delete client with messages, files and invite codes */
+  async function delAll(docs) {
+    for (let i = 0; i < docs.length; i += 400) {
+      const b = F.writeBatch(db); docs.slice(i, i + 400).forEach((d) => b.delete(d.ref)); await b.commit();
+    }
+  }
+  $('ad-del').addEventListener('click', async () => {
+    const c = state.clients.find((x) => x.id === state.cur); if (!c || !state.admin) return;
+    if (!window.confirm(T('delClientQ').replace('{n}', c.name || c.title || ''))) return;
+    $('ad-del').disabled = true; say('ad-msg', T('deleting'), true);
+    try {
+      const files = await F.getDocs(F.collection(db, 'clients', c.id, 'files'));
+      for (const f of files.docs) await delAll((await F.getDocs(F.collection(db, 'clients', c.id, 'files', f.id, 'parts'))).docs);
+      await delAll(files.docs);
+      await delAll((await F.getDocs(F.collection(db, 'clients', c.id, 'msgs'))).docs);
+      await delAll((await F.getDocs(F.query(F.collection(db, 'invites'), F.where('cid', '==', c.id)))).docs);
+      if (state.unsubMsgs) { state.unsubMsgs(); state.unsubMsgs = null; }
+      watchInvites(null);
+      await F.deleteDoc(F.doc(db, 'clients', c.id));
+      state.cur = null; state.msgs = []; say('ad-msg', '');
+      renderSide(); renderChannel();
+    } catch (e) { console.error(e); say('ad-msg', T('err')); }
+    $('ad-del').disabled = false;
   });
 
   /* admin: create client */

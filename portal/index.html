@@ -75,7 +75,11 @@ textarea{min-height:96px;resize:vertical}
 .feed .m{font-size:12.5px;color:var(--slate);margin-bottom:4px}
 .feed .t{white-space:pre-wrap;word-wrap:break-word}
 .feed .l{margin-top:6px;font-weight:600;word-break:break-all}
-.inv{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;margin-top:14px}.inv ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.inv li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}.inv .del{color:#9A3412}.inv code{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:.06em}
+.feed .f{margin-top:8px}.feed .f button{display:inline-flex;gap:8px;align-items:center;font:inherit;font-weight:600;color:var(--ink);background:var(--mist);border:1px solid var(--rule);border-radius:6px;padding:8px 12px;cursor:pointer;text-align:start;word-break:break-all}.feed .f button:hover{border-color:var(--teal)}.feed .f small{font-weight:400;color:var(--slate)}
+.pw{position:relative}.pw input{padding-inline-end:96px}.pw-t{position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);background:none;border:0;font:inherit;font-size:14px;font-weight:600;color:var(--teal);cursor:pointer;padding:6px 8px;border-radius:4px}.pw-t:focus-visible{outline:2px solid var(--teal)}
+.att{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}.att label.btn{margin:0;display:inline-flex;gap:8px;align-items:center;cursor:pointer}.vh{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.att:focus-within label.btn{outline:2px solid var(--teal);outline-offset:2px}.fn{font-size:14px;color:var(--ink2);word-break:break-all}
+.bar{height:6px;background:var(--rule);border-radius:3px;overflow:hidden;margin-top:10px}.bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+.inv{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;margin-top:14px}.inv ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}.inv li{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}.inv .del,.adm .del{color:var(--warn)}.inv code{font-size:15px;font-weight:600;color:var(--ink);letter-spacing:.06em}
 .compose{margin-top:20px;border-top:1px solid var(--rule);padding-top:16px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .note{font-size:13.5px;color:var(--slate);margin:10px 0 0}
@@ -109,7 +113,7 @@ textarea{min-height:96px;resize:vertical}
       <label for="a-e" data-t="email"></label>
       <input type="email" id="a-e" autocomplete="email" required>
       <label for="a-p" data-t="pass"></label>
-      <input type="password" id="a-p" autocomplete="current-password" minlength="8" required>
+      <div class="pw"><input type="password" id="a-p" autocomplete="current-password" minlength="8" required><button type="button" class="pw-t" id="a-pt" aria-controls="a-p" aria-pressed="false"></button></div>
       <label class="chk hide" id="a-c-w"><input type="checkbox" id="a-c"><span><span data-t="consent"></span> <button type="button" class="lnk" data-priv data-t="privacyLink"></button></span></label>
       <button class="btn w" id="a-go" type="submit" style="margin-top:18px"></button>
     </form>
@@ -159,6 +163,7 @@ textarea{min-height:96px;resize:vertical}
             <div><label for="ad-s" data-t="stage"></label><select id="ad-s"></select></div>
             <div><label for="ad-e" data-t="cemails"></label><input type="text" id="ad-e"></div>
             <button class="btn" type="submit" data-t="save"></button>
+            <button class="lnk del" type="button" id="ad-del" data-t="delClient" style="grid-column:1/-1;justify-self:start"></button>
             <p class="msg" id="ad-msg" role="status" style="grid-column:1/-1;margin:0"></p>
           </form>
           <div class="inv hide" id="inv">
@@ -168,10 +173,13 @@ textarea{min-height:96px;resize:vertical}
           <ul class="feed" id="feed"></ul>
           <form class="compose" id="f-msg" novalidate>
             <textarea id="m-t" maxlength="5000"></textarea>
-            <div class="two">
-              <div><label for="m-l" data-t="link"></label><input type="url" id="m-l" maxlength="1000" inputmode="url"></div>
-              <div><label for="m-ll" data-t="linkLabel"></label><input type="text" id="m-ll" maxlength="200"></div>
+            <div class="att">
+              <label class="btn ghost" for="m-f"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.4 11.1l-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></svg><span data-t="attach"></span></label>
+              <input type="file" id="m-f" class="vh">
+              <span id="m-fn" class="fn"></span>
+              <button type="button" class="lnk hide" id="m-fx" data-t="remove"></button>
             </div>
+            <div class="bar hide" id="m-bar"><i id="m-bari"></i></div>
             <div class="row"><button class="btn" type="submit" id="m-go" data-t="send"></button></div>
             <p class="note" data-t="filesNote"></p>
             <p class="msg" id="m-msg" role="status"></p>
@@ -202,7 +210,7 @@ window.RC_FB = {
   appId: "1:822711424568:web:ace112c392267a8da838cd"
 };
 </script>
-<script src="/portal/i18n.js?v=4"></script>
-<script type="module" src="/portal/portal.js?v=5"></script>
+<script src="/portal/i18n.js?v=5"></script>
+<script type="module" src="/portal/portal.js?v=6"></script>
 </body>
 </html>
