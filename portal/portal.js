@@ -95,13 +95,14 @@ if (!cfg || !cfg.apiKey) {
 }
 
 async function start(cfg) {
-  const [{ initializeApp }, A, F] = await Promise.all([
-    import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js'), import(SDK + 'firebase-firestore.js')
-  ]);
+  /* auth first: the sign-in form can show before the (large) Firestore module has loaded */
+  const fsMod = import(SDK + 'firebase-firestore.js');
+  const [{ initializeApp }, A] = await Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js')]);
   const app = initializeApp(cfg);
   const auth = A.getAuth(app);
   auth.languageCode = L;
-  const db = F.getFirestore(app);
+  let F = null, db = null;
+  const fsReady = fsMod.then((m) => { F = m; db = F.getFirestore(app); });
 
   const errText = (e) => {
     const c = (e && e.code) || '';
@@ -120,6 +121,7 @@ async function start(cfg) {
   state.invites = [];
   async function readInvite(code) {
     const c = normCode(code); if (c.length !== 14) return null;
+    await fsReady;
     try {
       const snap = await F.getDoc(F.doc(db, 'invites', c));
       if (!snap.exists()) return null;
@@ -129,6 +131,7 @@ async function start(cfg) {
     } catch (e) { console.warn(e); return null; }
   }
   async function claim(inv, user) {
+    await fsReady;
     const email = (user.email || '').toLowerCase();
     const b = F.writeBatch(db);
     b.update(F.doc(db, 'invites', inv.code), { used: true, usedBy: email, usedAt: F.serverTimestamp() });
@@ -207,7 +210,7 @@ async function start(cfg) {
     $('who-e').textContent = u ? (u.email || '') : '';
     if (!u) { show('auth'); return; }
     if (!u.emailVerified) { $('v-txt').textContent = T('verify').replace('{e}', u.email || ''); say('v-msg', ''); show('verify'); return; }
-    enter(u);
+    fsReady.then(() => enter(u)).catch((e) => { console.error(e); show('config'); $('cfg-t').textContent = T('err'); });
   }
 
   function stopListeners() {
