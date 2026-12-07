@@ -167,7 +167,7 @@ function showResult(name){
  var esc=function(t){return String(t||"").replace(/[<>&"]/g,"");};
  $("result").innerHTML='<div class="progress"><div style="width:100%"></div></div><h2 style="margin:14px 0 4px">'+(name?esc(name)+", here":"Here")+' is your readiness score</h2><div class="score">'+ring+'<div><p class="band '+cls+'">'+band+'</p><p style="margin:0;color:var(--muted)">'+pct+'% ready. '+msg+'</p></div></div>'+list+
  '<div class="cta"><h3>Want a second pair of eyes on your project?</h3><p>I help with systematic reviews, meta-analyses, manuscripts and university projects (theses, dissertations). Send me a few lines and get honest feedback within 48 hours. Free and confidential.</p><a class="btn" href="https://reviewconsulting.eu/#contact">Get your free assessment</a></div>'+
- '<div class="social">New short tutorials every week. If they help you, please subscribe and like on YouTube and follow on TikTok.<br><a class="s yt" href="https://www.youtube.com/@ReviewConsultingSR" target="_blank" rel="noopener">&#9654; Subscribe on YouTube</a><a class="s tt" href="https://www.tiktok.com/@review_consulting" target="_blank" rel="noopener">&#9834; Follow on TikTok</a></div>'+
+ '<div class="social">New short tutorials every week. If they help you, please subscribe and like on YouTube.<br><a class="s yt" href="https://www.youtube.com/@ReviewConsultingSR" target="_blank" rel="noopener">&#9654; Subscribe on YouTube</a></div>'+
  '<p style="text-align:center;margin-top:18px"><button class="link" type="button" onclick="location.reload()">Retake the quiz</button></p>';
  $("gate").classList.add("hidden");$("result").classList.remove("hidden");
  window.scrollTo({top:0,behavior:"smooth"});

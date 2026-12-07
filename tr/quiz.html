@@ -167,7 +167,7 @@ function showResult(name){
  var esc=function(t){return String(t||"").replace(/[<>&"]/g,"");};
  $("result").innerHTML='<div class="progress"><div style="width:100%"></div></div><h2 style="margin:14px 0 4px">'+(name?esc(name)+", işte":"İşte")+' hazırlık puanınız</h2><div class="score">'+ring+'<div><p class="band '+cls+'">'+band+'</p><p style="margin:0;color:var(--muted)">'+pct+'% hazır. '+msg+'</p></div></div>'+list+
  '<div class="cta"><h3>Projenize ikinci bir göz ister misiniz?</h3><p>Sistematik derlemeler, meta-analizler, makaleler ve üniversite projelerinde (tezler) yardımcı oluyorum. Bana birkaç satır gönderin, 48 saat içinde dürüst bir geri bildirim alın. Ücretsiz ve gizli.</p><a class="btn" href="https://reviewconsulting.eu/tr/#contact">Ücretsiz değerlendirmenizi alın</a></div>'+
- '<div class="social">Her hafta yeni kısa eğitimler. İşinize yararsa YouTube\'da abone olup beğenin ve TikTok\'ta takip edin.<br><a class="s yt" href="https://www.youtube.com/@ReviewConsultingSR" target="_blank" rel="noopener">&#9654; YouTube\'da abone olun</a><a class="s tt" href="https://www.tiktok.com/@review_consulting" target="_blank" rel="noopener">&#9834; TikTok\'ta takip edin</a></div>'+
+ '<div class="social">Her hafta yeni kısa eğitimler. İşinize yararsa YouTube\'da abone olun ve beğenin.<br><a class="s yt" href="https://www.youtube.com/@ReviewConsultingSR" target="_blank" rel="noopener">&#9654; YouTube\'da abone olun</a></div>'+
  '<p style="text-align:center;margin-top:18px"><button class="link" type="button" onclick="location.reload()">Testi tekrar yap</button></p>';
  $("gate").classList.add("hidden");$("result").classList.remove("hidden");
  window.scrollTo({top:0,behavior:"smooth"});
