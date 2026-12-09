@@ -1427,6 +1427,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poio-statistiko-test-spss/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/choisir-test-statistique/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -1437,6 +1438,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poio-statistiko-test-spss/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/choisir-test-statistique/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -1447,6 +1449,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poio-statistiko-test-spss/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/choisir-test-statistique/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -1474,6 +1477,43 @@
     <loc>https://reviewconsulting.eu/fr/guide/problematique-memoire/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/problematique-memoire/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/fr/guide/problematique-memoire/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/metatropi-megethous-epidrasis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/effect-size-converter/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/metatropi-megethous-epidrasis/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/tahwil-hajm-al-athar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/effect-size-converter/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/tahwil-hajm-al-athar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/effect-size-converter/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/metatropi-megethous-epidrasis/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/tahwil-hajm-al-athar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/effect-size-converter/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/guide/choisir-test-statistique/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poio-statistiko-test-spss/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/choisir-test-statistique/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/which-statistical-test-spss/"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/dalil/sidq-wa-thabat-al-istibana/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
