@@ -2,7 +2,7 @@
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
 const ADMIN = 'reviewconsultingsr@gmail.com';
 const NOTIFY = 'https://script.google.com/macros/s/AKfycbyS2VUB3LV9w6w1fUVrwNCHb0rOuppLYg5mIIjm5AsWTMSnztZBIRYUmbmHDxB67LPemw/exec'; /* Google Apps Script: short email notice to the other side */
-const LANGS = ['en', 'el', 'es', 'fr', 'tr', 'ar'];
+const LANGS = ['en', 'el', 'fr', 'ar'];
 const LNAME = { en: 'EN', el: 'ΕΛ', es: 'ES', fr: 'FR', tr: 'TR', ar: 'عربي' };
 const $ = (id) => document.getElementById(id);
 const ALL = window.RCP_T;

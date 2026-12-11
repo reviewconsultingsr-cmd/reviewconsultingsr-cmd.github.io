@@ -1,6 +1,6 @@
 # Review Consulting
 
-> Online methodological support for systematic reviews, scoping reviews, literature reviews and meta-analysis (in R and SPSS), and for bachelor's, master's and PhD theses and university assignments in every discipline. Led by Dr. Stylianos Sergios Chatziioannou, a physician and methodologist. Clients worldwide, in English, Greek, Spanish, French, Turkish and Arabic. The work and authorship always stay with the student or researcher. Free assessment within 48 hours: https://reviewconsulting.eu/#contact
+> Online methodological support for systematic reviews, scoping reviews, literature reviews and meta-analysis (in R and SPSS), and for bachelor's, master's and PhD theses and university assignments in every discipline. Led by Dr. Stylianos Sergios Chatziioannou, a physician and methodologist. Clients worldwide, in English, Greek, French and Arabic. The work and authorship always stay with the student or researcher. Free assessment within 48 hours: https://reviewconsulting.eu/#contact
 
 ## Services
 
@@ -30,9 +30,7 @@
 ## Other languages
 
 - [Ελληνικά](https://reviewconsulting.eu/el/) and [οδηγοί](https://reviewconsulting.eu/el/odigos/)
-- [Español](https://reviewconsulting.eu/es/) and [guías](https://reviewconsulting.eu/es/guia/)
 - [Français](https://reviewconsulting.eu/fr/) and [guides](https://reviewconsulting.eu/fr/guide/)
-- [Türkçe](https://reviewconsulting.eu/tr/) and [rehberler](https://reviewconsulting.eu/tr/rehber/)
 - [العربية](https://reviewconsulting.eu/ar/) and [أدلة](https://reviewconsulting.eu/ar/dalil/)
 - Arabic thesis guides: [الدراسات السابقة](https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/), [خطة البحث](https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/), [التحليل الإحصائي SPSS](https://reviewconsulting.eu/ar/dalil/tahlil-ihsai-spss/)
 
