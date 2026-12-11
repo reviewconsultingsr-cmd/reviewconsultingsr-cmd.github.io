@@ -534,7 +534,7 @@ async function start(cfg) {
       let active = Array.from(document.querySelectorAll('#ad-s input:checked')).map((x) => Number(x.value)).sort((x, y) => x - y);
       if (!active.length) active = [0];
       await F.updateDoc(F.doc(db, 'clients', c.id), { stage: active[active.length - 1], active, emails });
-      state.adDirty = false; state.mCid = null; renderChannel();
+      state.adDirty = false; state.mCid = null;
       say('ad-msg', T('saved'), true);
     } catch (e) { console.error(e); say('ad-msg', T('err')); }
   });
