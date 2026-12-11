@@ -1118,4 +1118,92 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tools/sample-size-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/ypologismos-megethous-deigmatos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/calculateur-taille-echantillon/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/hasibat-hajm-al-ayyina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/ergaleia/ypologismos-megethous-deigmatos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/ypologismos-megethous-deigmatos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/calculateur-taille-echantillon/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/hasibat-hajm-al-ayyina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/outils/calculateur-taille-echantillon/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/ypologismos-megethous-deigmatos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/calculateur-taille-echantillon/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/hasibat-hajm-al-ayyina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/adawat/hasibat-hajm-al-ayyina/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/ypologismos-megethous-deigmatos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/calculateur-taille-echantillon/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/hasibat-hajm-al-ayyina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/sample-size-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/tools/cronbach-alpha-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/cronbach-alpha/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/alpha-de-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/alpha-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/ergaleia/cronbach-alpha/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/cronbach-alpha/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/alpha-de-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/alpha-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/outils/alpha-de-cronbach/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/cronbach-alpha/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/alpha-de-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/alpha-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/adawat/alpha-cronbach/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/ergaleia/cronbach-alpha/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/outils/alpha-de-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/adawat/alpha-cronbach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/tools/cronbach-alpha-calculator/"/>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

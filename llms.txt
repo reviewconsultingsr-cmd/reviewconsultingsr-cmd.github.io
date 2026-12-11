@@ -46,9 +46,11 @@
 
 - [All free tools](https://reviewconsulting.eu/tools/): overview page of the free tools below.
 
-- [Search String Doctor](https://reviewconsulting.eu/tools/search-string-doctor/): free PubMed search checker. Explains syntax errors in plain language, gives a cleaned-up search, live PubMed counts per concept block and a dated search log (CSV). Also in Greek, Spanish, French, Turkish and Arabic.
+- [Search String Doctor](https://reviewconsulting.eu/tools/search-string-doctor/): free PubMed search checker. Explains syntax errors in plain language, gives a cleaned-up search, live PubMed counts per concept block and a dated search log (CSV). Also in Greek, French and Arabic.
 - [Effect Size Converter (d, g, r, odds ratio)](https://reviewconsulting.eu/tools/effect-size-converter/)
-- [Review Gap Finder](https://reviewconsulting.eu/tools/review-gap-finder/): free tool that checks PubMed for existing systematic reviews and meta-analyses on a topic, how recent they are and how many new trials appeared since, and signals open topic, update opportunity or recently covered. Also in Greek, Spanish, French, Turkish and Arabic.
+- [Sample Size Calculator](https://reviewconsulting.eu/tools/sample-size-calculator/): free, very simple sample size calculator for theses and studies (survey with Cochran's formula, two groups or correlation with power analysis), with a ready-made methods sentence and G*Power and R settings. Also in Greek, French and Arabic.
+- [Cronbach's Alpha Calculator](https://reviewconsulting.eu/tools/cronbach-alpha-calculator/): free Cronbach's alpha calculator; paste questionnaire answers from Excel or SPSS, get alpha with a plain-language verdict, item statistics, alpha if item deleted, a methods sentence and SPSS and R code. Runs in the browser. Also in Greek, French and Arabic.
+- [Review Gap Finder](https://reviewconsulting.eu/tools/review-gap-finder/): free tool that checks PubMed for existing systematic reviews and meta-analyses on a topic, how recent they are and how many new trials appeared since, and signals open topic, update opportunity or recently covered. Also in Greek, French and Arabic.
 
 ## Author
 
