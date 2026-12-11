@@ -13,10 +13,8 @@
 <link rel="canonical" href="https://reviewconsulting.eu/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/">
-<link rel="alternate" hreflang="es" href="https://reviewconsulting.eu/es/">
 <link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/">
 <link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/">
-<link rel="alternate" hreflang="tr" href="https://reviewconsulting.eu/tr/">
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/">
 
 <meta property="og:type" content="website">
@@ -298,7 +296,7 @@ html,body{overflow-x:clip}
    <a href="/tools/">Tools</a>
   </nav>
   <div class="hd-r">
-   <details class="lsel"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg><span>EN</span></summary><ul><li><a href="/" hreflang="en" lang="en" aria-current="true" class="on" onclick="try{localStorage.setItem('rc_lang','en')}catch(e){}">English</a></li><li><a href="/el/" hreflang="el" lang="el" onclick="try{localStorage.setItem('rc_lang','el')}catch(e){}">Ελληνικά</a></li><li><a href="/es/" hreflang="es" lang="es" onclick="try{localStorage.setItem('rc_lang','es')}catch(e){}">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('rc_lang','fr')}catch(e){}">Français</a></li><li><a href="/ar/" hreflang="ar" lang="ar" onclick="try{localStorage.setItem('rc_lang','ar')}catch(e){}">العربية</a></li><li><a href="/tr/" hreflang="tr" lang="tr" onclick="try{localStorage.setItem('rc_lang','tr')}catch(e){}">Türkçe</a></li></ul></details>
+   <details class="lsel"><summary aria-label="Language" title="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg><span>EN</span></summary><ul><li><a href="/" hreflang="en" lang="en" aria-current="true" class="on" onclick="try{localStorage.setItem('rc_lang','en')}catch(e){}">English</a></li><li><a href="/el/" hreflang="el" lang="el" onclick="try{localStorage.setItem('rc_lang','el')}catch(e){}">Ελληνικά</a></li><li><a href="/fr/" hreflang="fr" lang="fr" onclick="try{localStorage.setItem('rc_lang','fr')}catch(e){}">Français</a></li><li><a href="/ar/" hreflang="ar" lang="ar" onclick="try{localStorage.setItem('rc_lang','ar')}catch(e){}">العربية</a></li></ul></details>
    <a class="b b-sm b-o" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Book a call</a>
    <a class="b b-sm" href="#contact">Free assessment</a>
    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
@@ -677,7 +675,7 @@ function set(l){
 document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-l'));});});
 var saved=null;try{saved=localStorage.getItem('rc_lang');}catch(e){}
 var q=(location.search.match(/[?&]lang=(en|el)/)||[])[1];
-var P={el:'/el/',es:'/es/',fr:'/fr/',ar:'/ar/',tr:'/tr/'};var t=q||(saved!=='en'?saved:null);if(t&&P[t]){location.replace(P[t]+location.hash);}else{set('en');}
+var P={el:'/el/',fr:'/fr/',ar:'/ar/'};var t=q||(saved!=='en'?saved:null);if(t&&P[t]){location.replace(P[t]+location.hash);}else{set('en');}
 })();
 </script>
 <script>
