@@ -70,7 +70,13 @@ document.addEventListener('click', (e) => {
 $('p-back').addEventListener('click', () => show(prevView));
 
 /* ---------- state ---------- */
-const state = { user: null, admin: false, clients: [], cur: null, msgs: [], unsubList: null, unsubMsgs: null };
+const state = { user: null, admin: false, clients: [], cur: null, msgs: [], unsubList: null, unsubMsgs: null, flt: null, adCid: null, adDirty: false, mCid: null };
+/* stages being worked on now: several can run in parallel (e.g. protocol and search) */
+function activeOf(c, n) {
+  const a = Array.isArray(c.active) ? [...new Set(c.active.map(Number).filter((x) => Number.isInteger(x) && x >= 0 && x < n))].sort((x, y) => x - y) : [];
+  return a.length ? a : [Math.min(Math.max(c.stage || 0, 0), n - 1)];
+}
+const chk = (name, i, label, on) => `<label><input type="checkbox" name="${name}" value="${i}"${on ? ' checked' : ''}>${label}</label>`;
 let authMode = 'signin';
 function setAuthMode(m) {
   authMode = m;
@@ -259,7 +265,7 @@ async function start(cfg) {
   });
 
   function openClient(id) {
-    state.cur = id; state.msgs = [];
+    state.cur = id; state.msgs = []; state.flt = null; state.adDirty = false;
     watchInvites(id);
     if (state.unsubMsgs) state.unsubMsgs();
     const q = F.query(F.collection(db, 'clients', id, 'msgs'), F.orderBy('at', 'asc'), F.limitToLast(300));
@@ -288,26 +294,45 @@ async function start(cfg) {
     if (!c) { $('ch-empty').textContent = state.admin ? (state.clients.length ? T('allClients') : T('noClients')) : T('noAccess'); renderInvites(); return; }
     $('ch-title').textContent = c.title || c.name || '';
     $('ch-sub').textContent = c.title ? (c.name || '') : '';
-    const st = T('stages'), cur = Math.min(Math.max(c.stage || 0, 0), st.length - 1);
-    $('steps').innerHTML = st.map((s, i) => `<li class="${i < cur ? 'done' : i === cur ? 'cur' : ''}">${esc(s)}</li>`).join('');
+    const st = T('stages'), act = activeOf(c, st.length), lo = act[0];
+    $('steps').innerHTML = st.map((s, i) => `<li class="${act.includes(i) ? 'cur' : i < lo ? 'done' : ''}">${esc(s)}</li>`).join('');
     if (state.admin) {
-      const sel = $('ad-s');
-      sel.innerHTML = st.map((s, i) => `<option value="${i}">${i + 1}. ${esc(s)}</option>`).join('');
-      sel.value = String(cur);
+      if (state.adCid !== c.id || !state.adDirty) {
+        $('ad-s').innerHTML = st.map((s, i) => chk('ads', i, `${i + 1}. ${esc(s)}`, act.includes(i))).join('');
+        state.adCid = c.id; state.adDirty = false;
+      }
       if (document.activeElement !== $('ad-e')) $('ad-e').value = (c.emails || []).join(', ');
+      if (state.mCid !== c.id) {
+        $('m-stgl').innerHTML = st.map((s, i) => chk('mst', i, `${i + 1}. ${esc(s)}`, act.includes(i))).join('');
+        state.mCid = c.id;
+      }
     }
+    $('m-stg').classList.toggle('hide', !state.admin);
+    const used = [...new Set(state.msgs.flatMap((m) => (Array.isArray(m.stages) ? m.stages : [])))].filter((i) => i >= 0 && i < st.length).sort((x, y) => x - y);
+    if (state.flt != null && !used.includes(state.flt)) state.flt = null;
+    $('stf').classList.toggle('hide', !used.length);
+    $('stf').innerHTML = used.length ? `<button type="button" data-flt="" class="${state.flt == null ? 'on' : ''}">${esc(T('all'))}</button>` + used.map((i) => `<button type="button" data-flt="${i}" class="${state.flt === i ? 'on' : ''}">${i + 1}. ${esc(st[i])}</button>`).join('') : '';
+    const shown = state.flt == null ? state.msgs : state.msgs.filter((m) => Array.isArray(m.stages) && m.stages.includes(state.flt));
     const me = state.admin ? 'admin' : 'client';
-    $('feed').innerHTML = state.msgs.length ? state.msgs.map((m) => {
+    $('feed').innerHTML = shown.length ? shown.map((m) => {
       const mine = m.by === me;
       const who = mine ? T('you') : m.by === 'admin' ? T('rc') : (c.name || T('client'));
       const url = m.link ? safeUrl(m.link) : null;
+      const tags = Array.isArray(m.stages) ? m.stages.filter((i) => i >= 0 && i < st.length) : [];
       return `<li class="${mine ? 'mine' : ''}"><div class="m">${esc(who)}${state.admin && m.by === 'client' && m.email ? ' · ' + esc(m.email) : ''} · ${esc(fmt(m.at))}</div>`
+        + (tags.length ? `<div class="tags">${tags.map((i) => `<span class="tag">${i + 1}. ${esc(st[i])}</span>`).join('')}</div>` : '')
         + (m.text ? `<div class="t">${esc(m.text)}</div>` : '')
         + (url ? `<div class="l"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer nofollow">${esc(m.linkLabel || T('openLink'))}</a></div>` : '')
         + (m.file && m.file.id ? `<div class="f"><button type="button" data-f="${esc(m.id)}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span>${esc(m.file.name || 'file')}</span><small>${esc(fsize(m.file.size || 0))}</small></button></div>` : '')
         + '</li>';
     }).join('') : `<li class="muted" style="border:0;background:none">${esc(T('empty'))}</li>`;
   };
+
+  $('stf').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-flt]'); if (!b) return;
+    state.flt = b.dataset.flt === '' ? null : Number(b.dataset.flt); renderChannel();
+  });
+  $('ad-s').addEventListener('change', () => { state.adDirty = true; });
 
   /* signed-in client activates an invite code */
   $('f-claim').addEventListener('submit', async (ev) => {
@@ -372,17 +397,18 @@ async function start(cfg) {
 
   /* files: stored in Firestore in chunks of 700 KB (no-cost plan, no Cloud Storage) */
   const CH = 700 * 1024, MAXF = 15 * 1024 * 1024;
-  let pick = null;
-  function setPick(f) {
-    pick = f || null;
-    $('m-fn').textContent = pick ? pick.name + ' (' + fsize(pick.size) + ')' : '';
-    $('m-fx').classList.toggle('hide', !pick);
-    if (!pick) $('m-f').value = '';
+  let picks = [];
+  function setPick(fs) {
+    picks = fs ? Array.from(fs) : [];
+    $('m-fn').textContent = picks.length === 1 ? picks[0].name + ' (' + fsize(picks[0].size) + ')'
+      : picks.length ? T('nFiles').replace('{n}', picks.length) + ': ' + picks.map((f) => f.name).join(', ') : '';
+    $('m-fx').classList.toggle('hide', !picks.length);
+    if (!picks.length) $('m-f').value = '';
   }
   $('m-f').addEventListener('change', () => {
-    const f = $('m-f').files[0]; say('m-msg', '');
-    if (f && f.size > MAXF) { setPick(null); return say('m-msg', T('fileTooBig')); }
-    setPick(f);
+    const fs = Array.from($('m-f').files || []); say('m-msg', '');
+    if (fs.some((f) => f.size > MAXF)) { setPick(null); return say('m-msg', T('fileTooBig')); }
+    setPick(fs);
   });
   $('m-fx').addEventListener('click', () => setPick(null));
   function bar(p) { $('m-bar').classList.toggle('hide', p == null); $('m-bari').style.width = Math.round((p || 0) * 100) + '%'; }
@@ -420,15 +446,21 @@ async function start(cfg) {
     ev.preventDefault(); say('m-msg', '');
     const c = state.clients.find((x) => x.id === state.cur); if (!c) return;
     const text = $('m-t').value.trim();
-    if (!text && !pick) return;
+    if (!text && !picks.length) return;
     if (text.length > 5000) return say('m-msg', T('tooLong'));
-    if (pick && pick.size > MAXF) return say('m-msg', T('fileTooBig'));
+    if (picks.some((f) => f.size > MAXF)) return say('m-msg', T('fileTooBig'));
     const by = state.admin ? 'admin' : 'client';
+    const stages = state.admin ? Array.from(document.querySelectorAll('#m-stgl input:checked')).map((x) => Number(x.value)) : [];
     $('m-go').disabled = true; $('m-f').disabled = true;
     try {
-      const msg = { text, link: '', linkLabel: '', by, uid: state.user.uid, email: (state.user.email || '').toLowerCase(), at: F.serverTimestamp() };
-      if (pick) { bar(0); msg.file = await uploadFile(c.id, pick, by); }
-      await F.addDoc(F.collection(db, 'clients', c.id, 'msgs'), msg);
+      const base = { link: '', linkLabel: '', by, uid: state.user.uid, email: (state.user.email || '').toLowerCase() };
+      const jobs = picks.length ? picks : [null];
+      for (let k = 0; k < jobs.length; k++) {
+        const msg = { ...base, text: k === 0 ? text : '', at: F.serverTimestamp() };
+        if (jobs[k]) { bar(0); msg.file = await uploadFile(c.id, jobs[k], by); }
+        const ref = await F.addDoc(F.collection(db, 'clients', c.id, 'msgs'), msg);
+        if (stages.length) await F.updateDoc(ref, { stages });
+      }
       await F.updateDoc(F.doc(db, 'clients', c.id), by === 'admin'
         ? { lastAdminAt: F.serverTimestamp(), adminSeenAt: F.serverTimestamp() }
         : { lastClientAt: F.serverTimestamp(), clientSeenAt: F.serverTimestamp() });
@@ -499,7 +531,10 @@ async function start(cfg) {
     const c = state.clients.find((x) => x.id === state.cur); if (!c || !state.admin) return;
     const emails = parseEmails($('ad-e').value);
     try {
-      await F.updateDoc(F.doc(db, 'clients', c.id), { stage: Number($('ad-s').value) || 0, emails });
+      let active = Array.from(document.querySelectorAll('#ad-s input:checked')).map((x) => Number(x.value)).sort((x, y) => x - y);
+      if (!active.length) active = [0];
+      await F.updateDoc(F.doc(db, 'clients', c.id), { stage: active[active.length - 1], active, emails });
+      state.adDirty = false; state.mCid = null; renderChannel();
       say('ad-msg', T('saved'), true);
     } catch (e) { console.error(e); say('ad-msg', T('err')); }
   });

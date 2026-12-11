@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="preconnect" href="https://firestore.googleapis.com" crossorigin><link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin><link rel="preconnect" href="https://securetoken.googleapis.com" crossorigin>
-<link rel="modulepreload" href="/portal/portal.js?v=11"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js">
+<link rel="modulepreload" href="/portal/portal.js?v=12"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -66,6 +66,7 @@ textarea{min-height:96px;resize:vertical}
 .newc summary{cursor:pointer;font-weight:600;color:var(--teal)}
 /* channel */
 .ch-h{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.lab{display:block;font-size:13px;font-weight:600;color:var(--ink);margin:0 0 6px}.stg{display:flex;flex-wrap:wrap;gap:6px}.stg label{display:inline-flex;gap:6px;align-items:center;margin:0;font-size:13px;font-weight:500;background:#fff;border:1px solid var(--rule);border-radius:999px;padding:5px 11px;cursor:pointer}.stg label:has(input:checked){border-color:var(--teal);background:#E3F3F1}.stg input{margin:0;accent-color:var(--teal)}.stg-box{margin-top:10px;background:var(--mist);border-radius:6px;padding:10px 12px}.tags{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px}.tag{font-size:12px;font-weight:600;color:#145C54;background:#E3F3F1;border-radius:999px;padding:2px 9px}.stf{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}.stf button{font:inherit;font-size:13px;border:1px solid var(--rule);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--ink)}.stf button.on{background:var(--teal);border-color:var(--teal);color:#fff}
 .steps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:18px 0 6px;list-style:none;padding:0}
 .steps li{font-size:12px;line-height:1.3;color:var(--slate);padding-top:10px;border-top:4px solid var(--rule)}
 .steps li.done{border-top-color:var(--teal-l);color:var(--ink2)}
@@ -165,7 +166,7 @@ textarea{min-height:96px;resize:vertical}
           <h3 style="font-family:var(--sans);font-size:15px;font-weight:600;margin:18px 0 0" data-t="progress"></h3>
           <ol class="steps" id="steps"></ol>
           <form class="adm hide" id="f-adm">
-            <div><label for="ad-s" data-t="stage"></label><select id="ad-s"></select></div>
+            <div style="grid-column:1/-1"><span class="lab" data-t="activeStages"></span><div class="stg" id="ad-s"></div></div>
             <div><label for="ad-e" data-t="cemails"></label><input type="text" id="ad-e"></div>
             <button class="btn" type="submit" data-t="save"></button>
             <div style="grid-column:1/-1;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="lnk del" type="button" id="ad-del" data-t="delClient"></button><span class="adm-only" data-t="adminOnly"></span></div>
@@ -175,12 +176,14 @@ textarea{min-height:96px;resize:vertical}
             <div class="row" style="margin-top:0;justify-content:space-between"><span><strong data-t="invites"></strong> <span class="adm-only" data-t="adminOnly"></span></span><button class="btn ghost" type="button" id="inv-new" data-t="newCode"></button></div>
             <ul id="inv-list"></ul>
           </div>
+          <div class="stf hide" id="stf"></div>
           <ul class="feed" id="feed"></ul>
           <form class="compose" id="f-msg" novalidate>
             <textarea id="m-t" maxlength="5000"></textarea>
+            <div class="stg-box hide" id="m-stg"><span class="lab" data-t="msgStages"></span><div class="stg" id="m-stgl"></div></div>
             <div class="att">
               <label class="btn ghost" for="m-f"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.4 11.1l-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></svg><span data-t="attach"></span></label>
-              <input type="file" id="m-f" class="vh">
+              <input type="file" id="m-f" class="vh" multiple>
               <span id="m-fn" class="fn"></span>
               <button type="button" class="lnk hide" id="m-fx" data-t="remove"></button>
             </div>
@@ -215,7 +218,7 @@ window.RC_FB = {
   appId: "1:822711424568:web:ace112c392267a8da838cd"
 };
 </script>
-<script src="/portal/i18n.js?v=8"></script>
-<script type="module" src="/portal/portal.js?v=11"></script>
+<script src="/portal/i18n.js?v=9"></script>
+<script type="module" src="/portal/portal.js?v=12"></script>
 </body>
 </html>
