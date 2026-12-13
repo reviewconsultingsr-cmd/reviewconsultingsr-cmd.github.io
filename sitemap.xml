@@ -29,7 +29,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/"/>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -557,7 +557,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -796,9 +796,10 @@
     <loc>https://reviewconsulting.eu/guides/literature-review-chapter/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/vivliografiki-anaskopisi-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/revue-de-litterature/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -806,9 +807,10 @@
     <loc>https://reviewconsulting.eu/el/odigos/vivliografiki-anaskopisi-diplomatikis/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/vivliografiki-anaskopisi-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/revue-de-litterature/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -816,9 +818,21 @@
     <loc>https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/vivliografiki-anaskopisi-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/revue-de-litterature/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/guide/revue-de-litterature/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/vivliografiki-anaskopisi-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/revue-de-litterature/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-dirasat-al-sabiqa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/literature-review-chapter/"/>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -826,9 +840,10 @@
     <loc>https://reviewconsulting.eu/guides/research-proposal/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/research-proposal/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/protasi-ereunas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/projet-de-recherche/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/research-proposal/"/>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -836,9 +851,10 @@
     <loc>https://reviewconsulting.eu/el/odigos/protasi-ereunas/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/research-proposal/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/protasi-ereunas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/projet-de-recherche/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/research-proposal/"/>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -846,9 +862,21 @@
     <loc>https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/research-proposal/"/>
     <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/protasi-ereunas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/projet-de-recherche/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/research-proposal/"/>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/guide/projet-de-recherche/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/research-proposal/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/protasi-ereunas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/projet-de-recherche/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/research-proposal/"/>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
