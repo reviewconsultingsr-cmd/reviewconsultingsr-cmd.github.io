@@ -1474,4 +1474,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/thematic-analysis/"/>
     <lastmod>2026-12-15</lastmod>
   </url>
+  <url>
+    <loc>https://reviewconsulting.eu/systematic-review-help-nigeria/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/systematic-review-help-china/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
