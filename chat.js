@@ -50,7 +50,7 @@
     '#rc-pc form{padding:14px 16px 16px;display:grid;gap:10px}#rc-pc p{margin:0}#rc-pc label{display:grid;gap:4px;font-size:13px;font-weight:600}' +
     '#rc-pc input[type=text],#rc-pc input[type=email],#rc-pc input[type=tel]{font:inherit;padding:9px 10px;border:1px solid #b9c3cf;border-radius:8px;width:100%;box-sizing:border-box}' +
     '#rc-pc .row{display:grid;grid-template-columns:80px 1fr;gap:8px}#rc-pc .ck{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:13px}' +
-    '#rc-pc .ck input{margin-top:3px;flex:none}#rc-pc small{color:#4a5a6c;font-size:12px}#rc-pc .er{color:#b3261e;font-size:13px;min-height:1em}' +
+    '#rc-pc *{box-sizing:border-box}#rc-pc .ck input{width:16px!important;height:16px;min-width:16px;margin:3px 0 0!important;padding:0;flex:none;appearance:auto;-webkit-appearance:checkbox}#rc-pc .ck span{flex:1;min-width:0}#rc-pc small{color:#4a5a6c;font-size:12px}#rc-pc .er{color:#b3261e;font-size:13px;min-height:1em}' +
     '#rc-pc button[type=submit]{background:#0E2038;color:#fff;border:0;border-radius:8px;padding:11px;font:600 15px system-ui,sans-serif;cursor:pointer}' +
     '#rc-pc input:focus-visible,#rc-pc button:focus-visible{outline:2px solid #1C7A70;outline-offset:2px}@media print{#rc-chat,#rc-pc{display:none}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
