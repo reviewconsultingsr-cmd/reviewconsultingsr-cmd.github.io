@@ -14,6 +14,15 @@
 - [Systematic review and meta-analysis help for researchers in China](https://reviewconsulting.eu/systematic-review-help-china/): PROSPERO or INPLASY protocols, English and Chinese databases (CNKI, Wanfang, VIP, SinoMed), reporting for international journals
 - [Systematic review and meta-analysis help in Saudi Arabia](https://reviewconsulting.eu/systematic-review-help-saudi-arabia/): online methodological support for residents, MSc and PhD students and faculty; Arabic version at https://reviewconsulting.eu/ar/saudi/
 - [Systematic review and meta-analysis help in the UAE](https://reviewconsulting.eu/systematic-review-help-uae/): online support for students and researchers in Dubai, Abu Dhabi and Sharjah; Arabic version at https://reviewconsulting.eu/ar/emirates/
+- [Systematic review and meta-analysis support in the UK](https://reviewconsulting.eu/systematic-review-help-uk/): online methodological support for MSc, PhD and NHS researchers
+- [Systematic review and meta-analysis support in Ireland](https://reviewconsulting.eu/systematic-review-help-ireland/): online methodological support for students and clinicians
+- [Systematic review and meta-analysis support in Australia](https://reviewconsulting.eu/systematic-review-help-australia/): online methodological support for honours, master's and HDR students
+- [Systematic review and meta-analysis support in Pakistan](https://reviewconsulting.eu/systematic-review-help-pakistan/): online methodological support for MPhil and PhD scholars
+- [Systematic review and meta-analysis support in India](https://reviewconsulting.eu/systematic-review-help-india/): online methodological support for PhD scholars and postgraduate students
+- [Guide: median and IQR to mean and SD](https://reviewconsulting.eu/guides/median-iqr-to-mean-sd/): Wan (2014) and Luo (2018) methods with a worked example
+- [Guide: estimating a hazard ratio and its SE](https://reviewconsulting.eu/guides/estimate-hazard-ratio/): from a confidence interval, a p-value or the number of events
+- [Guide: corrected covered area (CCA)](https://reviewconsulting.eu/guides/corrected-covered-area/): measuring overlap between reviews in an umbrella review
+- [Guide: checking a review for retracted studies](https://reviewconsulting.eu/guides/check-retracted-studies/): using DOIs and Crossref data
 - [Aide à la revue systématique en France, Belgique, Suisse et au Québec](https://reviewconsulting.eu/fr/revue-systematique-france/): accompagnement méthodologique en français
 - [Συστηματική ανασκόπηση στην Κύπρο](https://reviewconsulting.eu/el/systimatiki-anaskopisi-kypros/): μεθοδολογική υποστήριξη στα ελληνικά
 - [Review Workload Estimator](https://reviewconsulting.eu/tools/review-workload-estimator/): free tool that estimates the hours and weeks a systematic review needs, stage by stage, from the number of records found.
