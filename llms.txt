@@ -17,6 +17,12 @@
 - [Aide à la revue systématique en France, Belgique, Suisse et au Québec](https://reviewconsulting.eu/fr/revue-systematique-france/): accompagnement méthodologique en français
 - [Συστηματική ανασκόπηση στην Κύπρο](https://reviewconsulting.eu/el/systimatiki-anaskopisi-kypros/): μεθοδολογική υποστήριξη στα ελληνικά
 - [Review Workload Estimator](https://reviewconsulting.eu/tools/review-workload-estimator/): free tool that estimates the hours and weeks a systematic review needs, stage by stage, from the number of records found.
+- [Median to Mean & SD Converter](https://reviewconsulting.eu/tools/median-to-mean-sd-converter/): A study gives a median and IQR, an SE or a 95% CI? Get the mean and SD for your meta-analysis, with the formula, the reference and a sentence for your methods.
+- [R Script Generator for Meta-Analysis](https://reviewconsulting.eu/tools/meta-analysis-r-script-generator/): A commented metafor script for your meta-analysis, with forest plot, funnel plot, Egger test and subgroups.
+- [Hazard Ratio Calculator](https://reviewconsulting.eu/tools/hazard-ratio-calculator/): Get the HR, 95% CI, ln(HR) and SE from a CI or from a log-rank p-value and events.
+- [PRISMA 2020 Checklist Filler](https://reviewconsulting.eu/tools/prisma-2020-checklist/): Fill in all 42 PRISMA 2020 items with page numbers, then download or copy the table for Word.
+- [Retraction Checker](https://reviewconsulting.eu/tools/retraction-checker/): Check the DOIs of your included studies for retractions, withdrawals and corrections in Crossref.
+- [Review Overlap Calculator (CCA)](https://reviewconsulting.eu/tools/review-overlap-cca/): Corrected covered area across reviews, a pairwise overlap matrix and the studies that appear more than once.
 - [Book a free 30-minute call](https://cal.com/reviewconsulting-jp5vvj/free-consultation)
 
 ## Free guides
