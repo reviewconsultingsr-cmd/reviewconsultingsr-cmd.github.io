@@ -7,6 +7,7 @@
   var FORM = 'https://0d967963.sibforms.com/serve/MUIFAB591yXOQ4coFfhjSQkulGxVq3YNSVPphow4BnUrh_YNGp3DtudgyBWk3VUMmjWaDTUiYqStuwRu3spf8eO43_zuyoL-E01klX6atKMXxWLBCj5HLxalNSl6-adMNCR1hbOMyFgSKaVuxLivxGYuPMsJUalxW2fBFieRVZDMGxtW9NBWPQgdmcZeQFUxQzroapOsmrCbpqsGPA==';
   var CHAT_ID = '6af8878aa483df622900cc9a';
   var KEY = 'rc_chat_lead';
+  var NOTIFY = 'https://script.google.com/macros/s/AKfycbwTPPy3EmPT0bE3Cc7efUi2Nzh9yl2mxcg_EvCCsn5X8-7gh6nbkYyXF2KoEqkT9cbF/exec';
   var html = document.documentElement;
   var lang = (html.lang || 'en').slice(0, 2);
   var rtl = html.dir === 'rtl';
@@ -212,6 +213,18 @@
         p.set('locale', 'en');
         p.set('html_type', 'simple');
         fetch(FORM, { method: 'POST', mode: 'no-cors', body: p });
+      } catch (e) {}
+      try {
+        var n = new URLSearchParams();
+        n.set('_subject', 'New chat lead: ' + lead.name);
+        n.set('_template', 'table');
+        n.set('name', lead.name);
+        n.set('email', email);
+        n.set('phone', lead.phone);
+        n.set('review_type', 'Website chat');
+        n.set('stage', 'Lead: filled in the chat form');
+        n.set('message', 'New visitor filled in the chat form on https://reviewconsulting.eu' + location.pathname + '\nLanguage: ' + lang + '\nNewsletter consent: ' + (lead.nl ? 'yes' : 'no') + '\nSMS/WhatsApp consent: ' + (lead.sms ? 'yes' : 'no') + '\n\nReply to them by email even if they did not write in the chat.');
+        fetch(NOTIFY, { method: 'POST', mode: 'no-cors', body: n });
       } catch (e) {}
       try { localStorage.setItem(KEY, JSON.stringify(lead)); } catch (e) {}
       box.remove(); b.style.display = '';
