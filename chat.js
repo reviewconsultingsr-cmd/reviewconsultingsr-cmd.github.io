@@ -52,6 +52,9 @@
     '#rc-pc .row{display:grid;grid-template-columns:80px 1fr;gap:8px}#rc-pc .ck{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:13px}' +
     '#rc-pc *{box-sizing:border-box}#rc-pc .ck input{width:16px!important;height:16px;min-width:16px;margin:3px 0 0!important;padding:0;flex:none;appearance:auto;-webkit-appearance:checkbox}#rc-pc .ck span{flex:1;min-width:0}#rc-pc small{color:#4a5a6c;font-size:12px}#rc-pc .er{color:#b3261e;font-size:13px;min-height:1em}' +
     '#rc-pc button[type=submit]{background:#0E2038;color:#fff;border:0;border-radius:8px;padding:11px;font:600 15px system-ui,sans-serif;cursor:pointer}' +
+'#rc-pc .bot{padding:14px 16px 16px;display:grid;gap:8px}#rc-pc .bot p{margin:0;padding:9px 12px;border-radius:12px;max-width:92%;font-size:14px}#rc-pc .bot .bt{background:#eef3f6;justify-self:start}#rc-pc .bot .me{background:#1C7A70;color:#fff;justify-self:end}' +
+    '#rc-pc .ch{display:grid;gap:6px;margin-top:4px}#rc-pc .ch button{text-align:start;background:#fff;color:#0E2038;border:1px solid #1C7A70;border-radius:10px;padding:9px 12px;font:600 14px system-ui,sans-serif;cursor:pointer}#rc-pc .ch button:hover{background:#e8f4f2}' +
+    '#rc-pc .lk{justify-self:start;color:#fff!important;background:#0E2038;border-radius:8px;padding:8px 12px;font-weight:600;font-size:14px;text-decoration:none}' +
     '#rc-pc input:focus-visible,#rc-pc button:focus-visible{outline:2px solid #1C7A70;outline-offset:2px}@media print{#rc-chat,#rc-pc{display:none}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
@@ -71,7 +74,7 @@
     if (lead) {
       w[c]('updateIntegrationData', {
         email: lead.email, firstName: lead.name || undefined, phone: lead.phone,
-        notes: 'Newsletter consent: ' + (lead.nl ? 'yes' : 'no') + ' | SMS/WhatsApp consent: ' + (lead.sms ? 'yes' : 'no') + ' | Page: ' + location.pathname
+        notes: 'Newsletter consent: ' + (lead.nl ? 'yes' : 'no') + ' | SMS/WhatsApp consent: ' + (lead.sms ? 'yes' : 'no') + ' | Topics: ' + ((lead.topics || []).join(', ') || '-') + ' | Page: ' + location.pathname
       });
     }
     w[c]('openChat', true);
@@ -90,6 +93,77 @@
     for (var k in attrs) e.setAttribute(k, attrs[k]);
     if (text) e.textContent = text;
     return e;
+  }
+
+
+  /* ---- Free FAQ bot shown before the live chat ---- */
+  var CAL = 'https://cal.com/reviewconsulting-jp5vvj/free-consultation';
+  var HOME = { el: '/el/', fr: '/fr/', ar: '/ar/' }[lang] || '/';
+  var BOT = {
+    en: { hi: 'Hi {n}! How can we help? Choose a topic:', sr: 'Systematic review or meta-analysis', th: 'Bachelor, master or PhD thesis', what: 'What exactly do you offer?', call: 'Book a free 30-minute call', human: 'Talk to a person', back: 'Other topics', assess: 'Request a free assessment',
+      a_sr: 'We guide you step by step through the methods of your systematic review, scoping review or meta-analysis: the question (PICO), the protocol and PROSPERO, the search strategy, screening, risk of bias, synthesis and meta-analysis in R or SPSS, and reporting to PRISMA 2020. You do the work; we teach, check and give feedback.',
+      a_th: 'We support bachelor, master and PhD theses on methodology: the research question, study design, sample size, questionnaires and their validity, statistical analysis in SPSS or R, and feedback on your drafts.',
+      a_what: 'Methodological support only: guidance, training and feedback on the methods of your work. We do not write theses, assignments, reviews or articles for anyone. The first assessment is free and confidential.',
+      a_call: 'You can pick a time that suits you for a free 30-minute online call:',
+      a_human: 'Opening the chat. Write your question and we will reply here, or by email if you leave the page.' },
+    el: { hi: 'Γεια σας {n}! Πώς μπορούμε να βοηθήσουμε; Επιλέξτε θέμα:', sr: 'Συστηματική ανασκόπηση ή μετα-ανάλυση', th: 'Πτυχιακή, διπλωματική ή διδακτορική', what: 'Τι ακριβώς προσφέρετε;', call: 'Κλείστε δωρεάν κλήση 30 λεπτών', human: 'Θέλω να μιλήσω με άνθρωπο', back: 'Άλλα θέματα', assess: 'Ζητήστε δωρεάν αξιολόγηση',
+      a_sr: 'Σας καθοδηγούμε βήμα βήμα στη μεθοδολογία της συστηματικής ανασκόπησης, της scoping review ή της μετα-ανάλυσης: ερώτημα (PICO), πρωτόκολλο και PROSPERO, στρατηγική αναζήτησης, screening, κίνδυνος μεροληψίας, σύνθεση και μετα-ανάλυση σε R ή SPSS, και αναφορά κατά PRISMA 2020. Τη δουλειά την κάνετε εσείς· εμείς εκπαιδεύουμε, ελέγχουμε και δίνουμε σχόλια.',
+      a_th: 'Υποστηρίζουμε πτυχιακές, διπλωματικές και διδακτορικές στη μεθοδολογία: ερευνητικό ερώτημα, σχεδιασμός μελέτης, μέγεθος δείγματος, ερωτηματολόγια και εγκυρότητα, στατιστική ανάλυση σε SPSS ή R, και σχόλια στα κείμενά σας.',
+      a_what: 'Μόνο μεθοδολογική υποστήριξη: καθοδήγηση, εκπαίδευση και σχόλια στη μεθοδολογία της εργασίας σας. Δεν γράφουμε εργασίες, διπλωματικές, ανασκοπήσεις ή άρθρα για λογαριασμό άλλων. Η πρώτη αξιολόγηση είναι δωρεάν και εμπιστευτική.',
+      a_call: 'Μπορείτε να διαλέξετε την ώρα που σας βολεύει για μια δωρεάν διαδικτυακή κλήση 30 λεπτών:',
+      a_human: 'Ανοίγει η συνομιλία. Γράψτε την ερώτησή σας και θα σας απαντήσουμε εδώ ή με email, αν κλείσετε τη σελίδα.' },
+    fr: { hi: 'Bonjour {n} ! Comment pouvons-nous vous aider ? Choisissez un sujet :', sr: 'Revue systématique ou méta-analyse', th: 'Mémoire de licence, de master ou thèse', what: 'Que proposez-vous exactement ?', call: 'Réserver un appel gratuit de 30 minutes', human: 'Parler à une personne', back: 'Autres sujets', assess: 'Demander une évaluation gratuite',
+      a_sr: "Nous vous guidons pas à pas dans la méthodologie de votre revue systématique, scoping review ou méta-analyse : la question (PICO), le protocole et PROSPERO, la stratégie de recherche, la sélection, le risque de biais, la synthèse et la méta-analyse sous R ou SPSS, et le rapport selon PRISMA 2020. Vous faites le travail ; nous formons, vérifions et commentons.",
+      a_th: "Nous accompagnons les mémoires de licence et de master et les thèses sur la méthodologie : question de recherche, plan d'étude, taille d'échantillon, questionnaires et validité, analyse statistique sous SPSS ou R, et commentaires sur vos brouillons.",
+      a_what: "Uniquement du soutien méthodologique : conseils, formation et commentaires sur la méthode de votre travail. Nous ne rédigeons ni mémoires, ni devoirs, ni revues, ni articles à la place de qui que ce soit. La première évaluation est gratuite et confidentielle.",
+      a_call: 'Choisissez le moment qui vous convient pour un appel en ligne gratuit de 30 minutes :',
+      a_human: "Ouverture de la discussion. Écrivez votre question, nous vous répondrons ici, ou par e-mail si vous quittez la page." },
+    ar: { hi: 'مرحبًا {n}! كيف يمكننا مساعدتك؟ اختر موضوعًا:', sr: 'مراجعة منهجية أو تحليل تلوي', th: 'بحث تخرج أو رسالة ماجستير أو دكتوراه', what: 'ماذا تقدمون بالضبط؟', call: 'احجز مكالمة مجانية لمدة 30 دقيقة', human: 'أريد التحدث مع شخص', back: 'مواضيع أخرى', assess: 'اطلب تقييمًا مجانيًا',
+      a_sr: 'نرشدك خطوة بخطوة في منهجية المراجعة المنهجية أو مراجعة النطاق أو التحليل التلوي: سؤال البحث (PICO)، والبروتوكول وPROSPERO، واستراتيجية البحث، والفرز، وتقييم خطر التحيز، والتجميع والتحليل التلوي باستخدام R أو SPSS، والتقرير وفق PRISMA 2020. أنت من ينجز العمل، ونحن ندرّب ونراجع ونقدم الملاحظات.',
+      a_th: 'ندعم أبحاث التخرج ورسائل الماجستير والدكتوراه في المنهجية: سؤال البحث، وتصميم الدراسة، وحجم العينة، والاستبيانات وصدقها، والتحليل الإحصائي باستخدام SPSS أو R، والملاحظات على مسوداتك.',
+      a_what: 'دعم منهجي فقط: إرشاد وتدريب وملاحظات على منهجية عملك. لا نكتب الرسائل أو الواجبات أو المراجعات أو المقالات نيابةً عن أحد. التقييم الأول مجاني وسري.',
+      a_call: 'اختر الوقت المناسب لك لمكالمة مجانية عبر الإنترنت لمدة 30 دقيقة:',
+      a_human: 'جارٍ فتح المحادثة. اكتب سؤالك وسنرد عليك هنا، أو عبر البريد الإلكتروني إذا غادرت الصفحة.' }
+  };
+
+  function showBot(lead) {
+    var Q = ({ en:1, el:1, fr:1, ar:1 })[lang] ? BOT[lang] : BOT.en;
+    var old = document.getElementById('rc-pc'); if (old) old.remove();
+    var box = el('div', { id: 'rc-pc', role: 'dialog', 'aria-modal': 'false', 'aria-labelledby': 'rc-pc-t' });
+    var hd = el('header'); hd.appendChild(el('b', { id: 'rc-pc-t' }, 'Review Consulting'));
+    var x = el('button', { type: 'button', 'aria-label': T.close }, '\u00d7'); hd.appendChild(x); box.appendChild(hd);
+    var body = el('div', { class: 'bot', 'aria-live': 'polite' }); box.appendChild(body);
+    document.body.appendChild(box); b.style.display = 'none';
+    x.addEventListener('click', function () { box.remove(); b.style.display = ''; b.focus(); });
+    lead.topics = lead.topics || [];
+    function say(text, me) { var m = el('p', { class: me ? 'me' : 'bt' }, text); body.appendChild(m); m.scrollIntoView({ block: 'nearest' }); }
+    function link(text, href) { var a = el('a', { class: 'lk', href: href, target: '_blank', rel: 'noopener' }, text); body.appendChild(a); }
+    function menu(full) {
+      var wrap = el('div', { class: 'ch' });
+      var items = full ? ['sr', 'th', 'what', 'call', 'human'] : ['call', 'human', 'back'];
+      items.forEach(function (k) {
+        var btn = el('button', { type: 'button' }, Q[k]);
+        btn.addEventListener('click', function () { wrap.remove(); pick(k); });
+        wrap.appendChild(btn);
+      });
+      body.appendChild(wrap); wrap.scrollIntoView({ block: 'nearest' });
+      var f = wrap.querySelector('button'); if (f) f.focus();
+    }
+    function pick(k) {
+      if (k === 'back') { menu(true); return; }
+      say(Q[k], true);
+      if (lead.topics.indexOf(Q[k]) < 0 && k !== 'back') lead.topics.push(k);
+      if (k === 'human') {
+        say(Q.a_human);
+        setTimeout(function () { box.remove(); b.style.display = ''; openChat(lead); }, 900);
+        return;
+      }
+      if (k === 'call') { say(Q.a_call); link(Q.call, CAL); }
+      else { say(Q['a_' + k]); link(Q.assess, HOME + '#contact'); }
+      menu(false);
+    }
+    say(Q.hi.replace('{n}', (lead.name || '').split(' ')[0]));
+    menu(true);
   }
 
   function showForm() {
@@ -141,13 +215,13 @@
       } catch (e) {}
       try { localStorage.setItem(KEY, JSON.stringify(lead)); } catch (e) {}
       box.remove(); b.style.display = '';
-      openChat(lead);
+      showBot(lead);
     });
   }
 
   b.addEventListener('click', function () {
     var lead = saved();
-    if (lead && lead.name && lead.email && lead.phone) openChat(lead); else showForm();
+    if (lead && lead.name && lead.email && lead.phone) showBot(lead); else showForm();
   });
   (document.body || html).appendChild(b);
 })();
