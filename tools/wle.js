@@ -32,7 +32,7 @@
   box.appendChild(seg('type',[['sr',T.types.sr[0],T.types.sr[1]],['ma',T.types.ma[0],T.types.ma[1]],['sc',T.types.sc[0],T.types.sc[1]]]));
   box.appendChild(field('N',T.nQ,T.nH,1,200000,1,''));
   box.appendChild(el('span',{'class':'rc-q',text:T.revQ}));
-  box.appendChild(seg('rev',[['two',T.revs.two[0],T.revs.two[1]],['one',T.revs.one[0],T.revs.one[1]]]));
+  box.appendChild(seg('rev',[['two',T.revs.two[0],T.revs.two[1]],['three',T.revs.three[0],T.revs.three[1]]]));
   box.appendChild(field('hpw',T.hQ,T.hH,1,60,1,T.hU));
   var adv=el('details',{'class':'rc-adv'}); adv.appendChild(el('summary',{text:T.adv}));
   adv.appendChild(el('p',{'class':'rc-help',text:T.advH}));
@@ -55,7 +55,7 @@
     err.hidden=!bad; err.textContent=bad;
     if(bad){ res.style.opacity='.35'; return; } res.style.opacity='1';
     var N=Math.round(st.N), nft=Math.max(1,Math.round(N*st.ft/100)), ninc=Math.max(1,Math.round(nft*st.inc/100));
-    var two = st.rev==='two';
+    var two = true, three = st.rev==='three';
     var ph=[
       ['protocol', FIX.protocol],
       ['search', FIX.search],
@@ -74,7 +74,7 @@
     var big=el('p',{'class':'rc-big'}); big.innerHTML=num(Math.round(total))+' <span>'+T.hours+'</span>'; res.appendChild(big);
     res.appendChild(el('p',{'class':'rc-sub',text:T.pace.replace('{h}',num(st.hpw)).replace('{w}',num(Math.ceil(weeks))).replace('{m}',num(months,1))}));
     res.appendChild(el('p',{'class':'rc-help',text:T.flow.replace('{N}',num(N)).replace('{ft}',num(nft)).replace('{inc}',num(ninc))}));
-    if(two) res.appendChild(el('p',{'class':'rc-inv',text:T.second.replace('{x}',num(Math.round(teamExtra)))}));
+    res.appendChild(el('p',{'class':'rc-inv',text:(three?T.second3:T.second).replace('{x}',num(Math.round(teamExtra)))}));
     var cta=el('div',{'class':'cta',style:'justify-content:center;margin-top:16px'});
     cta.appendChild(el('a',{href:CAL,target:'_blank',rel:'noopener',text:T.book,style:'display:inline-block;background:#FFC857;color:#0E2038;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none'}));
     res.appendChild(cta);
