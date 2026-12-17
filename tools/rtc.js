@@ -19,14 +19,15 @@ var ta=el('textarea',{id:'rtc-in',rows:'7',style:'width:100%;font:15px/1.5 ui-mo
 var go=el('button',{type:'button','class':'rc-copy',text:T.run,style:'margin-top:12px;font-size:16px;padding:10px 20px'});box.appendChild(go);
 var err=el('p',{'class':'rc-err',role:'alert'});err.hidden=true;box.appendChild(err);
 var res=el('div',{'class':'rc-res','aria-live':'polite',style:'margin-bottom:36px'});res.hidden=true;root.appendChild(res);
-function j(u){return fetch(u).then(function(r){if(r.status===404)return null;if(!r.ok)throw new Error(r.status);return r.json();});}
+function j1(u){return fetch(u).then(function(r){if(r.status===404)return null;if(!r.ok)throw new Error(r.status);return r.json();});}
+async function j(u){for(var t=0;t<3;t++){try{return await j1(u);}catch(e){if(t===2)throw e;await sleep(800*(t+1));}}}
 function sleep(ms){return new Promise(function(r){setTimeout(r,ms);});}
 go.onclick=async function(){var dois=R.extract(ta.value);err.hidden=true;if(!dois.length){err.hidden=false;err.textContent=T.e.none;return;}if(dois.length>100){dois=dois.slice(0,100);}
  go.disabled=true;res.hidden=false;res.innerHTML='';var prog=el('p',{'class':'rc-lab'});res.appendChild(prog);
  var tb=el('table',{style:'width:100%;border-collapse:collapse;background:#fff;color:#0E2038;font-size:14px;text-align:start'});var h=el('tr');[T.col.doi,T.col.title,T.col.status].forEach(function(x){h.appendChild(el('th',{text:x,style:'padding:8px;border-bottom:2px solid #D6DDE6;text-align:start'}));});tb.appendChild(h);var wrap=el('div',{style:'overflow-x:auto'});wrap.appendChild(tb);res.appendChild(wrap);
  var n={retraction:0,flag:0,ok:0,nf:0,er:0},rows=[];
  for(var i=0;i<dois.length;i++){var d=dois[i];prog.textContent=T.checking.replace('{i}',i+1).replace('{n}',dois.length);var title='',st,flags=[];
-  try{var w=await j(API+'works/'+encodeURIComponent(d)+'?'+MAIL);var nt=await j(API+'works?filter=updates:'+encodeURIComponent(d)+'&rows=20&'+MAIL);
+  try{var w=await j(API+'works/'+encodeURIComponent(d)+'?'+MAIL);var nt=null;try{nt=await j(API+'works?filter=updates:'+d+'&rows=20&'+MAIL);}catch(e2){nt=null;}
    if(!w&&!(nt&&nt.message.items.length)){st='nf';}else{title=w&&w.message.title&&w.message.title[0]||'';flags=R.classify(w&&w.message,nt&&nt.message.items,d);st=flags.length?(flags[0].kind==='retraction'||flags[0].kind==='withdrawal'?'retraction':'flag'):'ok';}}
   catch(e){st='er';}
   n[st]++;var tr=el('tr');tr.appendChild(el('td',{style:'padding:8px;border-bottom:1px solid #EEF2F6;direction:ltr;word-break:break-all'},'<a href="https://doi.org/'+encodeURI(d)+'" target="_blank" rel="noopener">'+d.replace(/</g,'&lt;')+'</a>'));tr.appendChild(el('td',{text:title,style:'padding:8px;border-bottom:1px solid #EEF2F6'}));
