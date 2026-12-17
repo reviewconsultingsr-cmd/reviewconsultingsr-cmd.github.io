@@ -12,6 +12,10 @@
 - [University assignments](https://reviewconsulting.eu/university-assignments/): support in every discipline
 - [Systematic review and meta-analysis help in Nigeria](https://reviewconsulting.eu/systematic-review-help-nigeria/): online support for MSc, PhD and fellowship dissertations and journal publications, including African databases (AJOL, African Index Medicus)
 - [Systematic review and meta-analysis help for researchers in China](https://reviewconsulting.eu/systematic-review-help-china/): PROSPERO or INPLASY protocols, English and Chinese databases (CNKI, Wanfang, VIP, SinoMed), reporting for international journals
+- [Systematic review and meta-analysis help in Saudi Arabia](https://reviewconsulting.eu/systematic-review-help-saudi-arabia/): online methodological support for residents, MSc and PhD students and faculty; Arabic version at https://reviewconsulting.eu/ar/saudi/
+- [Systematic review and meta-analysis help in the UAE](https://reviewconsulting.eu/systematic-review-help-uae/): online support for students and researchers in Dubai, Abu Dhabi and Sharjah; Arabic version at https://reviewconsulting.eu/ar/emirates/
+- [Aide à la revue systématique en France, Belgique, Suisse et au Québec](https://reviewconsulting.eu/fr/revue-systematique-france/): accompagnement méthodologique en français
+- [Συστηματική ανασκόπηση στην Κύπρο](https://reviewconsulting.eu/el/systimatiki-anaskopisi-kypros/): μεθοδολογική υποστήριξη στα ελληνικά
 - [Review Workload Estimator](https://reviewconsulting.eu/tools/review-workload-estimator/): free tool that estimates the hours and weeks a systematic review needs, stage by stage, from the number of records found.
 - [Book a free 30-minute call](https://cal.com/reviewconsulting-jp5vvj/free-consultation)
 
