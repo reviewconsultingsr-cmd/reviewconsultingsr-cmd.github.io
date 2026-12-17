@@ -11,30 +11,30 @@
   var lang = (html.lang || 'en').slice(0, 2);
   var rtl = html.dir === 'rtl';
   var L = {
-    en: { btn: 'Chat with us', title: 'Before we chat', intro: 'Leave your email and mobile so we can reply, even if you leave the page.',
-      name: 'First name', email: 'Email', phone: 'Mobile number', code: 'Code',
+    en: { btn: 'Chat with us', title: 'Before we chat', intro: 'Leave your name, email and mobile so we can reply, even if you leave the page.',
+      name: 'Full name', email: 'Email', phone: 'Mobile number', code: 'Code',
       c1: 'Send me the newsletter and news about free tools by email (optional).',
       c2: 'You may contact me by SMS or WhatsApp about my request and future services (optional).',
       note: 'We use your email and mobile to answer your chat. You can ask us to delete them at any time.',
-      go: 'Start chat', err: 'Please enter a valid email and mobile number.', close: 'Close' },
-    el: { btn: 'Συνομιλία', title: 'Πριν ξεκινήσουμε', intro: 'Αφήστε email και κινητό για να σας απαντήσουμε, ακόμη κι αν κλείσετε τη σελίδα.',
-      name: 'Όνομα', email: 'Email', phone: 'Κινητό', code: 'Κωδ.',
+      go: 'Start chat', err: 'Please enter your name, a valid email and a mobile number.', close: 'Close' },
+    el: { btn: 'Συνομιλία', title: 'Πριν ξεκινήσουμε', intro: 'Αφήστε όνομα, email και κινητό για να σας απαντήσουμε, ακόμη κι αν κλείσετε τη σελίδα.',
+      name: 'Ονοματεπώνυμο', email: 'Email', phone: 'Κινητό', code: 'Κωδ.',
       c1: 'Θέλω να λαμβάνω το newsletter και νέα για δωρεάν εργαλεία με email (προαιρετικό).',
       c2: 'Μπορείτε να επικοινωνήσετε μαζί μου με SMS ή WhatsApp για το αίτημά μου και για μελλοντικές υπηρεσίες (προαιρετικό).',
       note: 'Χρησιμοποιούμε το email και το κινητό σας για να απαντήσουμε στη συνομιλία. Μπορείτε να ζητήσετε τη διαγραφή τους οποτεδήποτε.',
-      go: 'Έναρξη συνομιλίας', err: 'Συμπληρώστε σωστό email και κινητό.', close: 'Κλείσιμο' },
-    fr: { btn: 'Discuter avec nous', title: 'Avant de commencer', intro: 'Laissez votre e-mail et votre mobile pour que nous puissions vous répondre, même si vous quittez la page.',
-      name: 'Prénom', email: 'E-mail', phone: 'Mobile', code: 'Indicatif',
+      go: 'Έναρξη συνομιλίας', err: 'Συμπληρώστε όνομα, σωστό email και κινητό.', close: 'Κλείσιμο' },
+    fr: { btn: 'Discuter avec nous', title: 'Avant de commencer', intro: 'Laissez votre nom, votre e-mail et votre mobile pour que nous puissions vous répondre, même si vous quittez la page.',
+      name: 'Nom et prénom', email: 'E-mail', phone: 'Mobile', code: 'Indicatif',
       c1: "Je souhaite recevoir la newsletter et les nouveaux outils gratuits par e-mail (facultatif).",
       c2: "Vous pouvez me contacter par SMS ou WhatsApp au sujet de ma demande et de vos services (facultatif).",
       note: 'Nous utilisons votre e-mail et votre mobile pour répondre à votre message. Vous pouvez demander leur suppression à tout moment.',
-      go: 'Démarrer la discussion', err: 'Veuillez saisir un e-mail et un numéro de mobile valides.', close: 'Fermer' },
-    ar: { btn: 'تحدث معنا', title: 'قبل أن نبدأ', intro: 'اترك بريدك الإلكتروني ورقم هاتفك المحمول حتى نتمكن من الرد عليك حتى لو غادرت الصفحة.',
-      name: 'الاسم الأول', email: 'البريد الإلكتروني', phone: 'رقم الجوال', code: 'الرمز',
+      go: 'Démarrer la discussion', err: 'Veuillez saisir votre nom, un e-mail et un numéro de mobile valides.', close: 'Fermer' },
+    ar: { btn: 'تحدث معنا', title: 'قبل أن نبدأ', intro: 'اترك اسمك وبريدك الإلكتروني ورقم هاتفك المحمول حتى نتمكن من الرد عليك حتى لو غادرت الصفحة.',
+      name: 'الاسم الكامل', email: 'البريد الإلكتروني', phone: 'رقم الجوال', code: 'الرمز',
       c1: 'أرسلوا لي النشرة البريدية وأخبار الأدوات المجانية عبر البريد الإلكتروني (اختياري).',
       c2: 'يمكنكم التواصل معي عبر الرسائل القصيرة أو واتساب بخصوص طلبي وخدماتكم المستقبلية (اختياري).',
       note: 'نستخدم بريدك الإلكتروني ورقم جوالك للرد على محادثتك. يمكنك طلب حذفها في أي وقت.',
-      go: 'ابدأ المحادثة', err: 'يرجى إدخال بريد إلكتروني ورقم جوال صحيحين.', close: 'إغلاق' }
+      go: 'ابدأ المحادثة', err: 'يرجى إدخال الاسم وبريد إلكتروني ورقم جوال صحيحين.', close: 'إغلاق' }
   };
   var T = L[lang] || L.en;
   var defCode = { el: '+30', fr: '+33', ar: '+966' }[lang] || '';
@@ -101,7 +101,7 @@
     hd.appendChild(x); box.appendChild(hd);
     var f = el('form', { novalidate: '' });
     f.appendChild(el('p', {}, T.intro));
-    var ln = el('label', {}, T.name); var iname = el('input', { type: 'text', name: 'name', autocomplete: 'given-name' }); ln.appendChild(iname); f.appendChild(ln);
+    var ln = el('label', {}, T.name + ' *'); var iname = el('input', { type: 'text', name: 'name', required: '', autocomplete: 'name' }); ln.appendChild(iname); f.appendChild(ln);
     var le = el('label', {}, T.email + ' *'); var iem = el('input', { type: 'email', name: 'email', required: '', autocomplete: 'email', inputmode: 'email' }); le.appendChild(iem); f.appendChild(le);
     var row = el('div', { class: 'row' });
     var lc = el('label', {}, T.code + ' *'); var icode = el('input', { type: 'tel', name: 'code', required: '', placeholder: '+30', value: defCode, autocomplete: 'tel-country-code' }); lc.appendChild(icode);
@@ -123,11 +123,12 @@
       var code = icode.value.replace(/[^\d+]/g, '');
       if (code && code.charAt(0) !== '+') code = '+' + code;
       var num = iph.value.replace(/\D/g, '').replace(/^0+(?=\d{6})/, '');
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || !/^\+\d{1,4}$/.test(code) || num.length < 6 || num.length > 14) { er.textContent = T.err; return; }
+      if (iname.value.trim().length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || !/^\+\d{1,4}$/.test(code) || num.length < 6 || num.length > 14) { er.textContent = T.err; return; }
       var lead = { email: email, name: iname.value.trim(), phone: code + num, nl: c1.checked, sms: c2.checked };
       try {
         var p = new URLSearchParams();
         p.set('EMAIL', email);
+        p.set('FIRSTNAME', lead.name);
         p.set('SMS__COUNTRY_CODE', code);
         p.set('SMS', num);
         if (lead.nl) p.set('NEWSLETTER_CONSENT', '1');
@@ -146,7 +147,7 @@
 
   b.addEventListener('click', function () {
     var lead = saved();
-    if (lead && lead.email && lead.phone) openChat(lead); else showForm();
+    if (lead && lead.name && lead.email && lead.phone) openChat(lead); else showForm();
   });
   (document.body || html).appendChild(b);
 })();
