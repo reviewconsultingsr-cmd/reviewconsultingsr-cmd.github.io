@@ -7,6 +7,7 @@
   var FORM = 'https://0d967963.sibforms.com/serve/MUIFAB591yXOQ4coFfhjSQkulGxVq3YNSVPphow4BnUrh_YNGp3DtudgyBWk3VUMmjWaDTUiYqStuwRu3spf8eO43_zuyoL-E01klX6atKMXxWLBCj5HLxalNSl6-adMNCR1hbOMyFgSKaVuxLivxGYuPMsJUalxW2fBFieRVZDMGxtW9NBWPQgdmcZeQFUxQzroapOsmrCbpqsGPA==';
   var CHAT_ID = '6af8878aa483df622900cc9a';
   var KEY = 'rc_chat_lead';
+  var NEWSLETTER = 'https://0d967963.sibforms.com/serve/MUIFAG-Lng7GbVeFFwYb02ZLHmMB1LYnRk-PgeRmJgF0BUIYavuMZVjGryLaYrCpLAQNWvA5P12eav_4q1r0rX4eo3P2rx0suCs290TZBaHO5o9kNJRit3EXoouHXWm0R2AQGrQvIrA6WQ__quB1tOYBxXSgQJvcjnKd9NBXcqbuGtOE0TYRURHSJFqJiNUFdVMeyqS0kMiRSl6pvA==';
   var NOTIFY = 'https://script.google.com/macros/s/AKfycbwTPPy3EmPT0bE3Cc7efUi2Nzh9yl2mxcg_EvCCsn5X8-7gh6nbkYyXF2KoEqkT9cbF/exec';
   var html = document.documentElement;
   var lang = (html.lang || 'en').slice(0, 2);
@@ -214,6 +215,16 @@
         p.set('html_type', 'simple');
         fetch(FORM, { method: 'POST', mode: 'no-cors', body: p });
       } catch (e) {}
+      if (lead.nl) {
+        try {
+          var q = new URLSearchParams();
+          q.set('EMAIL', email);
+          q.set('email_address_check', '');
+          q.set('locale', 'en');
+          q.set('html_type', 'simple');
+          fetch(NEWSLETTER, { method: 'POST', mode: 'no-cors', body: q });
+        } catch (e) {}
+      }
       try {
         var n = new URLSearchParams();
         n.set('_subject', 'New chat lead: ' + lead.name);
