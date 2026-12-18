@@ -23,6 +23,8 @@
 - [Guide: estimating a hazard ratio and its SE](https://reviewconsulting.eu/guides/estimate-hazard-ratio/): from a confidence interval, a p-value or the number of events
 - [Guide: corrected covered area (CCA)](https://reviewconsulting.eu/guides/corrected-covered-area/): measuring overlap between reviews in an umbrella review
 - [Guide: checking a review for retracted studies](https://reviewconsulting.eu/guides/check-retracted-studies/): using DOIs and Crossref data
+- [Guide: completing the PRISMA 2020 checklist](https://reviewconsulting.eu/guides/prisma-2020-checklist-how-to/): section by section, with common mistakes
+- [Guide: meta-analysis in R with metafor](https://reviewconsulting.eu/guides/meta-analysis-in-r/): step-by-step code for a random-effects meta-analysis
 - [Aide à la revue systématique en France, Belgique, Suisse et au Québec](https://reviewconsulting.eu/fr/revue-systematique-france/): accompagnement méthodologique en français
 - [Συστηματική ανασκόπηση στην Κύπρο](https://reviewconsulting.eu/el/systimatiki-anaskopisi-kypros/): μεθοδολογική υποστήριξη στα ελληνικά
 - [Review Workload Estimator](https://reviewconsulting.eu/tools/review-workload-estimator/): free tool that estimates the hours and weeks a systematic review needs, stage by stage, from the number of records found.
