@@ -54,6 +54,7 @@
 - [Thesis topics: 40 ideas and how to choose](https://reviewconsulting.eu/guides/thesis-topics/)
 - [Free Systematic Review Starter Kit](https://reviewconsulting.eu/#kit)
 - [How to write a term paper](https://reviewconsulting.eu/guides/how-to-write-a-term-paper/): the 8 steps of a university term paper (semester paper), the standard structure with a word budget, a worked example outline and common mistakes. Also in Greek (εργασία εξαμήνου), French (dossier universitaire) and Arabic (البحث الفصلي).
+- [Free statistics course](https://reviewconsulting.eu/statistics-course/): short lessons with video, SPSS steps, R code, quiz and free tools, from data exploration and normality to regression and meta-analysis. Also in Greek, French and Arabic.
 
 ## Other languages
 
