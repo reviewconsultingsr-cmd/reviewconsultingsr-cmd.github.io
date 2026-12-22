@@ -535,7 +535,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -546,7 +546,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -557,7 +557,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -568,7 +568,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2633,5 +2633,49 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/guides/thesis-conclusion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/symperasmata-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/conclusion-memoire/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-khatima-wal-tawsiyat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/odigos/symperasmata-diplomatikis/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/symperasmata-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/conclusion-memoire/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-khatima-wal-tawsiyat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/guide/conclusion-memoire/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/symperasmata-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/conclusion-memoire/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-khatima-wal-tawsiyat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/dalil/al-khatima-wal-tawsiyat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/symperasmata-diplomatikis/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/conclusion-memoire/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-khatima-wal-tawsiyat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/thesis-conclusion/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
