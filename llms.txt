@@ -6,6 +6,7 @@
 
 - [Systematic review help](https://reviewconsulting.eu/systematic-review-help/): PICO question, PROSPERO protocol, search strategy, screening, risk of bias, GRADE and PRISMA 2020 reporting
 - [Meta-analysis help](https://reviewconsulting.eu/meta-analysis-help/): statistical analysis in R and SPSS, forest and funnel plots, heterogeneity, sensitivity and subgroup analyses
+- [Statistical analysis help](https://reviewconsulting.eu/statistical-analysis-help/): choosing the right statistical test, sample size with G*Power, SPSS and R, interpreting output and reporting results in APA 7 for bachelor's, master's and PhD theses (also in [Greek](https://reviewconsulting.eu/el/statistiki-analysi/), [French](https://reviewconsulting.eu/fr/analyse-statistique/) and [Arabic](https://reviewconsulting.eu/ar/tahlil-ihsai/))
 - [PhD thesis support](https://reviewconsulting.eu/phd-thesis-support/): methodology, systematic reviews and statistics for doctoral theses
 - [Thesis support](https://reviewconsulting.eu/thesis-support/): master's theses and dissertations
 - [Bachelor's thesis help](https://reviewconsulting.eu/bachelor-thesis/): topic, literature review, methodology and statistics
@@ -51,11 +52,12 @@
 - [How to write a thesis results chapter](https://reviewconsulting.eu/guides/results-chapter/): 6-step structure, an APA 7 example sentence, tables and figures and the most common mistakes. Also in Greek, French and Arabic.
 - [Thematic analysis: 6 phases with an example](https://reviewconsulting.eu/guides/thematic-analysis/): Braun and Clarke's 6 phases, a worked example from quotes to codes to themes, rigour and common mistakes. Also in Greek, French and Arabic.
 - [How to write a thesis discussion chapter](https://reviewconsulting.eu/guides/discussion-chapter/): 7-step structure, a worked example paragraph, comparing with earlier studies, limitations and useful phrases. Also in Greek, French and Arabic.
+- [How to write a thesis conclusion and recommendations](https://reviewconsulting.eu/guides/thesis-conclusion/)
 - [Thesis topics: 40 ideas and how to choose](https://reviewconsulting.eu/guides/thesis-topics/)
 - [Free Systematic Review Starter Kit](https://reviewconsulting.eu/#kit)
 - [How to write a term paper](https://reviewconsulting.eu/guides/how-to-write-a-term-paper/): the 8 steps of a university term paper (semester paper), the standard structure with a word budget, a worked example outline and common mistakes. Also in Greek (εργασία εξαμήνου), French (dossier universitaire) and Arabic (البحث الفصلي).
 - [How to report statistics in APA 7](https://reviewconsulting.eu/guides/report-statistics-apa/): the APA 7 rules for numbers and symbols, copy-ready templates for the t-test, Mann-Whitney, ANOVA, Kruskal-Wallis, chi-square, correlation, linear, logistic and Cox regression and meta-analysis, with real SPSS examples. Also in Greek, French and Arabic.
-- [Free statistics course](https://reviewconsulting.eu/statistics-course/): short lessons with video, SPSS steps, R code, quiz and free tools, 9 lessons: data exploration and normality, t-test and Mann-Whitney, ANOVA and Kruskal-Wallis, chi-square and Fisher, correlation, linear regression, logistic regression, survival analysis (Kaplan-Meier, Cox) and meta-analysis. Also in Greek, French and Arabic.
+- [Free statistics course](https://reviewconsulting.eu/statistics-course/) (also in [Greek](https://reviewconsulting.eu/el/mathima-statistikis/), [French](https://reviewconsulting.eu/fr/cours-statistiques/) and [Arabic](https://reviewconsulting.eu/ar/dawra-ihsa/)): short lessons with video, SPSS steps, R code, quiz and free tools, 9 lessons: data exploration and normality, t-test and Mann-Whitney, ANOVA and Kruskal-Wallis, chi-square and Fisher, correlation, linear regression, logistic regression, survival analysis (Kaplan-Meier, Cox) and meta-analysis. Also in Greek, French and Arabic.
 
 ## Other languages
 
