@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Review Consulting//Live//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:live-20261226@reviewconsulting.eu
+DTSTAMP:20261223T090000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T184500Z
+SUMMARY:Live: From Research Question to Protocol in 30 Minutes (Review Cons
+ ulting)
+DESCRIPTION:Free live clinic on systematic reviews by Review Consulting: fr
+ om a broad topic to a clear PICO question\, eligibility criteria\, a worki
+ ng PubMed search and a protocol ready for PROSPERO. Bring your question fo
+ r the live Q&A.\n\nWatch live: https://www.youtube.com/watch?v=QokK5azhqUY
+ \nFree resources: https://reviewconsulting.eu
+LOCATION:https://www.youtube.com/watch?v=QokK5azhqUY
+URL:https://www.youtube.com/watch?v=QokK5azhqUY
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Review Consulting live starts in 15 minutes
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
