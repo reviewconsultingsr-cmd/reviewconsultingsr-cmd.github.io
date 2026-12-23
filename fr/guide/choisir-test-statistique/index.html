@@ -354,7 +354,7 @@ pre{border-radius:6px!important}
 </tbody></table></div>
 
 <h2 id="s3">3. Tests paramétriques ou non paramétriques ?</h2>
-<p>Les tests paramétriques (t de Student, ANOVA, Pearson) supposent une distribution approximativement normale de la variable, ou des résidus. Vérifiez-la avec un histogramme, un diagramme Q-Q et le test de Shapiro-Wilk. Pour le t de Student et l'ANOVA, vérifiez aussi l'égalité des variances avec le test de Levene : SPSS l'affiche automatiquement et propose une version corrigée (Welch) si elle n'est pas respectée.</p>
+<p>Les tests paramétriques (t de Student, ANOVA, Pearson) supposent une distribution approximativement normale de la variable, ou des résidus. Vérifiez-la avec un histogramme, un diagramme Q-Q et le test de Shapiro-Wilk. Lisez les graphiques avant le test : le Shapiro-Wilk sert à confirmer ce que montrent déjà l'histogramme et le diagramme Q-Q, groupe par groupe, car il signale des écarts sans importance dans les grands échantillons et peut manquer une asymétrie nette dans les petits (Ghasemi &amp; Zahediasl, 2012). Pour le t de Student et l'ANOVA, vérifiez aussi l'égalité des variances avec le test de Levene : SPSS l'affiche automatiquement et propose une version corrigée (Welch) si elle n'est pas respectée.</p>
 <p>Si vos données sont très asymétriques, ordinales (échelle de Likert analysée item par item) ou si l'échantillon est petit, choisissez la colonne non paramétrique.</p>
 
 <h2 id="s4">4. Où trouver chaque test dans SPSS</h2>
@@ -390,11 +390,13 @@ pre{border-radius:6px!important}
 <li>Utiliser un test pour échantillons indépendants sur des mesures avant/après.</li>
 <li>Rapporter seulement « p &lt; 0,05 » sans taille d'effet ni intervalle de confiance.</li>
 <li>Interpréter une corrélation comme une relation de cause à effet.</li>
+<li>Juger la normalité sur la seule valeur p du Shapiro-Wilk, ou sur l'ensemble des données au lieu de chaque groupe.</li>
 </ol>
 
 <p>Avant de choisir un test, vérifiez que votre échantillon est suffisant : voyez <a href="/fr/guide/taille-echantillon/">comment calculer la taille d'échantillon</a>.</p>
 <p>Besoin d'aide sur vos propres données ? Voir notre <a href="/fr/analyse-statistique/">aide à l'analyse statistique</a> pour mémoire et thèse.</p>
 <p>Avant de choisir un test, décrivez votre échantillon et vérifiez chaque distribution : consultez notre guide des <a href="/fr/guide/statistiques-descriptives-spss/">statistiques descriptives sur SPSS</a>.</p>
+<div class="ytw"><h2>Voir la vidéo (en anglais) : How to Start a Statistical Analysis in SPSS: Normality and Which Test</h2><button type="button" class="ytf v" data-id="HekfszZCH-U" aria-label="Lire la vidéo: How to Start a Statistical Analysis in SPSS: Normality and Which Test"><img src="https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg" alt="How to Start a Statistical Analysis in SPSS: Normality and Which Test" loading="lazy" width="480" height="360"><span></span></button><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "How to Start a Statistical Analysis in SPSS: Normality and Which Test | Review Consulting, https://reviewconsulting.eu", "thumbnailUrl": "https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg", "uploadDate": "2026-12-21T12:00:00+00:00", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "contentUrl": "https://www.youtube.com/watch?v=HekfszZCH-U"}</script></div>
 <h2>Questions fréquentes</h2>
 <details><summary>Comment savoir si mes données suivent une loi normale ?</summary><p>Regardez d'abord l'histogramme et le diagramme Q-Q, puis le test de Shapiro-Wilk (Analyse › Statistiques descriptives › Explorer dans SPSS). Avec de grands échantillons, ce test devient significatif pour de très petits écarts : jugez avec les graphiques autant qu'avec la p-valeur.</p></details>
 <details><summary>Que faire si mes données ne sont pas normales ?</summary><p>Utilisez l'équivalent non paramétrique : Mann-Whitney au lieu du t de Student, Wilcoxon au lieu du t apparié, Kruskal-Wallis au lieu de l'ANOVA, Spearman au lieu de Pearson. Avec des échantillons assez grands, les tests paramétriques restent souvent robustes.</p></details>
@@ -418,6 +420,7 @@ pre{border-radius:6px!important}
 <div class="refs">
 <p>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</p>
 <p>Field, A. (2018). <em>Discovering statistics using IBM SPSS Statistics</em> (5th ed.). SAGE.</p>
+<p>Ghasemi, A., &amp; Zahediasl, S. (2012). Normality tests for statistical analysis: A guide for non-statisticians. <em>International Journal of Endocrinology and Metabolism</em>, <em>10</em>(2), 486–489. https://doi.org/10.5812/ijem.3505</p>
 </div>
 </div></section>
 
