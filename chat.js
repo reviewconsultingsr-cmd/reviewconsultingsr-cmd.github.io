@@ -249,3 +249,9 @@
   });
   (document.body || html).appendChild(b);
 })();
+
+/* Holiday look (lights, greeting, light snow) until the end of 10 January 2027, Athens time. */
+(function () {
+  if (Date.now() >= Date.parse('2027-01-10T22:00:00Z')) return;
+  var s = document.createElement('script'); s.src = '/festive.js?v=1'; s.defer = true; document.head.appendChild(s);
+})();
