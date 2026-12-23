@@ -44,7 +44,7 @@ input[type=email]:focus-visible,.btn:focus-visible,.dl a:focus-visible{outline:3
 <main>
 <img class="hero" src="/live/xmas.png" alt="Christmas live: from research question to protocol" width="1200" height="630">
 <h1>🎁 Your Christmas gift: the Protocol Starter Pack</h1>
-<p>Thank you for joining our live. Here is everything you need to go from a broad topic to a protocol ready for registration:</p>
+<p>For everyone who joins our Christmas live. Here is everything you need to go from a broad topic to a protocol ready for registration:</p>
 <ul>
 <li>PICO, PCC or PEO: which framework fits your review</li>
 <li>Question worksheet: your question in one sentence</li>
@@ -65,15 +65,26 @@ input[type=email]:focus-visible,.btn:focus-visible,.dl a:focus-visible{outline:3
 </div>
 <div class="dl" id="dl">
 <p><b>Merry Christmas! 🎄</b> Your pack is ready:</p>
-<a href="/live/gift/protocol-starter-pack-review-consulting.docx" download>Protocol Starter Pack (Word) <small>to fill in</small></a>
-<a href="/live/gift/protocol-starter-pack-review-consulting.pdf" target="_blank" rel="noopener">Protocol Starter Pack (PDF) <small>to read or print</small></a>
+<div id="links"></div>
+</div>
+<div class="card" id="locked" style="display:none;text-align:center">
+<p style="font-size:44px;margin:0">🔒</p>
+<p><b>This gift unlocks when the live starts.</b></p>
+<p id="lk-when" style="color:#4E5D71">Saturday 26 December 2026, 18:00 GMT</p>
+<p id="lk-left" style="font-size:22px;font-weight:700;color:#C8102E"></p>
+<p><a href="https://reviewconsulting.eu/live/" style="color:#1C7A70;font-weight:600">Add the live to your calendar</a></p>
 </div>
 <p class="note">Want a second pair of eyes on your protocol? <a href="https://reviewconsulting.eu/#contact">Free assessment</a>. Our support is methodological: the work stays yours. Like and subscribe on <a href="https://www.youtube.com/@ReviewConsultingSR?sub_confirmation=1" target="_blank" rel="noopener">YouTube @ReviewConsultingSR</a> for the next lives.</p>
 </main>
 <script>
 (function(){
+var START=Date.parse('2026-12-26T18:00:00Z');
+function links(){var k='454b5281f671',h='';[['docx','Protocol Starter Pack (Word)','to fill in'],['pdf','Protocol Starter Pack (PDF)','to read or print']].forEach(function(x){h+='<a href="/live/gift/pack-'+k+'.'+x[0]+'" '+(x[0]==='docx'?'download':'target="_blank" rel="noopener"')+'>'+x[1]+' <small>'+x[2]+'</small></a>';});document.getElementById('links').innerHTML=h;}
+if(Date.now()<START){document.getElementById('formCard').style.display='none';document.getElementById('locked').style.display='block';
+ try{document.getElementById('lk-when').textContent='Saturday 26 December 2026, 18:00 GMT ('+new Date(START).toLocaleString(undefined,{weekday:'short',hour:'2-digit',minute:'2-digit',timeZoneName:'short'})+' your time)';}catch(e){}
+ var tick=function(){var d=START-Date.now();if(d<=0){location.reload();return;}var D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);document.getElementById('lk-left').textContent='Opens in '+D+'d '+H+'h '+M+'m';};tick();setInterval(tick,30000);return;}
 var f=document.getElementById('giftForm'),err=document.getElementById('err');
-function show(){document.getElementById('formCard').style.display='none';document.getElementById('dl').style.display='block';}
+function show(){links();document.getElementById('formCard').style.display='none';document.getElementById('dl').style.display='block';}
 try{if(localStorage.getItem('rc_gift')==='1')show();}catch(e){}
 f.addEventListener('submit',function(e){
  e.preventDefault();
