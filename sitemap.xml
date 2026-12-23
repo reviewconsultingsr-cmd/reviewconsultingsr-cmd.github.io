@@ -319,7 +319,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/sujets-memoire/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/mawadie-rasail/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/thesis-topics/"/>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -376,7 +376,7 @@
   </url>
   <url>
     <loc>https://reviewconsulting.eu/fr/guide/revue-systematique-etapes/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -418,7 +418,7 @@
   </url>
   <url>
     <loc>https://reviewconsulting.eu/guides/prospero-protocol/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -854,7 +854,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/projet-de-recherche/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/khittat-al-bahth/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/research-proposal/"/>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1401,7 +1401,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/normes-apa-7/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/tawthiq-apa-7/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/apa-7-referencing/"/>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2783,5 +2783,21 @@
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/aide-memoire-maroc/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/aide-memoire-algerie/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/aide-memoire-tunisie/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/misr/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>
