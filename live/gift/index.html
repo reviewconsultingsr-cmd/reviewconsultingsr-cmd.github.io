@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your Christmas gift: Protocol Starter Pack | Review Consulting</title>
+<meta name="description" content="Free Protocol Starter Pack for everyone who joined the Review Consulting Christmas live: framework, question worksheet, eligibility criteria, PubMed search builder and a PRISMA-P protocol template.">
+<meta property="og:title" content="Your Christmas gift: the Protocol Starter Pack">
+<meta property="og:image" content="https://reviewconsulting.eu/live/xmas.png">
+<link rel="icon" href="/rc-logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Literata:opsz,wght@7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E2038;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--red:#C8102E;--white:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--mist);color:var(--ink);font:400 17px/1.55 Commissioner,system-ui,sans-serif}
+header{background:var(--ink);padding:14px 20px}
+header a{color:#fff;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:10px}
+header svg{width:30px;height:30px}
+.stripe{height:8px;background:repeating-linear-gradient(90deg,#C8102E 0 30px,#fff 30px 60px,#1E8C4E 60px 90px,#fff 90px 120px)}
+main{max-width:640px;margin:0 auto;padding:26px 20px 60px}
+img.hero{width:100%;height:auto;border-radius:14px;display:block}
+h1{font-family:Literata,Georgia,serif;font-weight:600;font-size:30px;line-height:1.25;margin:22px 0 8px}
+ul{padding-left:20px}
+.card{background:#fff;border:1.5px solid var(--rule);border-radius:12px;padding:20px;margin-top:20px}
+label{display:block;font-weight:600;margin-bottom:6px}
+input[type=email]{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--rule);border-radius:10px}
+input[type=email]:focus-visible,.btn:focus-visible,.dl a:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--slate);margin:14px 0}
+.consent input{margin-top:4px;width:18px;height:18px}
+.btn{font:700 17px Commissioner,sans-serif;border:0;border-radius:10px;padding:14px 24px;background:var(--red);color:#fff;cursor:pointer;width:100%}
+.err{color:#B42318;font-size:14px;min-height:20px;margin-top:8px}
+.dl{display:none}
+.dl a{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid var(--rule);border-radius:10px;padding:14px 16px;margin-top:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.dl a:hover{border-color:var(--teal)}
+.dl small{color:var(--slate);font-weight:400}
+.note{font-size:14px;color:var(--slate);margin-top:24px}
+.note a{color:var(--teal)}
+</style>
+</head>
+<body>
+<header><a href="https://reviewconsulting.eu"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E2038"/><polygon points="100,30 124,66 76,66" fill="#40C4B4"/><polygon points="73,72 127,72 148,104 52,104" fill="#F5F7FA"/><polygon points="48,110 152,110 172,142 28,142" fill="#F5F7FA" fill-opacity=".7"/></svg>Review Consulting</a></header>
+<div class="stripe" aria-hidden="true"></div>
+<main>
+<img class="hero" src="/live/xmas.png" alt="Christmas live: from research question to protocol" width="1200" height="630">
+<h1>🎁 Your Christmas gift: the Protocol Starter Pack</h1>
+<p>Thank you for joining our live. Here is everything you need to go from a broad topic to a protocol ready for registration:</p>
+<ul>
+<li>PICO, PCC or PEO: which framework fits your review</li>
+<li>Question worksheet: your question in one sentence</li>
+<li>Eligibility criteria two reviewers apply the same way</li>
+<li>PubMed search builder with a worked example</li>
+<li>Protocol template aligned with PRISMA-P 2015, ready for PROSPERO or OSF</li>
+<li>Final checklist before you register</li>
+</ul>
+<div class="card" id="formCard">
+<form id="giftForm" novalidate>
+<label for="em">Your email</label>
+<input type="email" id="em" autocomplete="email" placeholder="name@university.edu" required>
+<input type="text" id="hp" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<label class="consent"><input type="checkbox" id="ok"> <span>Send me the pack and the Review Consulting newsletter with practical tips on systematic reviews and meta-analysis. Unsubscribe anytime.</span></label>
+<button class="btn" type="submit">Get my free pack</button>
+<div class="err" id="err" role="alert"></div>
+</form>
+</div>
+<div class="dl" id="dl">
+<p><b>Merry Christmas! 🎄</b> Your pack is ready:</p>
+<a href="/live/gift/protocol-starter-pack-review-consulting.docx" download>Protocol Starter Pack (Word) <small>to fill in</small></a>
+<a href="/live/gift/protocol-starter-pack-review-consulting.pdf" target="_blank" rel="noopener">Protocol Starter Pack (PDF) <small>to read or print</small></a>
+</div>
+<p class="note">Want a second pair of eyes on your protocol? <a href="https://reviewconsulting.eu/#contact">Free assessment</a>. Our support is methodological: the work stays yours. Like and subscribe on <a href="https://www.youtube.com/@ReviewConsultingSR?sub_confirmation=1" target="_blank" rel="noopener">YouTube @ReviewConsultingSR</a> for the next lives.</p>
+</main>
+<script>
+(function(){
+var f=document.getElementById('giftForm'),err=document.getElementById('err');
+function show(){document.getElementById('formCard').style.display='none';document.getElementById('dl').style.display='block';}
+try{if(localStorage.getItem('rc_gift')==='1')show();}catch(e){}
+f.addEventListener('submit',function(e){
+ e.preventDefault();
+ var em=document.getElementById('em').value.trim();
+ if(!/^\S+@\S+\.\S+$/.test(em)){err.textContent='Please enter a valid email.';return;}
+ if(!document.getElementById('ok').checked){err.textContent='Please tick the box so we can send you the pack.';return;}
+ if(document.getElementById('hp').value){return;}
+ err.textContent='';
+ try{var bv=new URLSearchParams();bv.set('EMAIL',em);bv.set('email_address_check','');bv.set('locale','en');
+ fetch('https://0d967963.sibforms.com/serve/MUIFAG-Lng7GbVeFFwYb02ZLHmMB1LYnRk-PgeRmJgF0BUIYavuMZVjGryLaYrCpLAQNWvA5P12eav_4q1r0rX4eo3P2rx0suCs290TZBaHO5o9kNJRit3EXoouHXWm0R2AQGrQvIrA6WQ__quB1tOYBxXSgQJvcjnKd9NBXcqbuGtOE0TYRURHSJFqJiNUFdVMeyqS0kMiRSl6pvA==',{method:'POST',mode:'no-cors',body:bv}).catch(function(){});}catch(x){}
+ try{localStorage.setItem('rc_gift','1');}catch(x){}
+ show();
+});
+})();
+</script>
+</body>
+</html>
