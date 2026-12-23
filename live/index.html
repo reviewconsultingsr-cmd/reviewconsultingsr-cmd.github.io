@@ -41,12 +41,15 @@ h2{font-size:18px;margin:0 0 10px}
 ul{padding-left:20px;margin:8px 0 0}
 .note{font-size:14px;color:var(--slate);margin-top:26px}
 .note a{color:var(--teal)}
+.cd{display:flex;gap:10px;justify-content:space-between;margin:18px 0 6px}.cd div{flex:1;background:#0E2038;color:#fff;border-radius:12px;padding:12px 4px;text-align:center}.cd b{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}.cd span{font-size:13px;color:#40C4B4;letter-spacing:.04em}.cdl{font-weight:700;color:#C8102E;margin:16px 0 0;font-size:15px}
 </style>
 </head>
 <body>
 <header><a href="https://reviewconsulting.eu"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E2038"/><polygon points="100,30 124,66 76,66" fill="#40C4B4"/><polygon points="73,72 127,72 148,104 52,104" fill="#F5F7FA"/><polygon points="48,110 152,110 172,142 28,142" fill="#F5F7FA" fill-opacity=".7"/></svg>Review Consulting</a></header>
 <main>
-<img class="thumb" src="/live/thumb.png" alt="Live: Question to Protocol, Saturday 26 December" width="1280" height="720">
+<img class="thumb" src="/live/xmas.png" alt="Christmas live: Question to Protocol, Saturday 26 December" width="1200" height="630">
+<p class="cdl" id="cdl">🎄 THE LIVE STARTS IN</p><div class="cd" id="cd" aria-live="off"><div><b id="cdD">0</b><span>DAYS</span></div><div><b id="cdH">0</b><span>HOURS</span></div><div><b id="cdM">0</b><span>MINUTES</span></div><div><b id="cdS">0</b><span>SECONDS</span></div></div>
+
 <h1>Free live: from research question to protocol in 30 minutes</h1>
 <p>One live example, step by step, from a broad topic to a protocol ready for registration. Then we answer your questions.</p>
 <ul><li>PICO, PCC or PEO: which framework fits your review</li><li>Eligibility criteria two reviewers apply the same way</li><li>Building and testing a PubMed search string</li><li>Writing the protocol (PRISMA-P) and registering on PROSPERO</li><li>Live Q&amp;A: bring your topic</li></ul>
@@ -64,5 +67,6 @@ ul{padding-left:20px;margin:8px 0 0}
 <p class="note">Free, in English, no sign-up needed. Like and subscribe on <a href="https://www.youtube.com/@ReviewConsultingSR?sub_confirmation=1" target="_blank" rel="noopener">YouTube @ReviewConsultingSR</a> for the next lives. Need support with your own systematic review? <a href="https://reviewconsulting.eu/#contact">Free assessment</a>.</p>
 </main>
 <script>(function(){try{var s=new Date('2026-12-26T18:00:00Z');var t=s.toLocaleString(undefined,{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZoneName:'short'});document.getElementById('loc').textContent='In your time zone: '+t;if(Date.now()>=s-600000)document.getElementById('yt').textContent='We are live now: join on YouTube'}catch(e){}})();</script>
+<script>(function(){var S=Date.parse('2026-12-26T18:00:00Z'),E=Date.parse('2026-12-26T19:00:00Z');function p(n){return n<10?'0'+n:''+n}function t(){var d=S-Date.now();if(d<=0){document.getElementById('cd').style.display='none';document.getElementById('cdl').textContent=Date.now()<E?'🔴 WE ARE LIVE NOW':'Thank you for joining. The recording is on our YouTube channel.';return}document.getElementById('cdD').textContent=Math.floor(d/864e5);document.getElementById('cdH').textContent=p(Math.floor(d%864e5/36e5));document.getElementById('cdM').textContent=p(Math.floor(d%36e5/6e4));document.getElementById('cdS').textContent=p(Math.floor(d%6e4/1e3))}t();setInterval(t,1000)})();</script>
 </body>
 </html>
