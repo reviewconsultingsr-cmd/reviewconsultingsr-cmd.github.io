@@ -1,4 +1,4 @@
-/* Review Consulting client portal (Firebase Auth + Cloud Firestore, no-cost Spark plan) */
+/* Review Consulting portal (Firebase Auth + Cloud Firestore, no-cost Spark plan) */
 const SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
 const ADMIN = 'reviewconsultingsr@gmail.com';
 const NOTIFY = 'https://script.google.com/macros/s/AKfycbyS2VUB3LV9w6w1fUVrwNCHb0rOuppLYg5mIIjm5AsWTMSnztZBIRYUmbmHDxB67LPemw/exec'; /* Google Apps Script: short email notice to the other side */
