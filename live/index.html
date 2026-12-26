@@ -68,5 +68,6 @@ ul{padding-left:20px;margin:8px 0 0}
 </main>
 <script>(function(){try{var s=new Date('2026-12-26T18:00:00Z');var t=s.toLocaleString(undefined,{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZoneName:'short'});document.getElementById('loc').textContent='In your time zone: '+t;if(Date.now()>=s-600000)document.getElementById('yt').textContent='We are live now: join on YouTube'}catch(e){}})();</script>
 <script>(function(){var S=Date.parse('2026-12-26T18:00:00Z'),E=Date.parse('2026-12-26T19:00:00Z');function p(n){return n<10?'0'+n:''+n}function t(){var d=S-Date.now();if(d<=0){document.getElementById('cd').style.display='none';document.getElementById('cdl').textContent=Date.now()<E?'🔴 WE ARE LIVE NOW':'Thank you for joining. The recording is on our YouTube channel.';return}document.getElementById('cdD').textContent=Math.floor(d/864e5);document.getElementById('cdH').textContent=p(Math.floor(d%864e5/36e5));document.getElementById('cdM').textContent=p(Math.floor(d%36e5/6e4));document.getElementById('cdS').textContent=p(Math.floor(d%6e4/1e3))}t();setInterval(t,1000)})();</script>
+<script src="/ga.js" defer></script>
 </body>
 </html>

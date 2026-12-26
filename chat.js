@@ -255,3 +255,6 @@
   if (Date.now() >= Date.parse('2027-01-10T22:00:00Z')) return;
   var s = document.createElement('script'); s.src = '/festive.js?v=1'; s.defer = true; document.head.appendChild(s);
 })();
+
+/* Google Analytics loader (consent banner first, see /ga.js) */
+(function(){if(window.__rcGAload)return;window.__rcGAload=1;var s=document.createElement('script');s.src='/ga.js';s.defer=true;document.head.appendChild(s);})();
