@@ -2944,4 +2944,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://reviewconsulting.eu/statistics-course/descriptive-statistics/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/statistics-course/paired-tests-repeated-measures/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/statistics-course/reliability-factor-analysis/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/statistics-course/sample-size-power/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>

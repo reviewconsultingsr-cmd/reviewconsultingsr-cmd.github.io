@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kaplan-Meier and Cox Regression in SPSS, Step by Step</title>
-<meta name="description" content="Survival analysis in SPSS: Kaplan-Meier curves, median survival, log-rank test and Cox regression hazard ratios, with real output and an APA example. Free video lesson.">
+<title>Kaplan-Meier and Cox Regression in SPSS, Explained Simply</title>
+<meta name="description" content="Survival analysis in SPSS in plain English: events, censoring, Kaplan-Meier curves, log-rank test and Cox regression hazard ratios, with APA reporting, free dataset and exercises.">
 <link rel="canonical" href="https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/analysi-epiviosis/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/">
-<meta property="og:title" content="Kaplan-Meier and Cox Regression in SPSS, Step by Step">
-<meta property="og:description" content="Survival analysis in SPSS: Kaplan-Meier curves, median survival, log-rank test and Cox regression hazard ratios, with real output and an APA example. Free video lesson.">
+<meta property="og:title" content="Kaplan-Meier and Cox Regression in SPSS, Explained Simply">
+<meta property="og:description" content="Survival analysis in SPSS in plain English: events, censoring, Kaplan-Meier curves, log-rank test and Cox regression hazard ratios, with APA reporting, free dataset and exercises.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="el_GR">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/#lesson", "name": "Lesson 8: survival analysis, Kaplan-Meier and Cox", "description": "Survival analysis in SPSS: Kaplan-Meier curves, median survival, log-rank test and Cox regression hazard ratios, with real output and an APA example. Free video lesson.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A patient leaves the study at month 18 without the event. How do you code them?", "acceptedAnswer": {"@type": "Answer", "text": "Time = 18, status = 0 (censored)."}}, {"@type": "Question", "name": "Cox regression gives HR = 0.70 (95% CI 0.55 to 0.89). What does it mean?", "acceptedAnswer": {"@type": "Answer", "text": "The treated group has about a 30% lower hazard of the event at any time, and the CI excludes 1, so it is statistically significant."}}, {"@type": "Question", "name": "The Kaplan-Meier curves of two groups cross. What should you check?", "acceptedAnswer": {"@type": "Answer", "text": "The proportional hazards assumption, which is probably violated, so a single HR may be misleading."}}, {"@type": "Question", "name": "What is censoring?", "acceptedAnswer": {"@type": "Answer", "text": "A patient is censored when the event has not happened by their last follow-up. Their time still counts up to that point."}}, {"@type": "Question", "name": "How do I check proportional hazards in SPSS?", "acceptedAnswer": {"@type": "Answer", "text": "Look at log-minus-log plots (Plots in Cox Regression, with the factor in Separate Lines), or add a time-dependent covariate."}}, {"@type": "Question", "name": "Why is the median survival missing?", "acceptedAnswer": {"@type": "Answer", "text": "If fewer than half of a group had the event, the median cannot be estimated."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 8: survival analysis, Kaplan-Meier and Cox", "item": "https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/#lesson", "name": "Lesson 10: Survival analysis", "description": "Survival analysis in SPSS in plain English: events, censoring, Kaplan-Meier curves, log-rank test and Cox regression hazard ratios, with APA reporting, free dataset and exercises.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between a hazard ratio and an odds ratio?", "acceptedAnswer": {"@type": "Answer", "text": "An HR compares event rates over time and uses each person's follow-up. An OR compares odds at one point and ignores time."}}, {"@type": "Question", "name": "Log-rank or Breslow?", "acceptedAnswer": {"@type": "Answer", "text": "Log-rank is the standard. Breslow gives more weight to early events. Report log-rank unless you have a reason."}}, {"@type": "Question", "name": "How do I check proportional hazards in SPSS?", "acceptedAnswer": {"@type": "Answer", "text": "A simple check: the Kaplan-Meier curves should not cross. A formal check adds a time-dependent covariate (Analyze › Survival › Cox w/ Time-Dep Cov)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 10: Survival analysis", "item": "https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -562,6 +573,7 @@ pre{border-radius:6px!important}
 <meta name="twitter:description" content="Survival analysis in SPSS: Kaplan-Meier curves, median survival, log-rank test and Cox regression hazard ratios, with real output and an APA example. Free video lesson.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/statistics-course/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Statistics lessons</span></a><a href="/portal/?lang=en"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,52 +581,81 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 8: survival analysis, Kaplan-Meier and Cox</div>
-<h1>Lesson 8: survival analysis, Kaplan-Meier and Cox</h1>
-<p>When the outcome is the time until an event (death, relapse, pregnancy), some people never have the event during follow-up. Survival analysis uses everyone's time, including these censored cases.</p>
-<div class="meta">Free statistics course · Lesson 8 of 9</div>
+<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 10: Survival analysis</div>
+<h1>Lesson 10: How long until it happens? (Kaplan-Meier and Cox regression)</h1>
+<p>How long until a student drops out, a patient relapses or a pregnancy happens? When time matters, and not everyone has the event while you watch, you need survival analysis. This lesson shows it in SPSS, in plain words.</p>
+<div class="meta">Free statistics course · Lesson 10 of 13 · About 35 minutes · Software: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Key ideas</h2>
-<ol><li><strong>Two variables.</strong> Time (until the event or the last follow-up) and status (1 = event, 0 = censored).</li><li><strong>Censoring.</strong> A person lost to follow-up or event-free at the end of the study is censored: we know they were event-free up to that time.</li><li><strong>Kaplan-Meier.</strong> Draws the survival curve and gives the median survival time. The log-rank test compares curves between groups.</li><li><strong>Cox regression.</strong> Gives hazard ratios (HR) adjusted for other variables. HR below 1 means a lower hazard of the event at any time.</li><li><strong>Proportional hazards.</strong> Cox assumes the HR stays constant over time. Check it (for example Schoenfeld residuals or log-minus-log plots) and report HR with 95% CI.</li></ol>
-<h2>Worked example in SPSS</h2>
-<p>Follow-up of 80 patients (40 standard care, 40 new treatment) for up to about 31 months; time in months and status 1 = event, 0 = censored.</p>
-<p class="note">Real IBM SPSS Statistics screens and output. The data are illustrative, made for teaching.</p>
-<figure class="sx"><img src="/assets/course/l8-kaplan-meier-dialog.jpg" width="856" height="536" loading="lazy" alt="Analyze › Survival › Kaplan-Meier: Time, Status with Define Event = 1, and the treatment as Factor."><figcaption>Analyze › Survival › Kaplan-Meier: Time, Status with Define Event = 1, and the treatment as Factor.</figcaption></figure><figure class="sx"><img src="/assets/course/l8-survival-curves.jpg" width="1100" height="649" loading="lazy" alt="Kaplan-Meier survival curves; tick marks show censored patients."><figcaption>Kaplan-Meier survival curves; tick marks show censored patients.</figcaption></figure><figure class="sx"><img src="/assets/course/l8-cox-hazard-ratios.jpg" width="1100" height="208" loading="lazy" alt="Cox Regression: Exp(B) is the hazard ratio, with its 95% CI."><figcaption>Cox Regression: Exp(B) is the hazard ratio, with its 95% CI.</figcaption></figure>
-<h3>How to read the output</h3>
-<ul><li><strong>Events:</strong> 24 of 40 with standard care and 18 of 40 with the new treatment.</li><li><strong>Median survival:</strong> 17.9 vs 24.9 months.</li><li><strong>Log-rank:</strong> χ²(1) = 0.98, p = .322: the curves do not differ significantly.</li><li><strong>Cox:</strong> treatment HR = 0.66, 95% CI [0.35, 1.25], p = .201, adjusted for age; age HR = 1.04 per year, p = .054.</li><li><strong>Interpretation:</strong> the point estimate favours the new treatment, but the CI includes 1, so the data are compatible with no effect.</li></ul>
-<h3>Report it in APA style</h3>
-<blockquote class="apa">Median survival was 17.9 months with standard care and 24.9 months with the new treatment, log-rank χ²(1) = 0.98, p = .322. Adjusted for age, treatment was not significantly associated with the hazard of the event, HR = 0.66, 95% CI [0.35, 1.25], p = .201.</blockquote>
-<h3>Common mistakes</h3>
-<ul><li>Removing censored patients from the analysis.</li><li>Comparing mean follow-up times with a t-test.</li><li>Ignoring the proportional hazards assumption.</li></ul>
-<h2>Which method for time-to-event data?</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Question</th><th>Method</th><th>Report</th></tr></thead><tbody><tr><th>Describe survival over time</th><td>Kaplan-Meier curve</td><td>Median survival (95% CI), survival at fixed times</td></tr><tr><th>Compare 2+ groups, unadjusted</th><td>Log-rank test</td><td>Chi-square, df, p</td></tr><tr><th>Effect adjusted for other variables</th><td>Cox regression</td><td>HR, 95% CI, p</td></tr><tr><th>Check the Cox assumption</th><td>Schoenfeld residuals or log-minus-log plot</td><td>Test result or plot</td></tr></tbody></table></div>
-<h2>In SPSS</h2>
-<ol><li>Analyze › Survival › <strong>Kaplan-Meier</strong>.</li><li>Move time to <strong>Time</strong> and status to <strong>Status</strong>, then click <strong>Define Event</strong> and type 1. Put the group in <strong>Factor</strong>.</li><li><strong>Compare Factor</strong>: tick Log rank. <strong>Options</strong>: tick Survival plot.</li><li>For adjusted effects: Analyze › Survival › <strong>Cox Regression</strong>, with the same Time and Status, and the predictors as Covariates.</li><li>In Cox <strong>Options</strong> tick CI for exp(B), and read Exp(B) as the hazard ratio.</li></ol>
-<h2>The same in R</h2>
-<pre><code>library(survival)
-fit &lt;- survfit(Surv(time, status) ~ group, data = df)
-fit; plot(fit)                                   # medians and curves
-survdiff(Surv(time, status) ~ group, data = df)  # log-rank test
 
-cx &lt;- coxph(Surv(time, status) ~ group + age, data = df)
-summary(cx)                                      # HR = exp(coef), 95% CI
-cox.zph(cx)                                      # proportional hazards check</code></pre>
-<h2>Quick quiz</h2>
-<details class="q"><summary>A patient leaves the study at month 18 without the event. How do you code them?</summary><p><strong>Show answer:</strong> Time = 18, status = 0 (censored).</p></details>
-<details class="q"><summary>Cox regression gives HR = 0.70 (95% CI 0.55 to 0.89). What does it mean?</summary><p><strong>Show answer:</strong> The treated group has about a 30% lower hazard of the event at any time, and the CI excludes 1, so it is statistically significant.</p></details>
-<details class="q"><summary>The Kaplan-Meier curves of two groups cross. What should you check?</summary><p><strong>Show answer:</strong> The proportional hazards assumption, which is probably violated, so a single HR may be misleading.</p></details>
-<h2>Frequently asked questions</h2>
-<details class="q"><summary>What is censoring?</summary><p>A patient is censored when the event has not happened by their last follow-up. Their time still counts up to that point.</p></details>
-<details class="q"><summary>How do I check proportional hazards in SPSS?</summary><p>Look at log-minus-log plots (Plots in Cox Regression, with the factor in Separate Lines), or add a time-dependent covariate.</p></details>
-<details class="q"><summary>Why is the median survival missing?</summary><p>If fewer than half of a group had the event, the median cannot be estimated.</p></details>
-<h2>Practise</h2>
-<p>Estimate a hazard ratio from published curves or p-values with the free <a href="/tools/hazard-ratio-calculator/">hazard ratio calculator</a>, and read the guide on <a href="/guides/estimate-hazard-ratio/">estimating a hazard ratio</a>.</p>
-<p><strong>Previous lesson:</strong> <a href="/statistics-course/logistic-regression/">Lesson 7: Logistic regression</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/meta-analysis/">Lesson 9: Meta-analysis</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
+<div class="lo"><h2>The whole lesson in 30 seconds</h2><ul><li>You need two columns: <strong>time</strong> and <strong>event</strong> (1 = happened, 0 = censored).</li><li>Compare groups with <strong>Kaplan-Meier curves</strong> and the <strong>log-rank test</strong>.</li><li>Adjust for several predictors with <strong>Cox regression</strong>: read the <strong>hazard ratio</strong>, Exp(B).</li><li>What counts is the number of <strong>events</strong>, not the number of people.</li></ul></div>
+
+<h2 id="data">What you need</h2>
+<p>IBM SPSS Statistics and our free practice file. Every lesson of this course uses the same file, so you can click along and get exactly our numbers. It has 240 students in three programmes (A, B and C), with their stress, anxiety, sleep, social media use, questionnaire answers and grades.</p>
+<p class="note">The data are made up for teaching. They are not real students.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Download the practice file (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Same file as CSV</a>
+</div>
+<p>Open it in SPSS with <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Five words you need first</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Word</th><th>What it really means</th><th>Everyday example</th></tr></thead><tbody><tr><th>Event</th><td>The thing you wait for.</td><td>Dropping out of the programme, death, relapse, getting pregnant.</td></tr><tr><th>Time</th><td>How long each person was followed until the event or until we stopped watching.</td><td>Months followed.</td></tr><tr><th>Censored</th><td>People who did not have the event while we watched. We know they lasted <em>at least</em> this long.</td><td>A student still enrolled when the study ended.</td></tr><tr><th>Survival curve (Kaplan-Meier)</th><td>A staircase showing the share of people still "event-free" over time.</td><td>Starts at 100% and steps down at each event.</td></tr><tr><th>Hazard ratio (HR)</th><td>How much faster the event happens in one group compared with another.</td><td>HR = 0.5: half the rate. HR = 2: double the rate.</td></tr></tbody></table></div>
+<h2 id="why">Why a special method?</h2>
+<p>Imagine you follow students for up to two years and count who drops out. Some joined late and were followed for only a few months. If you simply compare percentages, you ignore that they had less time to drop out. Survival analysis uses <strong>both</strong> who had the event and <strong>how long</strong> each person was watched.</p>
+<div class="rule"><p><strong>Pick your method:</strong> compare survival curves of groups → <strong>Kaplan-Meier + log-rank test</strong>. Several predictors at once → <strong>Cox regression</strong> (hazard ratios).</p></div>
+<p>You need two columns: <strong>time</strong> (months_followed) and <strong>event</strong> (dropout: 1 = dropped out, 0 = censored).</p>
+<h2 id="km">Step 1. Kaplan-Meier curves</h2>
+<p><strong>Question:</strong> do students in the three programmes drop out at different rates?</p>
+<ol class="steps"><li>Click <strong>Analyze › Survival › Kaplan-Meier</strong>.</li><li>Move <em>Months followed</em> to <strong>Time</strong> and <em>Dropped out</em> to <strong>Status</strong>. Click <strong>Define Event</strong> and type <strong>1</strong>.</li><li>Move <em>Study programme</em> to <strong>Factor</strong>.</li><li>Click <strong>Compare Factor</strong>: tick <strong>Log rank</strong>. Click <strong>Options</strong>: tick Survival plot. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l10-case-processing.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-case-processing.jpg" width="507" height="175" loading="lazy" alt="SPSS case processing: A 18 events, B 8, C 10."></a><figcaption>How many events (dropouts) and censored students in each programme.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l10-kaplan-meier.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-kaplan-meier.jpg" width="760" height="472" loading="lazy" alt="SPSS Kaplan-Meier survival curves by programme."></a><figcaption>Kaplan-Meier curves. The lower the line, the more students dropped out. Small ticks are censored students.</figcaption></figure>
+<p><strong>How to read it:</strong> 18 of 80 students dropped out in Programme A, 8 in B and 10 in C. On the plot, Programme A's line goes lowest. The curves never drop below 50%, so the <strong>median survival time cannot be calculated</strong> (SPSS shows a dot): fewer than half the students dropped out. Report the <strong>mean</strong> survival time instead.</p>
+<figure class="sx"><a href="/assets/course/v2/l10-means.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-means.jpg" width="760" height="216" loading="lazy" alt="SPSS means for survival time: A 19.8, B 22.0, C 21.5 months."></a><figcaption>Mean survival time (months) in each programme.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l10-log-rank.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-log-rank.jpg" width="632" height="107" loading="lazy" alt="SPSS log-rank test: chi-square 4.215, df 2, p = .122."></a><figcaption>Log-rank test: do the curves differ?</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Events</h3><p>A <strong>18</strong>, B <strong>8</strong>, C <strong>10</strong> dropouts out of 80 each.</p></div><div><span class="n">2</span><h3>Mean time</h3><p>A <strong>19.8</strong>, B <strong>22.0</strong>, C <strong>21.5</strong> months.</p></div><div><span class="n">3</span><h3>Log-rank</h3><p>χ²(2) = <strong>4.22</strong>, p = <strong>.122</strong>. Not significant.</p></div><div><span class="n">4</span><h3>Lesson</h3><p>A clear-looking difference, but only <strong>36 events</strong> in total: too few to be sure.</p></div></div><p class="tip"><strong>Why not significant if A looks worse?</strong> In survival analysis, what counts is the number of <em>events</em>, not people. 240 students but only 36 dropouts is a small study. "Not significant" here means "not enough evidence", not "no difference".</p><blockquote class="apa">Kaplan-Meier analysis showed that 18 of 80 students in Programme A dropped out, compared with 8 in Programme B and 10 in Programme C (mean time to dropout 19.8, 22.0 and 21.5 months, respectively). The difference between programmes was not statistically significant, log-rank χ²(2) = 4.22, p = .122.</blockquote>
+<h2 id="cox">Step 2. Cox regression</h2>
+<p>Cox regression is like logistic regression for time-to-event data. It gives a <strong>hazard ratio</strong> for each predictor, holding the others constant.</p>
+<ol class="steps"><li>Click <strong>Analyze › Survival › Cox Regression</strong>.</li><li>Time: <em>Months followed</em>. Status: <em>Dropped out</em>, Define Event: 1.</li><li>Move <em>Study programme</em> and <em>Stress score, start of semester</em> to <strong>Covariates</strong>.</li><li>Click <strong>Categorical</strong>: move programme there, choose Reference Category <strong>First</strong> (Programme A) and click Change.</li><li>Click <strong>Options</strong>: tick <strong>CI for exp(B)</strong>. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l10-cox.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-cox.jpg" width="760" height="182" loading="lazy" alt="SPSS Cox regression: programme B HR .509, programme C HR .633, stress HR 1.023."></a><figcaption>Variables in the Equation. Read Exp(B) (the hazard ratio), Sig. and the 95% CI.</figcaption></figure>
+<ul>
+<li><strong>Programme B vs A:</strong> HR = 0.51 [0.22, 1.18], p = .117. Half the dropout rate, but the CI includes 1: not significant.</li>
+<li><strong>Programme C vs A:</strong> HR = 0.63 [0.29, 1.40], p = .257. Not significant.</li>
+<li><strong>Stress:</strong> HR = 1.02 per point [0.99, 1.06], p = .209. Not significant.</li>
+</ul>
+<div class="rule"><p>HR <strong>above 1</strong>: the event happens faster. <strong>Below 1</strong>: slower. If the 95% CI <strong>includes 1</strong>: not significant.</p></div><blockquote class="apa">In a Cox regression adjusting for baseline stress, the hazard of dropout was lower in Programme B (HR = 0.51, 95% CI [0.22, 1.18], p = .117) and Programme C (HR = 0.63, 95% CI [0.29, 1.40], p = .257) than in Programme A, but neither difference was statistically significant.</blockquote>
+<h2 id="syntax">Shortcut: copy and paste</h2>
+<pre><code>KM months_followed BY programme
+  /STATUS=dropout(1)
+  /PRINT MEAN
+  /PLOT SURVIVAL
+  /TEST LOGRANK
+  /COMPARE OVERALL POOLED.
+COXREG months_followed
+  /STATUS=dropout(1)
+  /CATEGORICAL=programme
+  /CONTRAST (programme)=Indicator(1)
+  /METHOD=ENTER programme stress_pre
+  /PRINT=CI(95).</code></pre>
+<h2 id="mistakes">The 5 most common mistakes</h2>
+<ol>
+<li><strong>Treating censored people as "no event".</strong> They are not: we just stopped watching. Use survival methods.</li>
+<li><strong>Reporting a median when the curve never reaches 50%.</strong> Report the mean or the % event-free at a time point.</li>
+<li><strong>Coding the event backwards.</strong> Define Event must be the value that means "it happened".</li>
+<li><strong>Too few events for Cox.</strong> A rough rule: 10 events per predictor. 36 events: no more than 3 predictors.</li>
+<li><strong>Ignoring proportional hazards.</strong> Cox assumes the HR stays the same over time. If the curves cross, ask for help.</li>
+</ol>
+<h2 id="exercises">Practise: 2 exercises with answers</h2>
+<div class="ex"><h3>Exercise 1. Sex and dropout</h3><p>Run Kaplan-Meier with <em>sex</em> as Factor and the log-rank test.</p><details class="q"><summary>Show answer</summary><p>Events: women 18/142, men 18/98. Log-rank χ²(1) = 0.91, <strong>p = .342</strong>. No significant difference.</p></details></div><div class="ex"><h3>Exercise 2. Sleep and dropout</h3><p>Run a Cox regression of dropout with <em>sleep_hours</em> as the only covariate.</p><details class="q"><summary>Show answer</summary><p>HR = 0.75 per extra hour of sleep, 95% CI [0.56, 1.01], <strong>p = .058</strong>. Each extra hour of sleep is linked to a 25% lower dropout rate, but the CI just includes 1: borderline, not significant. Report it honestly as such.</p></details></div>
+<h2 id="maths">For the curious: the formulas</h2>
+<details class="q math"><summary>Show the formulas</summary>
+<p><strong>Kaplan-Meier:</strong> at each event time \(t_i\), with \(n_i\) people still at risk and \(d_i\) events:</p>
+<div class="eq">\[ \hat{S}(t) = \prod_{t_i \le t} \left(1 - \frac{d_i}{n_i}\right) \]</div>
+<p><strong>Cox model:</strong> the hazard of person i is a baseline hazard multiplied by the effect of the predictors:</p>
+<div class="eq">\[ h_i(t) = h_0(t)\, e^{b_1 x_1 + b_2 x_2} \qquad HR = e^{b} \]</div>
+<p>For Programme B: b = −0.676, so HR = e<sup>−0.676</sup> = 0.51.</p>
+</details>
+<h2 id="faq">Frequently asked questions</h2><details class="q"><summary>What is the difference between a hazard ratio and an odds ratio?</summary><p>An HR compares event rates over time and uses each person's follow-up. An OR compares odds at one point and ignores time.</p></details><details class="q"><summary>Log-rank or Breslow?</summary><p>Log-rank is the standard. Breslow gives more weight to early events. Report log-rank unless you have a reason.</p></details><details class="q"><summary>How do I check proportional hazards in SPSS?</summary><p>A simple check: the Kaplan-Meier curves should not cross. A formal check adds a time-dependent covariate (Analyze › Survival › Cox w/ Time-Dep Cov).</p></details><h2 id="refs">References</h2><ul class="refs"><li>Clark, T. G., Bradburn, M. J., Love, S. B., &amp; Altman, D. G. (2003). Survival analysis part I: Basic concepts and first analyses. <em>British Journal of Cancer, 89</em>(2), 232–238. https://doi.org/10.1038/sj.bjc.6601118</li><li>Cox, D. R. (1972). Regression models and life-tables. <em>Journal of the Royal Statistical Society: Series B (Methodological), 34</em>(2), 187–220. https://doi.org/10.1111/j.2517-6161.1972.tb00899.x</li><li>Kaplan, E. L., &amp; Meier, P. (1958). Nonparametric estimation from incomplete observations. <em>Journal of the American Statistical Association, 53</em>(282), 457–481. https://doi.org/10.1080/01621459.1958.10501452</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Previous lesson:</strong> <a href="/statistics-course/logistic-regression/">Lesson 9: Logistic regression</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/reliability-factor-analysis/">Lesson 11: Questionnaires: reliability and factor analysis</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Stuck with your analysis?</h2>
-<p>We give methodological support only: we help you choose the right test, run it in SPSS or R, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
+<p>We give methodological support only: we help you choose the right test, can help you with the statistical analysis in SPSS, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
 <div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Book a free 30-min call</a><a class="btn ghost" href="/#contact">Request a free assessment</a><a class="btn ghost" href="/statistical-analysis-help/">Statistical analysis help</a></div>
 </div>
 </div></section>

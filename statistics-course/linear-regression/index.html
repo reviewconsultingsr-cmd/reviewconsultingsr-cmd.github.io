@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multiple Linear Regression in SPSS: Run, Check, Report</title>
-<meta name="description" content="Multiple linear regression in SPSS step by step: R squared, B coefficients, confidence intervals, VIF and residual plots, with real output and an APA example. Free video.">
+<title>Multiple Linear Regression in SPSS, Explained Simply</title>
+<meta name="description" content="Linear regression in SPSS in plain English: R squared, B and Beta, confidence intervals, VIF, residual checks and APA reporting, with a free dataset and exercises.">
 <link rel="canonical" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/statistics-course/linear-regression/">
-<meta property="og:title" content="Multiple Linear Regression in SPSS: Run, Check, Report">
-<meta property="og:description" content="Multiple linear regression in SPSS step by step: R squared, B coefficients, confidence intervals, VIF and residual plots, with real output and an APA example. Free video.">
+<meta property="og:title" content="Multiple Linear Regression in SPSS, Explained Simply">
+<meta property="og:description" content="Linear regression in SPSS in plain English: R squared, B and Beta, confidence intervals, VIF, residual checks and APA reporting, with a free dataset and exercises.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="el_GR">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/linear-regression/#lesson", "name": "Lesson 6: linear regression", "description": "Multiple linear regression in SPSS step by step: R squared, B coefficients, confidence intervals, VIF and residual plots, with real output and an APA example. Free video.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "The coefficient for study hours is b = 2.5. What does it mean?", "acceptedAnswer": {"@type": "Answer", "text": "For each extra hour of study the score rises by 2.5 points on average, holding the other predictors constant."}}, {"@type": "Question", "name": "A predictor has VIF = 12. What is the problem?", "acceptedAnswer": {"@type": "Answer", "text": "Strong multicollinearity: it overlaps heavily with other predictors, which makes its coefficient unstable."}}, {"@type": "Question", "name": "The residuals-versus-predicted plot fans out like a funnel. Which assumption is violated?", "acceptedAnswer": {"@type": "Answer", "text": "Homoscedasticity (constant variance of the residuals)."}}, {"@type": "Question", "name": "B or Beta?", "acceptedAnswer": {"@type": "Answer", "text": "B is in the original units (points per hour). Beta is standardized and helps compare predictors on different scales."}}, {"@type": "Question", "name": "How many participants do I need?", "acceptedAnswer": {"@type": "Answer", "text": "A common rough guide is at least 10 to 20 participants per predictor; a power analysis is better."}}, {"@type": "Question", "name": "Can I use a categorical predictor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, as dummy variables (0 or 1) against a reference category."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 6: linear regression", "item": "https://reviewconsulting.eu/statistics-course/linear-regression/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/linear-regression/#lesson", "name": "Lesson 8: Linear regression", "description": "Linear regression in SPSS in plain English: R squared, B and Beta, confidence intervals, VIF, residual checks and APA reporting, with a free dataset and exercises.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "R² or adjusted R²?", "acceptedAnswer": {"@type": "Answer", "text": "Adjusted R² (.233 here) corrects for the number of predictors. Report R², and adjusted R² if you compare models."}}, {"@type": "Question", "name": "What about stepwise regression?", "acceptedAnswer": {"@type": "Answer", "text": "Avoid it for theory testing: it capitalizes on chance. Choose predictors from theory and enter them together."}}, {"@type": "Question", "name": "How do I add a group with three categories?", "acceptedAnswer": {"@type": "Answer", "text": "Create two dummy variables (for example B vs A, C vs A) with Transform › Create Dummy Variables, and enter both."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 8: Linear regression", "item": "https://reviewconsulting.eu/statistics-course/linear-regression/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -562,6 +573,7 @@ pre{border-radius:6px!important}
 <meta name="twitter:description" content="Multiple linear regression in SPSS step by step: R squared, B coefficients, confidence intervals, VIF and residual plots, with real output and an APA example. Free video.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/statistics-course/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Statistics lessons</span></a><a href="/portal/?lang=en"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,51 +581,78 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 6: linear regression</div>
-<h1>Lesson 6: linear regression</h1>
-<p>Linear regression predicts a continuous outcome from one or more predictors and tells you how much the outcome changes with each one. This lesson covers the model, its assumptions and how to read the SPSS output.</p>
-<div class="meta">Free statistics course · Lesson 6 of 9</div>
+<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 8: Linear regression</div>
+<h1>Lesson 8: Predict a number from several things (linear regression)</h1>
+<p>Which matters more for grades, stress or sleep? When you want to explain a number with several predictors at once, you use linear regression. This lesson shows it in SPSS, in plain words.</p>
+<div class="meta">Free statistics course · Lesson 8 of 13 · About 35 minutes · Software: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Key ideas</h2>
-<ol><li><strong>The model.</strong> Outcome = constant + b1 × predictor 1 + b2 × predictor 2 + error. Each b is the change in the outcome for one unit of that predictor, holding the others constant.</li><li><strong>Fit.</strong> R² is the share of the outcome's variance explained. Report adjusted R² for multiple predictors.</li><li><strong>Assumptions.</strong> Linearity, independent observations, constant variance of the residuals (homoscedasticity) and roughly normal residuals.</li><li><strong>Multicollinearity and outliers.</strong> Check VIF (values above about 5 to 10 are a warning) and influential cases (Cook's distance).</li><li><strong>Categorical predictors.</strong> Enter them as dummy variables (0 or 1) against a reference category. Report b, 95% CI and p for every predictor.</li></ol>
-<h2>Worked example in SPSS</h2>
-<p>Predicting the exam score of 90 students from study hours per week, stress and sleep hours.</p>
-<p class="note">Real IBM SPSS Statistics screens and output. The data are illustrative, made for teaching.</p>
-<figure class="sx"><img src="/assets/course/l6-linear-regression-dialog.jpg" width="964" height="706" loading="lazy" alt="Analyze › Regression › Linear: exam score as Dependent, three predictors as Independents, Method Enter."><figcaption>Analyze › Regression › Linear: exam score as Dependent, three predictors as Independents, Method Enter.</figcaption></figure><figure class="sx"><img src="/assets/course/l6-coefficients.jpg" width="1100" height="612" loading="lazy" alt="Coefficients: B, 95% CI, p and VIF for each predictor."><figcaption>Coefficients: B, 95% CI, p and VIF for each predictor.</figcaption></figure><figure class="sx"><img src="/assets/course/l6-residual-plot.jpg" width="1100" height="636" loading="lazy" alt="Residuals against predicted values: a cloud with no funnel or curve."><figcaption>Residuals against predicted values: a cloud with no funnel or curve.</figcaption></figure>
-<h3>How to read the output</h3>
-<ul><li><strong>Model Summary:</strong> R² = .63, adjusted R² = .61.</li><li><strong>ANOVA:</strong> F(3, 86) = 48.12, p &lt; .001.</li><li><strong>Study hours:</strong> B = 2.20, 95% CI [1.82, 2.58], p &lt; .001: each extra hour goes with 2.2 more points, holding stress and sleep constant.</li><li><strong>Stress:</strong> B = -0.22, 95% CI [-0.37, -0.06], p = .007. <strong>Sleep:</strong> B = 1.65, p = .099, not significant.</li><li><strong>Checks:</strong> VIF about 1.0 (no multicollinearity); residual histogram roughly normal; no funnel in the residual plot.</li></ul>
-<h3>Report it in APA style</h3>
-<blockquote class="apa">A multiple linear regression explained 61% of the variance in exam score, F(3, 86) = 48.12, p &lt; .001, adjusted R² = .61. Study hours (B = 2.20, 95% CI [1.82, 2.58], p &lt; .001) and stress (B = -0.22, 95% CI [-0.37, -0.06], p = .007) predicted exam score; sleep did not (p = .099).</blockquote>
-<h3>Common mistakes</h3>
-<ul><li>Interpreting standardized Beta and B as the same thing.</li><li>Skipping the residual plots.</li><li>Adding many predictors for a small sample.</li></ul>
-<h2>What to read in the SPSS output</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Table</th><th>Look at</th><th>Meaning</th></tr></thead><tbody><tr><th>Model Summary</th><td>R², adjusted R²</td><td>How much variance the model explains</td></tr><tr><th>ANOVA</th><td>F, Sig.</td><td>Whether the model as a whole predicts the outcome</td></tr><tr><th>Coefficients</th><td>B, 95% CI, Sig.</td><td>The effect of each predictor</td></tr><tr><th>Coefficients</th><td>VIF</td><td>Multicollinearity check</td></tr></tbody></table></div>
-<h2>In SPSS</h2>
-<ol><li>Analyze › Regression › <strong>Linear</strong>.</li><li>Move the outcome to <strong>Dependent</strong> and the predictors to <strong>Independent(s)</strong>.</li><li><strong>Statistics</strong>: tick Estimates, Confidence intervals, Model fit and Collinearity diagnostics.</li><li><strong>Plots</strong>: put *ZRESID on Y and *ZPRED on X, and tick Histogram and Normal probability plot.</li><li><strong>Save</strong>: tick Cook's distance. Then click OK and check the plots before you read the coefficients.</li></ol>
-<h2>The same in R</h2>
-<pre><code>m &lt;- lm(score ~ age + hours + group, data = df)
-summary(m)          # b, p, R², adjusted R²
-confint(m)          # 95% CI for each b
-par(mfrow = c(2, 2)); plot(m)   # residual diagnostics
 
-# install.packages(&quot;car&quot;)
-car::vif(m)         # multicollinearity</code></pre>
-<h2>Quick quiz</h2>
-<details class="q"><summary>The coefficient for study hours is b = 2.5. What does it mean?</summary><p><strong>Show answer:</strong> For each extra hour of study the score rises by 2.5 points on average, holding the other predictors constant.</p></details>
-<details class="q"><summary>A predictor has VIF = 12. What is the problem?</summary><p><strong>Show answer:</strong> Strong multicollinearity: it overlaps heavily with other predictors, which makes its coefficient unstable.</p></details>
-<details class="q"><summary>The residuals-versus-predicted plot fans out like a funnel. Which assumption is violated?</summary><p><strong>Show answer:</strong> Homoscedasticity (constant variance of the residuals).</p></details>
-<h2>Frequently asked questions</h2>
-<details class="q"><summary>B or Beta?</summary><p>B is in the original units (points per hour). Beta is standardized and helps compare predictors on different scales.</p></details>
-<details class="q"><summary>How many participants do I need?</summary><p>A common rough guide is at least 10 to 20 participants per predictor; a power analysis is better.</p></details>
-<details class="q"><summary>Can I use a categorical predictor?</summary><p>Yes, as dummy variables (0 or 1) against a reference category.</p></details>
-<h2>Practise</h2>
-<p>Plan the number of participants per predictor with the free <a href="/tools/sample-size-calculator/">sample size calculator</a>, and read how to write it up in the <a href="/guides/results-chapter/">results chapter guide</a>.</p>
-<p><strong>Previous lesson:</strong> <a href="/statistics-course/correlation-pearson-spearman/">Lesson 5: Correlation: Pearson and Spearman</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/logistic-regression/">Lesson 7: Logistic regression</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
+<div class="lo"><h2>The whole lesson in 30 seconds</h2><ul><li>Outcome is a <strong>number</strong> and you have <strong>several predictors</strong>: linear regression.</li><li><strong>R²</strong>: how much the model explains. <strong>B</strong>: what each predictor does, holding the others constant.</li><li>Compare importance with <strong>Beta</strong>, check collinearity with <strong>VIF</strong>.</li><li>Check the <strong>residuals</strong>, not the raw variables.</li></ul></div>
+
+<h2 id="data">What you need</h2>
+<p>IBM SPSS Statistics and our free practice file. Every lesson of this course uses the same file, so you can click along and get exactly our numbers. It has 240 students in three programmes (A, B and C), with their stress, anxiety, sleep, social media use, questionnaire answers and grades.</p>
+<p class="note">The data are made up for teaching. They are not real students.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Download the practice file (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Same file as CSV</a>
+</div>
+<p>Open it in SPSS with <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Five words you need first</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Word</th><th>What it really means</th><th>Everyday example</th></tr></thead><tbody><tr><th>Outcome</th><td>The number you want to explain or predict (also called the dependent variable).</td><td>Grade point average.</td></tr><tr><th>Predictors</th><td>The things you use to explain it (independent variables).</td><td>Stress, sleep, exercise.</td></tr><tr><th>B (coefficient)</th><td>How much the outcome changes when the predictor goes up by 1, keeping the others the same.</td><td>B = 0.23 for sleep: one more hour of sleep, 0.23 higher GPA.</td></tr><tr><th>R²</th><td>The share of the differences in the outcome that the model explains.</td><td>R² = .24: the model explains 24%.</td></tr><tr><th>Residual</th><td>The model's mistake for each person: real value minus predicted value.</td><td>Predicted 7.0, real 7.5: residual +0.5.</td></tr></tbody></table></div>
+<h2 id="why">Why regression?</h2>
+<p>A correlation looks at two variables at a time. Regression looks at <strong>several predictors together</strong> and tells you the effect of each one <strong>while holding the others constant</strong>. Example: does sleep still matter for grades once we account for stress and exercise?</p>
+<div class="rule"><p><strong>Use linear regression when the outcome is a number</strong> (score, weight, GPA). If the outcome is yes/no, use logistic regression (Lesson 9).</p></div>
+<h2 id="run">Step 1. Run the regression</h2>
+<ol class="steps"><li>Click <strong>Analyze › Regression › Linear</strong>.</li><li>Move <em>Grade point average</em> to <strong>Dependent</strong>.</li><li>Move <em>Stress score, start of semester</em>, <em>Sleep per night</em> and <em>Regular exercise</em> to <strong>Independent(s)</strong>. Keep Method: Enter.</li><li>Click <strong>Statistics</strong>: tick Estimates, <strong>Confidence intervals</strong>, Model fit and <strong>Collinearity diagnostics</strong>. Continue.</li><li>Click <strong>Plots</strong>: put *ZRESID on Y and *ZPRED on X, and tick <strong>Histogram</strong>. Continue, then OK.</li></ol>
+<h2 id="read">Step 2. Read the result in three tables</h2>
+<h3>Table 1: Model Summary (how good is the model?)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-model-summary.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-model-summary.jpg" width="760" height="132" loading="lazy" alt="SPSS model summary: R = .492, R square .242, adjusted .233."></a><figcaption>Model Summary: R Square.</figcaption></figure>
+<p>R² = <strong>.242</strong>. Stress, sleep and exercise together explain about <strong>24%</strong> of the differences in grades. The other 76% depends on things we did not measure (talent, study time, luck).</p>
+<h3>Table 2: ANOVA (is the model better than nothing?)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-anova.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-anova.jpg" width="760" height="181" loading="lazy" alt="SPSS regression ANOVA: F = 25.135, p < .001."></a><figcaption>ANOVA: does the model predict better than just using the average?</figcaption></figure>
+<p>F(3, 236) = 25.14, p &lt; .001. Yes, the model works.</p>
+<h3>Table 3: Coefficients (what does each predictor do?)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-coefficients.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-coefficients.jpg" width="760" height="156" loading="lazy" alt="SPSS coefficients table for stress, sleep and exercise predicting GPA."></a><figcaption>Coefficients: the most important table. Read B, Sig., the 95% CI and VIF.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Stress</h3><p>B = <strong>−0.043</strong>, p &lt; .001. Each extra stress point, 0.043 lower GPA. 10 points: about 0.43 lower.</p></div><div><span class="n">2</span><h3>Sleep</h3><p>B = <strong>0.229</strong>, p &lt; .001. Each extra hour of sleep, 0.23 higher GPA.</p></div><div><span class="n">3</span><h3>Exercise</h3><p>B = 0.195, p = <strong>.143</strong>. Not significant once stress and sleep are in the model.</p></div><div><span class="n">4</span><h3>Who matters most?</h3><p>Look at <strong>Beta</strong> (standardized): stress −.350, sleep .226, exercise .086. Stress matters most.</p></div></div><p class="tip"><strong>Interesting:</strong> in Lesson 3's exercise, exercisers had higher grades. Here, exercise is no longer significant. Why? Exercisers also sleep more and are less stressed, and once those are counted, exercise adds little on its own. This is exactly what regression is for.</p>
+<h2 id="checks">Step 3. Check the assumptions (5 minutes)</h2>
+<figure class="sx"><a href="/assets/course/v2/l8-residual-histogram.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-residual-histogram.jpg" width="760" height="506" loading="lazy" alt="SPSS histogram of standardized residuals, bell-shaped."></a><figcaption>Histogram of the residuals: should look like a bell. It does.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l8-residual-scatter.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-residual-scatter.jpg" width="760" height="459" loading="lazy" alt="SPSS scatterplot of standardized residuals against predicted values, shapeless cloud."></a><figcaption>Residuals against predicted values: should be a shapeless cloud, with no funnel or curve. It is.</figcaption></figure>
+<ul>
+<li><strong>Residuals bell-shaped:</strong> yes (histogram).</li>
+<li><strong>Same spread everywhere:</strong> yes, no funnel shape in the scatterplot.</li>
+<li><strong>Predictors not too similar (collinearity):</strong> VIF 1.07 to 1.16, far below the warning level of 5 (some use 10).</li>
+<li><strong>No extreme residuals:</strong> standardized residuals from −2.46 to 2.95, none beyond ±3.</li>
+</ul>
+<blockquote class="apa">A multiple linear regression showed that stress, sleep and exercise together explained 24% of the variance in grade point average, F(3, 236) = 25.14, p &lt; .001, R² = .24. Higher stress was associated with lower grades (B = −0.043, 95% CI [−0.057, −0.029], β = −.35, p &lt; .001) and longer sleep with higher grades (B = 0.229, 95% CI [0.107, 0.351], β = .23, p &lt; .001), whereas regular exercise was not a significant predictor (B = 0.195, 95% CI [−0.067, 0.457], p = .143).</blockquote>
+<h2 id="syntax">Shortcut: copy and paste</h2>
+<pre><code>REGRESSION
+  /STATISTICS COEFF OUTS CI(95) R ANOVA COLLIN TOL
+  /DEPENDENT gpa
+  /METHOD=ENTER stress_pre sleep_hours exercise
+  /SCATTERPLOT=(*ZRESID ,*ZPRED)
+  /RESIDUALS HISTOGRAM(ZRESID) NORMPROB(ZRESID).</code></pre>
+<h2 id="mistakes">The 5 most common mistakes</h2>
+<ol>
+<li><strong>Checking normality of the raw variables.</strong> Check the residuals.</li>
+<li><strong>Too many predictors for the sample.</strong> A rough rule: at least 10 to 20 people per predictor.</li>
+<li><strong>Categories with more than two groups as numbers.</strong> Programme 1, 2, 3 is not a number: create dummy variables.</li>
+<li><strong>Comparing B values of different units.</strong> Use Beta to compare importance.</li>
+<li><strong>"Sleep causes better grades".</strong> Say "was associated with". Regression on survey data does not prove cause.</li>
+</ol>
+<h2 id="exercises">Practise: 2 exercises with answers</h2>
+<div class="ex"><h3>Exercise 1. What predicts anxiety?</h3><p>Run a linear regression with <em>anxiety</em> as outcome and <em>stress_pre</em> and <em>sleep_hours</em> as predictors.</p><details class="q"><summary>Show answer</summary><p>R² = .227, F(2, 237) = 34.71, p &lt; .001. Stress: B = 0.206, 95% CI [0.157, 0.255], β = .49, p &lt; .001. Sleep: B = 0.252, p = .224, not significant. VIF 1.10, fine.</p><blockquote class="apa">Stress and sleep explained 23% of the variance in anxiety, F(2, 237) = 34.71, p &lt; .001, R² = .23. Higher stress predicted higher anxiety (B = 0.21, 95% CI [0.16, 0.26], β = .49, p &lt; .001), whereas sleep did not (B = 0.25, p = .224).</blockquote></details></div><div class="ex"><h3>Exercise 2. Predict a student</h3><p>Using the GPA model, predict the GPA of a student with stress 50, 7 hours of sleep, who exercises (exercise = 1).</p><details class="q"><summary>Show answer</summary><p>GPA = 7.309 − 0.043 × 50 + 0.229 × 7 + 0.195 × 1 = 7.309 − 2.15 + 1.603 + 0.195 = <strong>about 6.96</strong>.</p></details></div>
+<h2 id="maths">For the curious: the formula</h2>
+<details class="q math"><summary>Show the formula</summary>
+<div class="eq">\[ \hat{y} = b_0 + b_1 x_1 + b_2 x_2 + b_3 x_3 \]</div>
+<p>Here: \(\widehat{GPA} = 7.309 - 0.043 \times \text{stress} + 0.229 \times \text{sleep} + 0.195 \times \text{exercise}\). SPSS chooses the b values that make the squared residuals as small as possible (ordinary least squares).</p>
+<div class="eq">\[ R^2 = \frac{SS_{regression}}{SS_{total}} = \frac{74.56}{307.92} = 0.242 \]</div>
+</details>
+<h2 id="faq">Frequently asked questions</h2><details class="q"><summary>R² or adjusted R²?</summary><p>Adjusted R² (.233 here) corrects for the number of predictors. Report R², and adjusted R² if you compare models.</p></details><details class="q"><summary>What about stepwise regression?</summary><p>Avoid it for theory testing: it capitalizes on chance. Choose predictors from theory and enter them together.</p></details><details class="q"><summary>How do I add a group with three categories?</summary><p>Create two dummy variables (for example B vs A, C vs A) with Transform › Create Dummy Variables, and enter both.</p></details><h2 id="refs">References</h2><ul class="refs"><li>Schneider, A., Hommel, G., &amp; Blettner, M. (2010). Linear regression analysis: Part 14 of a series on evaluation of scientific publications. <em>Deutsches Ärzteblatt International, 107</em>(44), 776–782. https://doi.org/10.3238/arztebl.2010.0776</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Previous lesson:</strong> <a href="/statistics-course/correlation-pearson-spearman/">Lesson 7: Correlation (Pearson and Spearman)</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/logistic-regression/">Lesson 9: Logistic regression</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Stuck with your analysis?</h2>
-<p>We give methodological support only: we help you choose the right test, run it in SPSS or R, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
+<p>We give methodological support only: we help you choose the right test, can help you with the statistical analysis in SPSS, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
 <div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Book a free 30-min call</a><a class="btn ghost" href="/#contact">Request a free assessment</a><a class="btn ghost" href="/statistical-analysis-help/">Statistical analysis help</a></div>
 </div>
 </div></section>

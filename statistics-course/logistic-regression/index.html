@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Binary Logistic Regression in SPSS: Odds Ratios Explained</title>
-<meta name="description" content="Binary logistic regression in SPSS: omnibus test, Nagelkerke R squared, Hosmer-Lemeshow, Exp(B) odds ratios with 95% CI, and APA reporting. Real output, free video.">
+<title>Binary Logistic Regression in SPSS, Explained Simply</title>
+<meta name="description" content="Logistic regression in SPSS in plain English: odds ratios, Exp(B), Nagelkerke R squared, Hosmer-Lemeshow and classification, with APA reporting, free dataset and exercises.">
 <link rel="canonical" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/statistics-course/logistic-regression/">
-<meta property="og:title" content="Binary Logistic Regression in SPSS: Odds Ratios Explained">
-<meta property="og:description" content="Binary logistic regression in SPSS: omnibus test, Nagelkerke R squared, Hosmer-Lemeshow, Exp(B) odds ratios with 95% CI, and APA reporting. Real output, free video.">
+<meta property="og:title" content="Binary Logistic Regression in SPSS, Explained Simply">
+<meta property="og:description" content="Logistic regression in SPSS in plain English: odds ratios, Exp(B), Nagelkerke R squared, Hosmer-Lemeshow and classification, with APA reporting, free dataset and exercises.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="el_GR">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/logistic-regression/#lesson", "name": "Lesson 7: logistic regression", "description": "Binary logistic regression in SPSS: omnibus test, Nagelkerke R squared, Hosmer-Lemeshow, Exp(B) odds ratios with 95% CI, and APA reporting. Real output, free video.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "B = 0.22 for age. What is the odds ratio?", "acceptedAnswer": {"@type": "Answer", "text": "exp(0.22) ≈ 1.25: each extra year raises the odds of the event by about 25%."}}, {"@type": "Question", "name": "An odds ratio is 1.15 with 95% CI 0.80 to 1.65. Is it significant?", "acceptedAnswer": {"@type": "Answer", "text": "No. The CI includes 1, so the data are compatible with no effect."}}, {"@type": "Question", "name": "You have 40 events and want 10 predictors. What is the issue?", "acceptedAnswer": {"@type": "Answer", "text": "Only about 4 events per predictor, so the model is likely to overfit. Reduce the number of predictors."}}, {"@type": "Question", "name": "What is a good Nagelkerke R²?", "acceptedAnswer": {"@type": "Answer", "text": "There is no fixed threshold. It is a rough pseudo R²; report it with the classification table and Hosmer-Lemeshow test."}}, {"@type": "Question", "name": "How do I set the reference category?", "acceptedAnswer": {"@type": "Answer", "text": "In Categorical, choose First or Last as the reference and click Change."}}, {"@type": "Question", "name": "Can the outcome have more than two categories?", "acceptedAnswer": {"@type": "Answer", "text": "Use multinomial logistic regression (no order) or ordinal regression (ordered categories)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 7: logistic regression", "item": "https://reviewconsulting.eu/statistics-course/logistic-regression/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/logistic-regression/#lesson", "name": "Lesson 9: Logistic regression", "description": "Logistic regression in SPSS in plain English: odds ratios, Exp(B), Nagelkerke R squared, Hosmer-Lemeshow and classification, with APA reporting, free dataset and exercises.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which R² should I report?", "acceptedAnswer": {"@type": "Answer", "text": "Nagelkerke R² is the most common. Say it is a pseudo-R² and do not compare it directly with linear regression R²."}}, {"@type": "Question", "name": "What if Hosmer-Lemeshow is significant?", "acceptedAnswer": {"@type": "Answer", "text": "The model fits poorly. Check for missing predictors, curved effects or outliers. With very large samples it is often significant anyway."}}, {"@type": "Question", "name": "Can I predict three or more categories?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with multinomial or ordinal logistic regression."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 9: Logistic regression", "item": "https://reviewconsulting.eu/statistics-course/logistic-regression/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -562,6 +573,7 @@ pre{border-radius:6px!important}
 <meta name="twitter:description" content="Binary logistic regression in SPSS: omnibus test, Nagelkerke R squared, Hosmer-Lemeshow, Exp(B) odds ratios with 95% CI, and APA reporting. Real output, free video.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/statistics-course/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Statistics lessons</span></a><a href="/portal/?lang=en"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,47 +581,69 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 7: logistic regression</div>
-<h1>Lesson 7: logistic regression</h1>
-<p>When the outcome is yes or no (disease, pass, readmission), linear regression does not fit. Binary logistic regression models the odds of the outcome and gives you odds ratios for each predictor.</p>
-<div class="meta">Free statistics course · Lesson 7 of 9</div>
+<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 9: Logistic regression</div>
+<h1>Lesson 9: Predict a yes/no outcome (logistic regression)</h1>
+<p>Pass or fail, sick or healthy, pregnant or not: when the outcome is yes/no and you have several predictors, you use logistic regression. This lesson shows it in SPSS, in plain words.</p>
+<div class="meta">Free statistics course · Lesson 9 of 13 · About 35 minutes · Software: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Key ideas</h2>
-<ol><li><strong>Outcome coded 0 or 1.</strong> 1 is the event you are interested in. Check the coding SPSS uses in the Dependent Variable Encoding table.</li><li><strong>Odds ratio.</strong> Exp(B) is the odds ratio. Above 1 means higher odds of the event, below 1 lower odds, per one-unit increase or compared with the reference category.</li><li><strong>95% CI.</strong> If the CI of the odds ratio includes 1, the predictor is not statistically significant.</li><li><strong>Enough events.</strong> A common rule of thumb is at least about 10 events per predictor. Fewer events give unstable estimates.</li><li><strong>Model fit.</strong> Report the omnibus test, Nagelkerke R² (a pseudo R²) and the Hosmer-Lemeshow test, and say which variables were adjusted for.</li></ol>
-<h2>Worked example in SPSS</h2>
-<p>Whether 90 students passed the exam (0 = no, 1 = yes), predicted from study hours and stress.</p>
-<p class="note">Real IBM SPSS Statistics screens and output. The data are illustrative, made for teaching.</p>
-<figure class="sx"><img src="/assets/course/l7-logistic-dialog.jpg" width="1026" height="624" loading="lazy" alt="Analyze › Regression › Binary Logistic: passed as Dependent, predictors as Covariates."><figcaption>Analyze › Regression › Binary Logistic: passed as Dependent, predictors as Covariates.</figcaption></figure><figure class="sx"><img src="/assets/course/l7-model-summary.jpg" width="756" height="271" loading="lazy" alt="Model Summary: -2 Log likelihood, Cox &amp; Snell and Nagelkerke R²."><figcaption>Model Summary: -2 Log likelihood, Cox & Snell and Nagelkerke R².</figcaption></figure><figure class="sx"><img src="/assets/course/l7-odds-ratios.jpg" width="1004" height="305" loading="lazy" alt="Variables in the Equation: Exp(B), the odds ratio, with its 95% CI."><figcaption>Variables in the Equation: Exp(B), the odds ratio, with its 95% CI.</figcaption></figure>
-<h3>How to read the output</h3>
-<ul><li><strong>Omnibus test:</strong> χ²(2) = 35.96, p &lt; .001: the model predicts better than chance.</li><li><strong>Nagelkerke R²</strong> = .45; Hosmer-Lemeshow p = .568 (no sign of poor fit); 78.9% correctly classified.</li><li><strong>Study hours:</strong> OR = 1.51, 95% CI [1.27, 1.80], p &lt; .001: about 51% higher odds of passing per extra hour.</li><li><strong>Stress:</strong> OR = 0.99, 95% CI [0.94, 1.05], p = .738: no clear effect.</li><li><strong>Events per predictor:</strong> 36 students failed and there are 2 predictors, well above the rough rule of 10.</li></ul>
-<h3>Report it in APA style</h3>
-<blockquote class="apa">Each extra weekly study hour increased the odds of passing, OR = 1.51, 95% CI [1.27, 1.80], p &lt; .001; stress was not associated, OR = 0.99, 95% CI [0.94, 1.05], p = .738 (Nagelkerke R² = .45).</blockquote>
-<h3>Common mistakes</h3>
-<ul><li>Reporting B instead of Exp(B).</li><li>Describing odds ratios as risk or probability.</li><li>Too many predictors for the number of events.</li></ul>
-<h2>What to read in the SPSS output</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Table</th><th>Look at</th><th>Meaning</th></tr></thead><tbody><tr><th>Omnibus Tests</th><td>Chi-square, Sig.</td><td>Whether the model beats an empty model</td></tr><tr><th>Model Summary</th><td>Nagelkerke R²</td><td>Pseudo R², a rough measure of fit</td></tr><tr><th>Hosmer and Lemeshow</th><td>Sig.</td><td>p above .05 suggests no evidence of poor fit</td></tr><tr><th>Variables in the Equation</th><td>Exp(B), 95% CI, Sig.</td><td>Odds ratio for each predictor</td></tr></tbody></table></div>
-<h2>In SPSS</h2>
-<ol><li>Analyze › Regression › <strong>Binary Logistic</strong>.</li><li>Move the 0 or 1 outcome to <strong>Dependent</strong> and the predictors to <strong>Covariates</strong>.</li><li><strong>Categorical</strong>: declare categorical predictors and choose the reference category (First or Last).</li><li><strong>Options</strong>: tick CI for exp(B) and Hosmer-Lemeshow goodness-of-fit.</li><li>Read Exp(B) and its 95% CI in Variables in the Equation (Block 1).</li></ol>
-<h2>The same in R</h2>
-<pre><code>m &lt;- glm(outcome ~ age + group, data = df, family = binomial)
-summary(m)                                   # B (log-odds) and p
-exp(cbind(OR = coef(m), confint.default(m))) # odds ratios with Wald 95% CI</code></pre>
-<h2>Quick quiz</h2>
-<details class="q"><summary>B = 0.22 for age. What is the odds ratio?</summary><p><strong>Show answer:</strong> exp(0.22) ≈ 1.25: each extra year raises the odds of the event by about 25%.</p></details>
-<details class="q"><summary>An odds ratio is 1.15 with 95% CI 0.80 to 1.65. Is it significant?</summary><p><strong>Show answer:</strong> No. The CI includes 1, so the data are compatible with no effect.</p></details>
-<details class="q"><summary>You have 40 events and want 10 predictors. What is the issue?</summary><p><strong>Show answer:</strong> Only about 4 events per predictor, so the model is likely to overfit. Reduce the number of predictors.</p></details>
-<h2>Frequently asked questions</h2>
-<details class="q"><summary>What is a good Nagelkerke R²?</summary><p>There is no fixed threshold. It is a rough pseudo R²; report it with the classification table and Hosmer-Lemeshow test.</p></details>
-<details class="q"><summary>How do I set the reference category?</summary><p>In Categorical, choose First or Last as the reference and click Change.</p></details>
-<details class="q"><summary>Can the outcome have more than two categories?</summary><p>Use multinomial logistic regression (no order) or ordinal regression (ordered categories).</p></details>
-<h2>Practise</h2>
-<p>Convert odds ratios to other effect sizes with the free <a href="/tools/effect-size-converter/">effect size converter</a>, and read the <a href="/guides/results-chapter/">results chapter guide</a> on how to report them.</p>
-<p><strong>Previous lesson:</strong> <a href="/statistics-course/linear-regression/">Lesson 6: Linear regression</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/survival-analysis-kaplan-meier-cox/">Lesson 8: Survival analysis: Kaplan-Meier and Cox</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
+
+<div class="lo"><h2>The whole lesson in 30 seconds</h2><ul><li>Outcome is <strong>yes/no</strong> and you have several predictors: logistic regression.</li><li>Read <strong>Exp(B)</strong>, the odds ratio: above 1 raises the odds, below 1 lowers them.</li><li>If the 95% CI of Exp(B) <strong>includes 1</strong>, it is not significant.</li><li>Report the omnibus test, Nagelkerke R² and each odds ratio with its 95% CI.</li></ul></div>
+
+<h2 id="data">What you need</h2>
+<p>IBM SPSS Statistics and our free practice file. Every lesson of this course uses the same file, so you can click along and get exactly our numbers. It has 240 students in three programmes (A, B and C), with their stress, anxiety, sleep, social media use, questionnaire answers and grades.</p>
+<p class="note">The data are made up for teaching. They are not real students.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Download the practice file (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Same file as CSV</a>
+</div>
+<p>Open it in SPSS with <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Four words you need first</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Word</th><th>What it really means</th><th>Everyday example</th></tr></thead><tbody><tr><th>Binary outcome</th><td>An outcome with two answers.</td><td>Passed yes/no, pregnant yes/no, died yes/no.</td></tr><tr><th>Odds</th><td>Chance of yes divided by chance of no.</td><td>75% chance of passing: odds 75/25 = 3.</td></tr><tr><th>Odds ratio, Exp(B)</th><td>How many times the odds change when the predictor goes up by 1.</td><td>Exp(B) = 2: the odds double. 0.5: the odds halve. 1: no change.</td></tr><tr><th>Nagelkerke R²</th><td>A rough "how much the model explains" for logistic regression.</td><td>.25 means the model is fairly useful.</td></tr></tbody></table></div>
+<h2 id="why">When to use it</h2>
+<p>Linear regression predicts a number. <strong>Logistic regression predicts a yes/no outcome</strong>, for example whether a student passes the statistics exam, from several predictors at once.</p>
+<div class="rule"><p>Exp(B) <strong>above 1</strong>: higher odds of "yes". <strong>Below 1</strong>: lower odds. If the 95% CI <strong>includes 1</strong>: not significant.</p></div>
+<h2 id="run">Step 1. Run the logistic regression</h2>
+<ol class="steps"><li>Click <strong>Analyze › Regression › Binary Logistic</strong>.</li><li>Move <em>Passed the statistics exam</em> to <strong>Dependent</strong> (coded 0 = No, 1 = Yes).</li><li>Move <em>Stress</em>, <em>Sleep</em> and <em>Regular exercise</em> to <strong>Covariates</strong>.</li><li>Click <strong>Options</strong>: tick <strong>Hosmer-Lemeshow goodness-of-fit</strong> and <strong>CI for exp(B)</strong>. Continue, then OK.</li></ol>
+<p>SPSS prints "Block 0" (a model with no predictors) and "Block 1" (your model). <strong>Skip Block 0</strong> and read Block 1.</p>
+<h2 id="read">Step 2. Read the result</h2>
+<figure class="sx"><a href="/assets/course/v2/l9-omnibus.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-omnibus.jpg" width="411" height="133" loading="lazy" alt="SPSS omnibus test: chi-square 50.591, df 3, p < .001."></a><figcaption>Omnibus test: is the model better than no model?</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l9-model-summary.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-model-summary.jpg" width="760" height="110" loading="lazy" alt="SPSS logistic model summary: Nagelkerke R square .255."></a><figcaption>Model Summary: Nagelkerke R Square.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l9-hosmer-lemeshow.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-hosmer-lemeshow.jpg" width="341" height="82" loading="lazy" alt="SPSS Hosmer-Lemeshow test: chi-square 2.197, df 8, p = .974."></a><figcaption>Hosmer and Lemeshow: does the model fit? Here you WANT Sig. above .05.</figcaption></figure>
+<ul>
+<li><strong>Omnibus:</strong> χ²(3) = 50.59, p &lt; .001. The model works.</li>
+<li><strong>Nagelkerke R²:</strong> .255. A useful model.</li>
+<li><strong>Hosmer-Lemeshow:</strong> p = .974. Good fit (for this test, a <em>high</em> p is good).</li>
+</ul>
+<figure class="sx"><a href="/assets/course/v2/l9-classification.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-classification.jpg" width="729" height="196" loading="lazy" alt="SPSS classification table: 71.3% correct overall."></a><figcaption>Classification table: how often the model guesses right.</figcaption></figure>
+<p>The model guesses correctly for <strong>71.3%</strong> of students (compared with 57.1% if you simply guessed "fail" for everyone).</p>
+<figure class="sx"><a href="/assets/course/v2/l9-variables-in-equation.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-variables-in-equation.jpg" width="760" height="188" loading="lazy" alt="SPSS variables in the equation with odds ratios for stress, sleep and exercise."></a><figcaption>Variables in the Equation: the most important table. Read Sig., Exp(B) and its 95% CI.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Stress</h3><p>Exp(B) = <strong>0.94</strong> [0.91, 0.97], p &lt; .001. Each extra stress point lowers the odds of passing by about 6%.</p></div><div><span class="n">2</span><h3>Sleep</h3><p>Exp(B) = <strong>1.69</strong> [1.27, 2.25], p &lt; .001. Each extra hour of sleep raises the odds by 69%.</p></div><div><span class="n">3</span><h3>Exercise</h3><p>Exp(B) = <strong>2.22</strong> [1.25, 3.95], p = .007. Exercisers have more than double the odds of passing.</p></div><div><span class="n">4</span><h3>Constant</h3><p>Ignore it. It is only the starting point of the model.</p></div></div><p class="tip"><strong>How to turn Exp(B) into a sentence:</strong> (Exp(B) − 1) × 100 = % change in the odds. 1.69 → +69%. 0.94 → −6%.</p><blockquote class="apa">A binary logistic regression showed that the model with stress, sleep and exercise predicted passing the statistics exam, χ²(3) = 50.59, p &lt; .001, Nagelkerke R² = .26, and correctly classified 71.3% of students. Higher stress was associated with lower odds of passing (OR = 0.94, 95% CI [0.91, 0.97], p &lt; .001), whereas longer sleep (OR = 1.69, 95% CI [1.27, 2.25], p &lt; .001) and regular exercise (OR = 2.22, 95% CI [1.25, 3.95], p = .007) were associated with higher odds.</blockquote>
+<h2 id="syntax">Shortcut: copy and paste</h2>
+<pre><code>LOGISTIC REGRESSION VARIABLES exam_pass
+  /METHOD=ENTER stress_pre sleep_hours exercise
+  /PRINT=GOODFIT CI(95)
+  /CRITERIA=PIN(0.05) POUT(0.10) ITERATE(20) CUT(0.5).</code></pre>
+<h2 id="mistakes">The 5 most common mistakes</h2>
+<ol>
+<li><strong>Reading B instead of Exp(B).</strong> B is on the log-odds scale. Report Exp(B), the odds ratio.</li>
+<li><strong>Too few events.</strong> A rough rule: at least 10 people with the rarer outcome per predictor. Here: 103 passes, 3 predictors, fine.</li>
+<li><strong>Categories as numbers.</strong> Put categorical predictors in <strong>Categorical</strong> so SPSS makes dummies.</li>
+<li><strong>Calling an odds ratio a risk.</strong> "2.2 times the odds", not "2.2 times more likely".</li>
+<li><strong>Reading Block 0.</strong> Your results are in Block 1.</li>
+</ol>
+<h2 id="exercises">Practise: 2 exercises with answers</h2>
+<div class="ex"><h3>Exercise 1. Anxiety and sex</h3><p>Predict <em>exam_pass</em> from <em>anxiety</em> and <em>sex</em> (put sex in Categorical, reference category first = Female).</p><details class="q"><summary>Show answer</summary><p>Omnibus χ²(2) = 3.44, <strong>p = .179</strong>: the model does not work. Nagelkerke R² = .019. Anxiety OR = 0.95 [0.89, 1.02], p = .129. Male vs female OR = 1.33 [0.79, 2.24], p = .283. Neither is significant.</p></details></div><div class="ex"><h3>Exercise 2. Translate an odds ratio</h3><p>An odds ratio is 0.60 with 95% CI 0.42 to 0.85. What does it mean?</p><details class="q"><summary>Show answer</summary><p>The odds are 40% lower ((0.60 − 1) × 100 = −40%). The CI does not include 1, so it is significant.</p></details></div>
+<h2 id="maths">For the curious: the formula</h2>
+<details class="q math"><summary>Show the formula</summary>
+<p>Logistic regression models the log of the odds:</p>
+<div class="eq">\[ \ln\left(\frac{p}{1-p}\right) = b_0 + b_1 x_1 + b_2 x_2 + b_3 x_3 \qquad OR = e^{b} \]</div>
+<p>For sleep: b = 0.525, so OR = e<sup>0.525</sup> = 1.69.</p>
+</details>
+<h2 id="faq">Frequently asked questions</h2><details class="q"><summary>Which R² should I report?</summary><p>Nagelkerke R² is the most common. Say it is a pseudo-R² and do not compare it directly with linear regression R².</p></details><details class="q"><summary>What if Hosmer-Lemeshow is significant?</summary><p>The model fits poorly. Check for missing predictors, curved effects or outliers. With very large samples it is often significant anyway.</p></details><details class="q"><summary>Can I predict three or more categories?</summary><p>Yes, with multinomial or ordinal logistic regression.</p></details><h2 id="refs">References</h2><ul class="refs"><li>Hosmer, D. W., Lemeshow, S., &amp; Sturdivant, R. X. (2013). <em>Applied logistic regression</em> (3rd ed.). Wiley.</li><li>Sperandei, S. (2014). Understanding logistic regression analysis. <em>Biochemia Medica, 24</em>(1), 12–18. https://doi.org/10.11613/BM.2014.003</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Previous lesson:</strong> <a href="/statistics-course/linear-regression/">Lesson 8: Linear regression</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/survival-analysis-kaplan-meier-cox/">Lesson 10: Survival analysis (Kaplan-Meier and Cox)</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Stuck with your analysis?</h2>
-<p>We give methodological support only: we help you choose the right test, run it in SPSS or R, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
+<p>We give methodological support only: we help you choose the right test, can help you with the statistical analysis in SPSS, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
 <div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Book a free 30-min call</a><a class="btn ghost" href="/#contact">Request a free assessment</a><a class="btn ghost" href="/statistical-analysis-help/">Statistical analysis help</a></div>
 </div>
 </div></section>

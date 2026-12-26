@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to Check Normality in SPSS: Shapiro-Wilk and Q-Q Plot</title>
-<meta name="description" content="Check normality in SPSS step by step with Explore: Shapiro-Wilk, histogram and Q-Q plot, real output explained, and how to choose the right test next. Free video lesson.">
+<title>Normality Tests and Data Exploration in SPSS, Explained Simply</title>
+<meta name="description" content="Check normality in SPSS in plain English: histograms, Q-Q plots, Shapiro-Wilk, outliers and how to choose parametric or non-parametric tests. Free dataset and exercises.">
 <link rel="canonical" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
-<meta property="og:title" content="How to Check Normality in SPSS: Shapiro-Wilk and Q-Q Plot">
-<meta property="og:description" content="Check normality in SPSS step by step with Explore: Shapiro-Wilk, histogram and Q-Q plot, real output explained, and how to choose the right test next. Free video lesson.">
+<meta property="og:title" content="Normality Tests and Data Exploration in SPSS, Explained Simply">
+<meta property="og:description" content="Check normality in SPSS in plain English: histograms, Q-Q plots, Shapiro-Wilk, outliers and how to choose parametric or non-parametric tests. Free dataset and exercises.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="el_GR">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/data-exploration-normality/#lesson", "name": "Lesson 1: data exploration, normality and which test to use", "description": "Check normality in SPSS step by step with Explore: Shapiro-Wilk, histogram and Q-Q plot, real output explained, and how to choose the right test next. Free video lesson.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Your Shapiro-Wilk p-value is .03 with 900 participants, but the histogram looks bell-shaped. What do you do?", "acceptedAnswer": {"@type": "Answer", "text": "Trust the plots too: in large samples the test flags tiny deviations. A t-test is usually fine here, and you can report both."}}, {"@type": "Question", "name": "You compare stress scores between two independent groups of 15 people, and the data are skewed. Which test?", "acceptedAnswer": {"@type": "Answer", "text": "Mann-Whitney U, and report the median (IQR) of each group."}}, {"@type": "Question", "name": "You have three groups. Why not run three t-tests?", "acceptedAnswer": {"@type": "Answer", "text": "Every extra test raises the chance of a false positive. Use one-way ANOVA (or Kruskal-Wallis) instead."}}, {"@type": "Question", "name": "Do I need to check normality for every test?", "acceptedAnswer": {"@type": "Answer", "text": "For parametric tests such as t-tests, ANOVA, Pearson correlation and linear regression, yes, but check what matters: normality within groups, or of the residuals in regression."}}, {"@type": "Question", "name": "Kolmogorov-Smirnov or Shapiro-Wilk?", "acceptedAnswer": {"@type": "Answer", "text": "Shapiro-Wilk is usually preferred for small and medium samples. Always look at the plots as well."}}, {"@type": "Question", "name": "What if my sample is large?", "acceptedAnswer": {"@type": "Answer", "text": "With large groups the t-test is fairly robust, and formal tests become very sensitive. Rely more on the histogram and Q-Q plot."}}]}, {"@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "Check normality in SPSS step by step with Explore: Shapiro-Wilk, histogram and Q-Q plot, real output explained, and how to choose the right test next. Free video lesson.", "thumbnailUrl": ["https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg"], "uploadDate": "2026-12-21", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 1: data exploration, normality and which test to use", "item": "https://reviewconsulting.eu/statistics-course/data-exploration-normality/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/statistics-course/data-exploration-normality/#lesson", "name": "Lesson 2: Data exploration and normality", "description": "Check normality in SPSS in plain English: histograms, Q-Q plots, Shapiro-Wilk, outliers and how to choose parametric or non-parametric tests. Free dataset and exercises.", "inLanguage": "en", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/statistics-course/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT25M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which normality test should I report?", "acceptedAnswer": {"@type": "Answer", "text": "Shapiro-Wilk, together with a description of the histogram or Q-Q plot."}}, {"@type": "Question", "name": "Can I transform skewed data?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for example a log transformation can make right-skewed data more symmetric. But the results are then on the log scale, which is harder to explain. A non-parametric test is often simpler."}}, {"@type": "Question", "name": "Do I check normality of the raw data in regression?", "acceptedAnswer": {"@type": "Answer", "text": "No. In regression you check the residuals (the errors), not the raw variables. See Lesson 8."}}]}, {"@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "Check normality in SPSS step by step with Explore: Shapiro-Wilk, histogram and Q-Q plot, real output explained, and how to choose the right test next. Free video lesson.", "thumbnailUrl": ["https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg"], "uploadDate": "2026-12-21", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://reviewconsulting.eu/"}, {"@type": "ListItem", "position": 2, "name": "Free statistics course", "item": "https://reviewconsulting.eu/statistics-course/"}, {"@type": "ListItem", "position": 3, "name": "Lesson 2: Data exploration and normality", "item": "https://reviewconsulting.eu/statistics-course/data-exploration-normality/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -562,6 +573,7 @@ pre{border-radius:6px!important}
 <meta name="twitter:description" content="Check normality in SPSS step by step with Explore: Shapiro-Wilk, histogram and Q-Q plot, real output explained, and how to choose the right test next. Free video lesson.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/statistics-course/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Statistics lessons</span></a><a href="/portal/?lang=en"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,58 +581,84 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 1: data exploration, normality and which test to use</div>
-<h1>Lesson 1: data exploration, normality and which test to use</h1>
-<p>Most statistical mistakes happen before the test. This lesson shows the order to follow in every analysis: clean, explore, check normality, choose the test and report it.</p>
-<div class="meta">Free statistics course · Lesson 1 of 9</div>
+<div class="crumbs"><a href="/">Home</a> › <a href="/statistics-course/">Free statistics course</a> › Lesson 2: Data exploration and normality</div>
+<h1>Lesson 2: Look at your data first (exploration and normality)</h1>
+<p>Before choosing a test you must look at your numbers: do they form a nice bell shape, or are they lopsided? This lesson shows you how to decide in five minutes in SPSS, and why it matters for every test that follows.</p>
+<div class="meta">Free statistics course · Lesson 2 of 13 · About 25 minutes · Software: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Watch the lesson</h2>
-<div class="vw"><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/HekfszZCH-U?rel=0" title="Lesson 1: data exploration, normality and which test to use" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
-<h2>Key ideas</h2>
-<ol><li><strong>Clean first.</strong> Check the coding (0 = no, 1 = yes), missing values, impossible values and outliers.</li><li><strong>Explore.</strong> Mean and SD or median and IQR, frequencies, and a histogram and boxplot for every continuous variable.</li><li><strong>Check normality with plots first.</strong> Histogram and Q-Q plot, then the Shapiro-Wilk test. In large samples, tiny deviations become significant, so trust the plots too.</li><li><strong>Choose the test</strong> from your question and your data (table below).</li><li><strong>Report</strong> the test statistic, degrees of freedom, exact p-value and an effect size with its 95% confidence interval.</li></ol>
-<h2>Worked example in SPSS</h2>
-<p>Stress scores and weekly social media hours of 60 students in two programmes. Before any test, we explore both variables and check normality in each group.</p>
-<p class="note">Real IBM SPSS Statistics screens and output. The data are illustrative, made for teaching.</p>
-<figure class="sx"><img src="/assets/course/l1-explore-dialog.jpg" width="800" height="532" loading="lazy" alt="Analyze › Descriptive Statistics › Explore: outcomes in the Dependent List, the group in the Factor List, and Normality plots with tests ticked under Plots."><figcaption>Analyze › Descriptive Statistics › Explore: outcomes in the Dependent List, the group in the Factor List, and Normality plots with tests ticked under Plots.</figcaption></figure><figure class="sx"><img src="/assets/course/l1-tests-of-normality.jpg" width="1100" height="591" loading="lazy" alt="Tests of Normality: look at the Shapiro-Wilk Sig. column for each group."><figcaption>Tests of Normality: look at the Shapiro-Wilk Sig. column for each group.</figcaption></figure><figure class="sx"><img src="/assets/course/l1-qq-plot.jpg" width="1100" height="617" loading="lazy" alt="Normal Q-Q plot: points close to the line mean the data are roughly normal."><figcaption>Normal Q-Q plot: points close to the line mean the data are roughly normal.</figcaption></figure>
-<h3>How to read the output</h3>
-<ul><li><strong>Stress:</strong> Shapiro-Wilk p = .485 and .673. No evidence against normality, so a t-test is reasonable.</li><li><strong>Social media hours:</strong> p = .004 and .031, and the histogram is skewed to the right. Use a non-parametric test such as Mann-Whitney U.</li><li><strong>Plots first:</strong> in large samples Shapiro-Wilk flags tiny deviations, so decide together with the histogram and Q-Q plot.</li></ul>
-<h3>Report it in APA style</h3>
-<blockquote class="apa">Stress scores were approximately normally distributed in both programmes (Shapiro-Wilk p = .485 and p = .673), whereas weekly social media hours were positively skewed (p = .004 and p = .031); therefore stress was compared with an independent t-test and social media hours with a Mann-Whitney U test.</blockquote>
-<h3>Common mistakes</h3>
-<ul><li>Testing normality on the whole sample instead of in each group.</li><li>Using only the Shapiro-Wilk p-value and ignoring the plots.</li><li>Removing outliers without checking whether they are data entry errors.</li></ul>
-<h2>Which test for which question?</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Your question</th><th>Roughly normal</th><th>Not normal or small sample</th></tr></thead><tbody><tr><th>2 independent groups</th><td>Independent t-test</td><td>Mann-Whitney U</td></tr><tr><th>Same people, 2 times</th><td>Paired t-test</td><td>Wilcoxon signed-rank</td></tr><tr><th>3+ independent groups</th><td>One-way ANOVA</td><td>Kruskal-Wallis</td></tr><tr><th>Same people, 3+ times</th><td>Repeated measures ANOVA</td><td>Friedman</td></tr><tr><th>Two continuous variables</th><td>Pearson correlation</td><td>Spearman correlation</td></tr><tr><th>Two categorical variables</th><td>Chi-square</td><td>Fisher's exact test (small counts)</td></tr></tbody></table></div>
-<h2>In SPSS</h2>
-<ol><li>Analyze › Descriptive Statistics › Explore.</li><li>Move your continuous variables to <strong>Dependent List</strong> and your groups to <strong>Factor List</strong>.</li><li>Click <strong>Plots</strong> and tick <strong>Histogram</strong> and <strong>Normality plots with tests</strong>.</li><li>Read the <strong>Tests of Normality</strong> table (use Shapiro-Wilk) together with the histograms and Q-Q plots.</li></ol>
-<h2>The same in R</h2>
-<pre><code># 1. Explore
-summary(df$score)
-hist(df$score)
-boxplot(score ~ group, data = df)
 
-# 2. Normality, per group
-by(df$score, df$group, shapiro.test)
-qqnorm(df$score); qqline(df$score)
+<div class="lo"><h2>The whole lesson in 30 seconds</h2><ul><li>Most tests come in pairs: one for <strong>bell-shaped</strong> data, one for <strong>lopsided</strong> data.</li><li>Look at three things: the <strong>histogram</strong>, the <strong>Q-Q plot</strong> and <strong>Shapiro-Wilk</strong>.</li><li>Shapiro-Wilk Sig. above .05: bell shape. Below .05: not a bell.</li><li>Never delete an outlier just because it is inconvenient. Delete only real mistakes.</li></ul></div>
 
-# 3. The test
-t.test(score ~ group, data = df)        # roughly normal
-wilcox.test(score ~ group, data = df)   # not normal</code></pre>
-<h2>Quick quiz</h2>
-<details class="q"><summary>Your Shapiro-Wilk p-value is .03 with 900 participants, but the histogram looks bell-shaped. What do you do?</summary><p><strong>Show answer:</strong> Trust the plots too: in large samples the test flags tiny deviations. A t-test is usually fine here, and you can report both.</p></details>
-<details class="q"><summary>You compare stress scores between two independent groups of 15 people, and the data are skewed. Which test?</summary><p><strong>Show answer:</strong> Mann-Whitney U, and report the median (IQR) of each group.</p></details>
-<details class="q"><summary>You have three groups. Why not run three t-tests?</summary><p><strong>Show answer:</strong> Every extra test raises the chance of a false positive. Use one-way ANOVA (or Kruskal-Wallis) instead.</p></details>
-<h2>Frequently asked questions</h2>
-<details class="q"><summary>Do I need to check normality for every test?</summary><p>For parametric tests such as t-tests, ANOVA, Pearson correlation and linear regression, yes, but check what matters: normality within groups, or of the residuals in regression.</p></details>
-<details class="q"><summary>Kolmogorov-Smirnov or Shapiro-Wilk?</summary><p>Shapiro-Wilk is usually preferred for small and medium samples. Always look at the plots as well.</p></details>
-<details class="q"><summary>What if my sample is large?</summary><p>With large groups the t-test is fairly robust, and formal tests become very sensitive. Rely more on the histogram and Q-Q plot.</p></details>
-<h2>Practise</h2>
-<p>Try our free <a href="/tools/">statistics and review tools</a>, and read the full guide on <a href="/guides/which-statistical-test-spss/">which statistical test to use in SPSS</a>.</p>
-<p><strong>Next lesson:</strong> <a href="/statistics-course/t-test-mann-whitney/">Lesson 2: t-test and Mann-Whitney U</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
+<h2 id="data">What you need</h2>
+<p>IBM SPSS Statistics and our free practice file. Every lesson of this course uses the same file, so you can click along and get exactly our numbers. It has 240 students in three programmes (A, B and C), with their stress, anxiety, sleep, social media use, questionnaire answers and grades.</p>
+<p class="note">The data are made up for teaching. They are not real students.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Download the practice file (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Same file as CSV</a>
+</div>
+<p>Open it in SPSS with <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Four words you need first</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Word</th><th>What it really means</th><th>Everyday example</th></tr></thead><tbody><tr><th>Normal distribution</th><td>The famous bell shape: most people in the middle, fewer at the edges, both sides the same.</td><td>Height of adults.</td></tr><tr><th>Skewed</th><td>Lopsided. A long tail on one side.</td><td>Income: most earn an average salary, a few earn millions.</td></tr><tr><th>Outlier</th><td>A value far away from everyone else.</td><td>One student who sleeps 3.5 hours when everyone sleeps 6 to 8.</td></tr><tr><th>Parametric test</th><td>A test that assumes the bell shape (t-test, ANOVA, Pearson). The others are called non-parametric.</td><td>If the bell shape is missing, use the non-parametric partner.</td></tr></tbody></table></div>
+<h2 id="why">Why look at the data first?</h2>
+<p>Most tests in this course come in pairs: one for bell-shaped data and one for everything else. This lesson teaches you to decide, in five minutes, which side of the pair you need. It is the step most students skip and most examiners ask about.</p>
+<div class="rule"><p><strong>Three things to look at:</strong> 1. the <strong>histogram</strong> (does it look like a bell?), 2. the <strong>Q-Q plot</strong> (do the dots sit on the line?), 3. the <strong>Shapiro-Wilk test</strong> (is Sig. above .05?). Decide with all three, not one.</p></div>
+<h2 id="run">Step 1. Run Explore in SPSS</h2>
+<ol class="steps"><li>Click <strong>Analyze › Descriptive Statistics › Explore</strong>.</li><li>Move <em>Grade point average</em>, <em>Sleep per night</em> and <em>Social media per day</em> to <strong>Dependent List</strong>.</li><li>Click <strong>Statistics</strong> and tick <strong>Outliers</strong>. Continue.</li><li>Click <strong>Plots</strong>: tick <strong>Histogram</strong> and <strong>Normality plots with tests</strong>. Continue, then OK.</li></ol>
+<h2 id="hist">Step 2. Look at the histograms</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-histogram-gpa.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-histogram-gpa.jpg" width="760" height="508" loading="lazy" alt="SPSS histogram of GPA, roughly bell-shaped."></a><figcaption>Grade point average: a bell shape. Most students in the middle, fewer at the edges.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l2-histogram-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-histogram-social-media.jpg" width="760" height="508" loading="lazy" alt="SPSS histogram of social media hours, right-skewed."></a><figcaption>Social media use: not a bell. A tall pile on the left and a long tail to the right.</figcaption></figure>
+<p>You do not need statistics to see the difference. GPA looks like a bell. Social media use looks like a ski slope.</p>
+<h2 id="qq">Step 3. Look at the Q-Q plots</h2>
+<p>The Q-Q plot compares your data with a perfect bell. If the data are normal, <strong>the dots sit on the straight line</strong>.</p>
+<figure class="sx"><a href="/assets/course/v2/l2-qq-gpa.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-qq-gpa.jpg" width="760" height="440" loading="lazy" alt="Normal Q-Q plot of GPA with points on the line."></a><figcaption>GPA: the dots follow the line almost perfectly.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l2-qq-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-qq-social-media.jpg" width="760" height="440" loading="lazy" alt="Normal Q-Q plot of social media hours bending away from the line."></a><figcaption>Social media: the dots bend away from the line at both ends, a banana shape. Typical of skewed data.</figcaption></figure>
+<h2 id="test">Step 4. Read the normality test</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-tests-of-normality.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-tests-of-normality.jpg" width="749" height="216" loading="lazy" alt="SPSS Tests of Normality for GPA, sleep and social media."></a><figcaption>Tests of Normality. Read the last column: Sig. under Shapiro-Wilk.</figcaption></figure><div class="rule"><p>Shapiro-Wilk <strong>Sig. above .05</strong> → consistent with a bell shape. <strong>Below .05</strong> → not a bell.</p></div>
+<ul>
+<li><strong>GPA:</strong> Sig. = .622. Bell shape. Use parametric tests.</li>
+<li><strong>Sleep:</strong> Sig. = .613. Bell shape.</li>
+<li><strong>Social media:</strong> Sig. &lt; .001. Not a bell. Use non-parametric tests or report the median.</li>
+</ul>
+<p>The Descriptives table agrees: skewness is 0.07 for GPA, −0.09 for sleep but <strong>1.62</strong> for social media. Skewness near 0 means symmetric. Above 1 (or below −1) means clearly lopsided.</p>
+<p class="tip"><strong>Important:</strong> with big samples (a few hundred people), Shapiro-Wilk becomes very strict and flags tiny, harmless bumps. With small samples, it misses big problems. That is why you always look at the pictures too.</p>
+<h2 id="outliers">Step 5. Find the outliers</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-extreme-values.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-extreme-values.jpg" width="665" height="856" loading="lazy" alt="SPSS Extreme Values table for GPA, sleep and social media."></a><figcaption>Extreme Values: the 5 highest and 5 lowest values, with their row number (Case Number).</figcaption></figure>
+<p>Student number 1 uses social media for <strong>13.4 hours a day</strong>, far above everyone else. Before deleting anyone, ask: <strong>is it a mistake or a real person?</strong> A typing error (134 instead of 13.4) gets corrected. A real but unusual person stays in the data, and you choose a test that is not fooled by them (a non-parametric test).</p>
+<h2 id="decide">Step 6. Decide</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Variable</th><th>Histogram</th><th>Q-Q plot</th><th>Shapiro-Wilk</th><th>Decision</th></tr></thead><tbody>
+<tr><th>GPA</th><td>Bell</td><td>On the line</td><td>.622</td><td>Parametric (t-test, ANOVA, Pearson)</td></tr>
+<tr><th>Sleep</th><td>Bell</td><td>On the line</td><td>.613</td><td>Parametric</td></tr>
+<tr><th>Social media</th><td>Right tail</td><td>Banana</td><td>&lt;.001</td><td>Non-parametric (Mann-Whitney, Kruskal-Wallis, Spearman)</td></tr>
+</tbody></table></div>
+<h2 id="write">Write it in your thesis</h2>
+<blockquote class="apa">Normality was assessed with histograms, Q-Q plots and the Shapiro-Wilk test. Grade point average (W = 0.995, p = .622) and sleep duration (W = 0.995, p = .613) were approximately normally distributed, whereas daily social media use was right-skewed (W = 0.870, p &lt; .001; skewness = 1.62) and was therefore analysed with non-parametric tests.</blockquote>
+<h2 id="syntax">Shortcut: copy and paste</h2>
+<pre><code>EXAMINE VARIABLES=gpa sleep_hours social_media_hours
+  /PLOT BOXPLOT HISTOGRAM NPPLOT
+  /STATISTICS DESCRIPTIVES EXTREME
+  /CINTERVAL 95.</code></pre>
+<h2 id="mistakes">The 5 most common mistakes</h2>
+<ol>
+<li><strong>Testing the whole sample instead of each group.</strong> For a t-test, normality matters inside each group. Put the group in Factor List.</li>
+<li><strong>Trusting only the p-value.</strong> Always look at the histogram and Q-Q plot.</li>
+<li><strong>Deleting outliers to get significance.</strong> Delete only real mistakes, and say so.</li>
+<li><strong>Panicking with large samples.</strong> With 200+ people, t-tests and ANOVA are robust to mild skew.</li>
+<li><strong>Using Kolmogorov-Smirnov when n is small.</strong> Shapiro-Wilk is more powerful. Report Shapiro-Wilk.</li>
+</ol>
+<h2 id="exercises">Practise: 3 exercises with answers</h2>
+<div class="ex"><h3>Exercise 1. Is anxiety normal?</h3><p>Run Explore on <em>anxiety</em> (GAD-7, 0 to 21) with normality plots. What does Shapiro-Wilk say, and what would you do?</p><details class="q"><summary>Show answer</summary><p>Shapiro-Wilk W = 0.984, <strong>p = .009</strong>: formally not normal. But skewness is only 0.18 and the histogram looks fairly symmetric. With 240 people this is a small, harmless departure. Both choices are defensible: a parametric test (robust with this n) or, to be safe, a non-parametric one. Say which and why.</p></details></div><div class="ex"><h3>Exercise 2. Who is the extreme student?</h3><p>In Extreme Values for social media, which row has the highest value?</p><details class="q"><summary>Show answer</summary><p>Case number <strong>1</strong>, with 13.4 hours a day. Check the original questionnaire: if it is real, keep the student and use a non-parametric test.</p></details></div><div class="ex"><h3>Exercise 3. Sleep</h3><p>Is sleep duration normally distributed? Give the evidence.</p><details class="q"><summary>Show answer</summary><p>Yes. Shapiro-Wilk W = 0.995, p = .613, skewness −0.09, and the histogram is bell-shaped. Use parametric tests for sleep.</p></details></div>
+<h2 id="maths">For the curious</h2>
+<details class="q math"><summary>Show the details</summary>
+<p><strong>Skewness</strong> measures lopsidedness: 0 is symmetric, positive means a long right tail. A rough rule: divide skewness by its standard error. Above about 2 (or 3 in large samples) means clear skew. For social media: 1.615 / 0.157 = 10.3.</p>
+<p><strong>Shapiro-Wilk W</strong> is close to 1 when the data match a normal distribution. SPSS reports it with its p-value; the null hypothesis is "the data are normal".</p>
+<div class="eq">\[ W = \frac{\left(\sum a_i x_{(i)}\right)^2}{\sum (x_i - \bar{x})^2} \]</div>
+</details>
+<h2 id="faq">Frequently asked questions</h2><details class="q"><summary>Which normality test should I report?</summary><p>Shapiro-Wilk, together with a description of the histogram or Q-Q plot.</p></details><details class="q"><summary>Can I transform skewed data?</summary><p>Yes, for example a log transformation can make right-skewed data more symmetric. But the results are then on the log scale, which is harder to explain. A non-parametric test is often simpler.</p></details><details class="q"><summary>Do I check normality of the raw data in regression?</summary><p>No. In regression you check the residuals (the errors), not the raw variables. See Lesson 8.</p></details><h2 id="refs">References</h2><ul class="refs"><li>Ghasemi, A., &amp; Zahediasl, S. (2012). Normality tests for statistical analysis: A guide for non-statisticians. <em>International Journal of Endocrinology and Metabolism, 10</em>(2), 486–489. https://doi.org/10.5812/ijem.3505</li><li>Shapiro, S. S., &amp; Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). <em>Biometrika, 52</em>(3–4), 591–611. https://doi.org/10.1093/biomet/52.3-4.591</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Previous lesson:</strong> <a href="/statistics-course/descriptive-statistics/">Lesson 1: Describe your data</a></p><p><strong>Next lesson:</strong> <a href="/statistics-course/t-test-mann-whitney/">Lesson 3: Compare two groups (t-test and Mann-Whitney U)</a></p><p><a href="/statistics-course/">Free statistics course</a> · <a href="/guides/which-statistical-test-spss/">Which statistical test should I use?</a> · <a href="/guides/report-statistics-apa/">APA templates for every test</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Stuck with your analysis?</h2>
-<p>We give methodological support only: we help you choose the right test, run it in SPSS or R, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
+<p>We give methodological support only: we help you choose the right test, can help you with the statistical analysis in SPSS, check the output and report it correctly. The analysis stays yours. Get a free, confidential assessment within 48 hours.</p>
 <div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Book a free 30-min call</a><a class="btn ghost" href="/#contact">Request a free assessment</a><a class="btn ghost" href="/statistical-analysis-help/">Statistical analysis help</a></div>
 </div>
 </div></section>
