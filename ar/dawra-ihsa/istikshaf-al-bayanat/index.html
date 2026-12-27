@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اختبار التوزيع الطبيعي في SPSS: شابيرو-ويلك ومخطط Q-Q</title>
-<meta name="description" content="فحص التوزيع الطبيعي في SPSS خطوة بخطوة عبر Explore: شابيرو-ويلك، المدرج التكراري، مخطط Q-Q، قراءة المخرجات واختيار الاختبار المناسب. درس فيديو مجاني.">
+<title>اختبارات التوزيع الطبيعي واستكشاف البيانات في SPSS بشرح مبسّط</title>
+<meta name="description" content="افحص التوزيع الطبيعي في SPSS بكلمات بسيطة: المدرجات التكرارية، Q-Q plot، اختبار Shapiro-Wilk، القيم المتطرفة، وكيف تختار بين الاختبار المعلمي واللامعلمي. ملف مجاني وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/istikshaf-al-bayanat/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/istikshaf-al-bayanat/">
-<meta property="og:title" content="اختبار التوزيع الطبيعي في SPSS: شابيرو-ويلك ومخطط Q-Q">
-<meta property="og:description" content="فحص التوزيع الطبيعي في SPSS خطوة بخطوة عبر Explore: شابيرو-ويلك، المدرج التكراري، مخطط Q-Q، قراءة المخرجات واختيار الاختبار المناسب. درس فيديو مجاني.">
+<meta property="og:title" content="اختبارات التوزيع الطبيعي واستكشاف البيانات في SPSS بشرح مبسّط">
+<meta property="og:description" content="افحص التوزيع الطبيعي في SPSS بكلمات بسيطة: المدرجات التكرارية، Q-Q plot، اختبار Shapiro-Wilk، القيم المتطرفة، وكيف تختار بين الاختبار المعلمي واللامعلمي. ملف مجاني وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/istikshaf-al-bayanat/#lesson", "name": "الدرس 1: استكشاف البيانات والتوزيع الطبيعي واختيار الاختبار", "description": "فحص التوزيع الطبيعي في SPSS خطوة بخطوة عبر Explore: شابيرو-ويلك، المدرج التكراري، مخطط Q-Q، قراءة المخرجات واختيار الاختبار المناسب. درس فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أعطى اختبار شابيرو-ويلك p = 0.03 مع 900 مشارك، لكن المدرج التكراري جرسي الشكل. ماذا تفعل؟", "acceptedAnswer": {"@type": "Answer", "text": "ثق بالرسوم أيضًا: في العينات الكبيرة يلتقط الاختبار انحرافات صغيرة جدًا. غالبًا يكون اختبار t مناسبًا، ويمكنك ذكر الأمرين."}}, {"@type": "Question", "name": "تقارن درجات الضغط النفسي بين مجموعتين مستقلتين من 15 شخصًا والبيانات ملتوية. أي اختبار؟", "acceptedAnswer": {"@type": "Answer", "text": "مان-ويتني U، مع الوسيط (المدى الربيعي) لكل مجموعة."}}, {"@type": "Question", "name": "لديك ثلاث مجموعات. لماذا لا تجري ثلاثة اختبارات t؟", "acceptedAnswer": {"@type": "Answer", "text": "كل اختبار إضافي يزيد احتمال النتيجة الإيجابية الكاذبة. استخدم ANOVA أحادي الاتجاه (أو كروسكال-واليس)."}}, {"@type": "Question", "name": "هل أحتاج إلى فحص التوزيع الطبيعي لكل اختبار؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم للاختبارات المعلمية (t وتحليل التباين وبيرسون والانحدار الخطي)، مع فحص ما يهم: داخل كل مجموعة، أو البواقي في الانحدار."}}, {"@type": "Question", "name": "كولموغوروف-سميرنوف أم شابيرو-ويلك؟", "acceptedAnswer": {"@type": "Answer", "text": "يُفضَّل شابيرو-ويلك عادة في العينات الصغيرة والمتوسطة، مع النظر دائمًا إلى المخططات."}}, {"@type": "Question", "name": "ماذا لو كانت العينة كبيرة؟", "acceptedAnswer": {"@type": "Answer", "text": "مع المجموعات الكبيرة يكون اختبار t متينًا، وتصبح الاختبارات الرسمية حساسة جدًا. اعتمد أكثر على المدرج ومخطط Q-Q."}}]}, {"@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "فحص التوزيع الطبيعي في SPSS خطوة بخطوة عبر Explore: شابيرو-ويلك، المدرج التكراري، مخطط Q-Q، قراءة المخرجات واختيار الاختبار المناسب. درس فيديو مجاني.", "thumbnailUrl": ["https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg"], "uploadDate": "2026-12-21", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 1: استكشاف البيانات والتوزيع الطبيعي واختيار الاختبار", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/istikshaf-al-bayanat/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/istikshaf-al-bayanat/#lesson", "name": "الدرس 2: استكشاف البيانات والتوزيع الطبيعي", "description": "افحص التوزيع الطبيعي في SPSS بكلمات بسيطة: المدرجات التكرارية، Q-Q plot، اختبار Shapiro-Wilk، القيم المتطرفة، وكيف تختار بين الاختبار المعلمي واللامعلمي. ملف مجاني وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT25M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أي اختبار للتوزيع الطبيعي أكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "اختبار Shapiro-Wilk، مع وصف للمدرج التكراري أو Q-Q plot."}}, {"@type": "Question", "name": "هل يمكنني تحويل البيانات الملتوية؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، فمثلًا التحويل اللوغاريتمي يمكن أن يجعل البيانات الملتوية نحو اليمين أكثر تماثلًا. لكن النتائج تصبح عندئذ على مقياس لوغاريتمي يصعب شرحه. الاختبار اللامعلمي غالبًا أبسط."}}, {"@type": "Question", "name": "هل أفحص التوزيع الطبيعي للبيانات الخام في الانحدار؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. في الانحدار تفحص البواقي (الأخطاء)، لا المتغيرات الخام. انظر الدرس 8."}}]}, {"@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "فحص التوزيع الطبيعي في SPSS خطوة بخطوة عبر Explore: شابيرو-ويلك، المدرج التكراري، مخطط Q-Q، قراءة المخرجات واختيار الاختبار المناسب. درس فيديو مجاني.", "thumbnailUrl": ["https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg"], "uploadDate": "2026-12-21", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 2: استكشاف البيانات والتوزيع الطبيعي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/istikshaf-al-bayanat/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="اختبار التوزيع الطبيعي في SPSS: شابيرو-ويلك ومخطط Q-Q">
-<meta name="twitter:description" content="فحص التوزيع الطبيعي في SPSS خطوة بخطوة عبر Explore: شابيرو-ويلك، المدرج التكراري، مخطط Q-Q، قراءة المخرجات واختيار الاختبار المناسب. درس فيديو مجاني.">
+<meta name="twitter:title" content="اختبارات التوزيع الطبيعي واستكشاف البيانات في SPSS بشرح مبسّط">
+<meta name="twitter:description" content="افحص التوزيع الطبيعي في SPSS بكلمات بسيطة: المدرجات التكرارية، Q-Q plot، اختبار Shapiro-Wilk، القيم المتطرفة، وكيف تختار بين الاختبار المعلمي واللامعلمي. ملف مجاني وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,59 +351,85 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 1: استكشاف البيانات والتوزيع الطبيعي واختيار الاختبار</div>
-<h1>الدرس 1: استكشاف البيانات والتوزيع الطبيعي واختيار الاختبار</h1>
-<p>تحدث معظم الأخطاء الإحصائية قبل الاختبار. يوضح هذا الدرس الترتيب الذي نتبعه في كل تحليل: التنظيف، ثم الاستكشاف، ثم فحص التوزيع الطبيعي، ثم اختيار الاختبار، ثم كتابة النتائج.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 1 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 2: استكشاف البيانات والتوزيع الطبيعي</div>
+<h1>الدرس 2: انظر إلى بياناتك أولًا (الاستكشاف والتوزيع الطبيعي)</h1>
+<p>قبل اختيار أي اختبار يجب أن تنظر إلى أرقامك: هل تشكّل جرسًا جميلًا أم أنها ملتوية؟ يشرح لك هذا الدرس كيف تقرر خلال خمس دقائق في SPSS، ولماذا يهم ذلك في كل اختبار يأتي بعده.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 2 من 13 · نحو 25 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>شاهد الدرس (بالإنجليزية)</h2>
-<div class="vw"><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/HekfszZCH-U?rel=0" title="الدرس 1: استكشاف البيانات والتوزيع الطبيعي واختيار الاختبار" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>التنظيف أولًا.</strong> تحقّق من الترميز (0 = لا، 1 = نعم)، والقيم المفقودة، والقيم المستحيلة، والقيم المتطرفة.</li><li><strong>الاستكشاف.</strong> المتوسط والانحراف المعياري أو الوسيط والمدى الربيعي، والتكرارات، ومدرج تكراري ومخطط صندوقي لكل متغير متصل.</li><li><strong>افحص التوزيع الطبيعي بالرسوم أولًا.</strong> المدرج التكراري ومخطط Q-Q، ثم اختبار شابيرو-ويلك. في العينات الكبيرة تصبح الانحرافات الصغيرة دالة، لذا ثق بالرسوم أيضًا.</li><li><strong>اختر الاختبار</strong> بحسب سؤالك وبياناتك (الجدول أدناه).</li><li><strong>اكتب</strong> قيمة الاختبار، ودرجات الحرية، وقيمة p الدقيقة، وحجم الأثر مع فاصل ثقة 95%.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>درجات التوتر وساعات استخدام وسائل التواصل أسبوعيًا لـ 60 طالبًا في برنامجين. قبل أي اختبار نستكشف المتغيرات ونتحقق من التوزيع الطبيعي في كل مجموعة.</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l1-explore-dialog.jpg" width="800" height="532" loading="lazy" alt="Analyze › Descriptive Statistics › Explore: المتغيرات في Dependent List والمجموعة في Factor List، مع تحديد Normality plots with tests في Plots."><figcaption>Analyze › Descriptive Statistics › Explore: المتغيرات في Dependent List والمجموعة في Factor List، مع تحديد Normality plots with tests في Plots.</figcaption></figure><figure class="sx"><img src="/assets/course/l1-tests-of-normality.jpg" width="1100" height="591" loading="lazy" alt="Tests of Normality: ننظر إلى عمود Sig. لاختبار شابيرو-ويلك لكل مجموعة."><figcaption>Tests of Normality: ننظر إلى عمود Sig. لاختبار شابيرو-ويلك لكل مجموعة.</figcaption></figure><figure class="sx"><img src="/assets/course/l1-qq-plot.jpg" width="1100" height="617" loading="lazy" alt="مخطط Q-Q: النقاط القريبة من الخط تعني توزيعًا طبيعيًا تقريبًا."><figcaption>مخطط Q-Q: النقاط القريبة من الخط تعني توزيعًا طبيعيًا تقريبًا.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>التوتر:</strong> شابيرو-ويلك p = .485 و .673. لا دليل ضد التوزيع الطبيعي، فيناسب اختبار t.</li><li><strong>ساعات وسائل التواصل:</strong> p = .004 و .031 والمدرج ملتوٍ نحو اليمين. نستخدم اختبارًا لامعلميًا مثل مان-ويتني.</li><li><strong>المخططات أولًا:</strong> في العينات الكبيرة يلتقط شابيرو-ويلك انحرافات صغيرة، فنقرر مع المدرج ومخطط Q-Q.</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">توزعت درجات التوتر توزيعًا طبيعيًا تقريبًا في البرنامجين (شابيرو-ويلك p = .485 و p = .673)، بينما كانت ساعات وسائل التواصل ملتوية إيجابيًا (p = .004 و p = .031)؛ لذلك قورن التوتر باختبار t للعينات المستقلة وساعات وسائل التواصل باختبار مان-ويتني U.</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>فحص التوزيع الطبيعي في العينة كلها بدل كل مجموعة.</li><li>الاعتماد على قيمة p لشابيرو-ويلك وحدها دون المخططات.</li><li>حذف القيم المتطرفة دون التحقق من أنها أخطاء إدخال.</li></ul>
-<h2>أي اختبار لأي سؤال؟</h2>
-<div class="tw"><table class="tt"><thead><tr><th>سؤالك</th><th>توزيع طبيعي تقريبًا</th><th>غير طبيعي أو عينة صغيرة</th></tr></thead><tbody><tr><th>مجموعتان مستقلتان</th><td>اختبار t للعينات المستقلة</td><td>مان-ويتني U</td></tr><tr><th>الأشخاص أنفسهم، مرتان</th><td>اختبار t المزدوج</td><td>ويلكوكسون</td></tr><tr><th>3 مجموعات مستقلة أو أكثر</th><td>ANOVA أحادي الاتجاه</td><td>كروسكال-واليس</td></tr><tr><th>الأشخاص أنفسهم، 3 مرات أو أكثر</th><td>ANOVA للقياسات المتكررة</td><td>فريدمان</td></tr><tr><th>متغيران متصلان</th><td>ارتباط بيرسون</td><td>ارتباط سبيرمان</td></tr><tr><th>متغيران فئويان</th><td>كاي تربيع</td><td>اختبار فيشر (تكرارات صغيرة)</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › Descriptive Statistics › Explore.</li><li>ضع المتغيرات المتصلة في <strong>Dependent List</strong> والمجموعات في <strong>Factor List</strong>.</li><li>اضغط <strong>Plots</strong> وفعّل <strong>Histogram</strong> و<strong>Normality plots with tests</strong>.</li><li>اقرأ جدول <strong>Tests of Normality</strong> (شابيرو-ويلك) مع المدرجات التكرارية ومخططات Q-Q.</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code># 1. Explore
-summary(df$score)
-hist(df$score)
-boxplot(score ~ group, data = df)
 
-# 2. Normality, per group
-by(df$score, df$group, shapiro.test)
-qqnorm(df$score); qqline(df$score)
+<div class="lo"><h2>الدرس كله في 30 ثانية</h2><ul><li>معظم الاختبارات تأتي في أزواج: واحد للبيانات <strong>التي تشبه الجرس</strong> وواحد للبيانات <strong>الملتوية</strong>.</li><li>انظر إلى ثلاثة أشياء: <strong>المدرج التكراري</strong> و<strong>Q-Q plot</strong> واختبار <strong>Shapiro-Wilk</strong>.</li><li>إذا كانت Sig. في Shapiro-Wilk أكبر من .05: جرس. أقل من .05: ليس جرسًا.</li><li>لا تحذف قيمة متطرفة لمجرد أنها مزعجة. احذف الأخطاء الحقيقية فقط.</li></ul></div>
 
-# 3. The test
-t.test(score ~ group, data = df)        # roughly normal
-wilcox.test(score ~ group, data = df)   # not normal</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>أعطى اختبار شابيرو-ويلك p = 0.03 مع 900 مشارك، لكن المدرج التكراري جرسي الشكل. ماذا تفعل؟</summary><p><strong>اعرض الإجابة:</strong> ثق بالرسوم أيضًا: في العينات الكبيرة يلتقط الاختبار انحرافات صغيرة جدًا. غالبًا يكون اختبار t مناسبًا، ويمكنك ذكر الأمرين.</p></details>
-<details class="q"><summary>تقارن درجات الضغط النفسي بين مجموعتين مستقلتين من 15 شخصًا والبيانات ملتوية. أي اختبار؟</summary><p><strong>اعرض الإجابة:</strong> مان-ويتني U، مع الوسيط (المدى الربيعي) لكل مجموعة.</p></details>
-<details class="q"><summary>لديك ثلاث مجموعات. لماذا لا تجري ثلاثة اختبارات t؟</summary><p><strong>اعرض الإجابة:</strong> كل اختبار إضافي يزيد احتمال النتيجة الإيجابية الكاذبة. استخدم ANOVA أحادي الاتجاه (أو كروسكال-واليس).</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>هل أحتاج إلى فحص التوزيع الطبيعي لكل اختبار؟</summary><p>نعم للاختبارات المعلمية (t وتحليل التباين وبيرسون والانحدار الخطي)، مع فحص ما يهم: داخل كل مجموعة، أو البواقي في الانحدار.</p></details>
-<details class="q"><summary>كولموغوروف-سميرنوف أم شابيرو-ويلك؟</summary><p>يُفضَّل شابيرو-ويلك عادة في العينات الصغيرة والمتوسطة، مع النظر دائمًا إلى المخططات.</p></details>
-<details class="q"><summary>ماذا لو كانت العينة كبيرة؟</summary><p>مع المجموعات الكبيرة يكون اختبار t متينًا، وتصبح الاختبارات الرسمية حساسة جدًا. اعتمد أكثر على المدرج ومخطط Q-Q.</p></details>
-<h2>تدرّب</h2>
-<p>جرّب <a href="/ar/adawat/">الأدوات المجانية</a> على الموقع.</p>
-<p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/ikhtibar-t-mann-whitney/">الدرس 2: اختبار t واختبار مان-ويتني</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+<h2 id="data">ما الذي تحتاجه</h2>
+<p>برنامج IBM SPSS Statistics وملف التدريب المجاني. كل دروس الدورة تستخدم الملف نفسه، فتنقر معنا وتحصل على أرقامنا نفسها تمامًا. يضم الملف 240 طالبًا في ثلاثة برامج (A وB وC)، مع درجات التوتر والقلق والنوم واستخدام وسائل التواصل الاجتماعي وإجابات استبيان والمعدل الدراسي.</p>
+<p class="note">البيانات مصنوعة لأغراض التعليم. ليسوا طلابًا حقيقيين.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>حمّل ملف التدريب (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<p>افتحه في SPSS من <strong>File › Open › Data</strong>.</p>
+<h2 id="words">أربع كلمات تحتاجها أولًا</h2>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody><tr><th>التوزيع الطبيعي</th><td>شكل الجرس الشهير: معظم الناس في الوسط، وعدد أقل عند الأطراف، والجانبان متماثلان.</td><td>أطوال البالغين.</td></tr><tr><th>ملتوٍ</th><td>غير متوازن. ذيل طويل في جانب واحد.</td><td>الدخل: معظم الناس يتقاضون راتبًا متوسطًا، وقلة يكسبون الملايين.</td></tr><tr><th>قيمة متطرفة (outlier)</th><td>قيمة بعيدة جدًا عن كل القيم الأخرى.</td><td>طالب ينام 3.5 ساعات بينما ينام الجميع من 6 إلى 8 ساعات.</td></tr><tr><th>اختبار معلمي</th><td>اختبار يفترض شكل الجرس (اختبار t، ANOVA، Pearson). وتسمى البقية اختبارات لامعلمية.</td><td>إذا غاب شكل الجرس، استخدم الشريك اللامعلمي.</td></tr></tbody></table></div>
+<h2 id="why">لماذا ننظر إلى البيانات أولًا؟</h2>
+<p>معظم الاختبارات في هذه الدورة تأتي في أزواج: واحد للبيانات التي تشبه الجرس وواحد لكل ما عداها. يعلّمك هذا الدرس أن تقرر خلال خمس دقائق أي طرف من الزوج تحتاج. إنها الخطوة التي يتجاوزها معظم الطلاب ويسأل عنها معظم الممتحنين.</p>
+<div class="rule"><p><strong>ثلاثة أشياء تنظر إليها:</strong> 1. <strong>المدرج التكراري</strong> (هل يشبه الجرس؟)، 2. <strong>Q-Q plot</strong> (هل تقع النقاط على الخط؟)، 3. <strong>اختبار Shapiro-Wilk</strong> (هل Sig. أكبر من .05؟). قرر بالثلاثة معًا، لا بواحد فقط.</p></div>
+<h2 id="run">الخطوة 1. شغّل Explore في SPSS</h2>
+<ol class="steps"><li>انقر <strong>Analyze › Descriptive Statistics › Explore</strong>.</li><li>انقل <em>Grade point average</em> و<em>Sleep per night</em> و<em>Social media per day</em> إلى <strong>Dependent List</strong>.</li><li>انقر <strong>Statistics</strong> وحدد <strong>Outliers</strong>. Continue.</li><li>انقر <strong>Plots</strong>: حدد <strong>Histogram</strong> و<strong>Normality plots with tests</strong>. Continue ثم OK.</li></ol>
+<h2 id="hist">الخطوة 2. انظر إلى المدرجات التكرارية</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-histogram-gpa.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-histogram-gpa.jpg" width="760" height="508" loading="lazy" alt="مدرج تكراري في SPSS للمعدل الدراسي بشكل يقارب الجرس."></a><figcaption>المعدل الدراسي: شكل جرس. معظم الطلاب في الوسط، وعدد أقل عند الأطراف.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l2-histogram-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-histogram-social-media.jpg" width="760" height="508" loading="lazy" alt="مدرج تكراري في SPSS لساعات وسائل التواصل، ملتوٍ نحو اليمين."></a><figcaption>استخدام وسائل التواصل: ليس جرسًا. كومة عالية على اليسار وذيل طويل نحو اليمين.</figcaption></figure>
+<p>لا تحتاج إلى الإحصاء لترى الفرق. المعدل الدراسي يشبه الجرس، واستخدام وسائل التواصل يشبه منحدر تزلج.</p>
+<h2 id="qq">الخطوة 3. انظر إلى Q-Q plots</h2>
+<p>يقارن Q-Q plot بياناتك بجرس مثالي. إذا كانت البيانات طبيعية، <strong>تقع النقاط على الخط المستقيم</strong>.</p>
+<figure class="sx"><a href="/assets/course/v2/l2-qq-gpa.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-qq-gpa.jpg" width="760" height="440" loading="lazy" alt="Normal Q-Q plot للمعدل الدراسي والنقاط على الخط."></a><figcaption>المعدل الدراسي: النقاط تتبع الخط بشكل شبه تام.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l2-qq-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-qq-social-media.jpg" width="760" height="440" loading="lazy" alt="Normal Q-Q plot لساعات وسائل التواصل تبتعد عن الخط."></a><figcaption>وسائل التواصل: النقاط تبتعد عن الخط عند الطرفين بشكل يشبه الموزة. هذا نموذجي للبيانات الملتوية.</figcaption></figure>
+<h2 id="test">الخطوة 4. اقرأ اختبار التوزيع الطبيعي</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-tests-of-normality.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-tests-of-normality.jpg" width="749" height="216" loading="lazy" alt="جدول Tests of Normality في SPSS للمعدل والنوم ووسائل التواصل."></a><figcaption>Tests of Normality. اقرأ العمود الأخير: Sig. تحت Shapiro-Wilk.</figcaption></figure><div class="rule"><p>Shapiro-Wilk: <strong>Sig. أكبر من .05</strong> ← متوافق مع شكل الجرس. <strong>أقل من .05</strong> ← ليس جرسًا.</p></div>
+<ul>
+<li><strong>المعدل الدراسي:</strong> Sig. = .622. جرس. استخدم الاختبارات المعلمية.</li>
+<li><strong>النوم:</strong> Sig. = .613. جرس.</li>
+<li><strong>وسائل التواصل:</strong> Sig. &lt; .001. ليس جرسًا. استخدم اختبارات لامعلمية أو اكتب الوسيط.</li>
+</ul>
+<p>يتفق جدول Descriptives مع ذلك: الالتواء (skewness) 0.07 للمعدل، و−0.09 للنوم، لكنه <strong>1.62</strong> لوسائل التواصل. الالتواء القريب من 0 يعني التماثل. أكثر من 1 (أو أقل من −1) يعني التواءً واضحًا.</p>
+<p class="tip"><strong>مهم:</strong> مع العينات الكبيرة (بضع مئات من الأشخاص) يصبح Shapiro-Wilk صارمًا جدًا ويشير إلى انحرافات صغيرة غير مؤذية. ومع العينات الصغيرة يفوّت مشكلات كبيرة. لهذا تنظر دائمًا إلى الرسوم أيضًا.</p>
+<h2 id="outliers">الخطوة 5. اعثر على القيم المتطرفة</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-extreme-values.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-extreme-values.jpg" width="665" height="856" loading="lazy" alt="جدول Extreme Values في SPSS للمعدل والنوم ووسائل التواصل."></a><figcaption>Extreme Values: أعلى 5 قيم وأدنى 5 قيم مع رقم الصف (Case Number).</figcaption></figure>
+<p>الطالب رقم 1 يستخدم وسائل التواصل <strong>13.4 ساعة يوميًا</strong>، أعلى بكثير من الجميع. قبل حذف أي شخص اسأل: <strong>هل هو خطأ أم شخص حقيقي؟</strong> خطأ الإدخال (134 بدل 13.4) يُصحَّح. أما الشخص الحقيقي غير المعتاد فيبقى في البيانات، وتختار اختبارًا لا يخدعه (اختبارًا لامعلميًا).</p>
+<h2 id="decide">الخطوة 6. قرّر</h2>
+<div class="tw"><table class="tt"><thead><tr><th>المتغير</th><th>المدرج التكراري</th><th>Q-Q plot</th><th>Shapiro-Wilk</th><th>القرار</th></tr></thead><tbody>
+<tr><th>المعدل الدراسي</th><td>جرس</td><td>على الخط</td><td>.622</td><td>معلمي (اختبار t، ANOVA، Pearson)</td></tr>
+<tr><th>النوم</th><td>جرس</td><td>على الخط</td><td>.613</td><td>معلمي</td></tr>
+<tr><th>وسائل التواصل</th><td>ذيل نحو اليمين</td><td>موزة</td><td>&lt;.001</td><td>لامعلمي (Mann-Whitney، Kruskal-Wallis، Spearman)</td></tr>
+</tbody></table></div>
+<h2 id="write">اكتبه في رسالتك</h2>
+<blockquote class="apa">قُيّم التوزيع الطبيعي باستخدام المدرجات التكرارية و Q-Q plots واختبار Shapiro-Wilk. كان المعدل الدراسي (W = 0.995، p = .622) ومدة النوم (W = 0.995، p = .613) موزعين توزيعًا طبيعيًا تقريبًا، بينما كان الاستخدام اليومي لوسائل التواصل ملتويًا نحو اليمين (W = 0.870، p &lt; .001؛ الالتواء = 1.62)، ولذلك حُلّل باختبارات لامعلمية.</blockquote>
+<h2 id="syntax">اختصار: انسخ والصق</h2>
+<pre dir="ltr"><code>EXAMINE VARIABLES=gpa sleep_hours social_media_hours
+  /PLOT BOXPLOT HISTOGRAM NPPLOT
+  /STATISTICS DESCRIPTIVES EXTREME
+  /CINTERVAL 95.</code></pre>
+<h2 id="mistakes">الأخطاء الخمسة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>اختبار العينة كلها بدل كل مجموعة.</strong> في اختبار t، المهم هو التوزيع الطبيعي داخل كل مجموعة. ضع المجموعة في Factor List.</li>
+<li><strong>الاعتماد على قيمة p وحدها.</strong> انظر دائمًا إلى المدرج التكراري و Q-Q plot.</li>
+<li><strong>حذف القيم المتطرفة للحصول على نتيجة دالة.</strong> احذف الأخطاء الحقيقية فقط، واذكر ذلك.</li>
+<li><strong>الذعر مع العينات الكبيرة.</strong> مع أكثر من 200 شخص، يتحمل اختبار t و ANOVA الالتواء الخفيف.</li>
+<li><strong>استخدام Kolmogorov-Smirnov عندما يكون n صغيرًا.</strong> اختبار Shapiro-Wilk أقوى. اكتب Shapiro-Wilk.</li>
+</ol>
+<h2 id="exercises">تدرّب: 3 تمارين مع الحلول</h2>
+<div class="ex"><h3>التمرين 1. هل القلق موزع طبيعيًا؟</h3><p>شغّل Explore على <em>anxiety</em> (GAD-7، من 0 إلى 21) مع normality plots. ماذا يقول Shapiro-Wilk، وماذا ستفعل؟</p><details class="q"><summary>اعرض الحل</summary><p>Shapiro-Wilk W = 0.984، <strong>p = .009</strong>: ليس طبيعيًا من الناحية الشكلية. لكن الالتواء 0.18 فقط والمدرج التكراري يبدو متماثلًا إلى حد كبير. مع 240 شخصًا هذا انحراف صغير وغير مؤذٍ. الخياران مقبولان: اختبار معلمي (متين مع هذا العدد) أو، للاحتياط، اختبار لامعلمي. اذكر أيهما ولماذا.</p></details></div><div class="ex"><h3>التمرين 2. من هو الطالب المتطرف؟</h3><p>في Extreme Values لوسائل التواصل، أي صف فيه أعلى قيمة؟</p><details class="q"><summary>اعرض الحل</summary><p>Case number <strong>1</strong>، بقيمة 13.4 ساعة يوميًا. راجع الاستبيان الأصلي: إذا كانت القيمة حقيقية، احتفظ بالطالب واستخدم اختبارًا لامعلميًا.</p></details></div><div class="ex"><h3>التمرين 3. النوم</h3><p>هل مدة النوم موزعة توزيعًا طبيعيًا؟ قدّم الدليل.</p><details class="q"><summary>اعرض الحل</summary><p>نعم. Shapiro-Wilk W = 0.995، p = .613، الالتواء −0.09، والمدرج التكراري يشبه الجرس. استخدم الاختبارات المعلمية للنوم.</p></details></div>
+<h2 id="maths">للفضوليين</h2>
+<details class="q math"><summary>اعرض التفاصيل</summary>
+<p><strong>الالتواء (skewness)</strong> يقيس عدم التوازن: 0 يعني التماثل، والقيمة الموجبة تعني ذيلًا طويلًا نحو اليمين. قاعدة تقريبية: اقسم الالتواء على خطئه المعياري. أكثر من 2 تقريبًا (أو 3 في العينات الكبيرة) يعني التواءً واضحًا. لوسائل التواصل: 1.615 / 0.157 = 10.3.</p>
+<p><strong>قيمة W في Shapiro-Wilk</strong> تقترب من 1 عندما تطابق البيانات التوزيع الطبيعي. يعرضها SPSS مع قيمة p؛ والفرضية الصفرية هي «البيانات طبيعية».</p>
+<div class="eq" dir="ltr">\[ W = \frac{\left(\sum a_i x_{(i)}\right)^2}{\sum (x_i - \bar{x})^2} \]</div>
+</details>
+<h2 id="faq">أسئلة شائعة</h2><details class="q"><summary>أي اختبار للتوزيع الطبيعي أكتب؟</summary><p>اختبار Shapiro-Wilk، مع وصف للمدرج التكراري أو Q-Q plot.</p></details><details class="q"><summary>هل يمكنني تحويل البيانات الملتوية؟</summary><p>نعم، فمثلًا التحويل اللوغاريتمي يمكن أن يجعل البيانات الملتوية نحو اليمين أكثر تماثلًا. لكن النتائج تصبح عندئذ على مقياس لوغاريتمي يصعب شرحه. الاختبار اللامعلمي غالبًا أبسط.</p></details><details class="q"><summary>هل أفحص التوزيع الطبيعي للبيانات الخام في الانحدار؟</summary><p>لا. في الانحدار تفحص البواقي (الأخطاء)، لا المتغيرات الخام. انظر الدرس 8.</p></details><h2 id="refs">المراجع</h2><ul class="refs" dir="ltr"><li>Ghasemi, A., &amp; Zahediasl, S. (2012). Normality tests for statistical analysis: A guide for non-statisticians. <em>International Journal of Endocrinology and Metabolism, 10</em>(2), 486–489. https://doi.org/10.5812/ijem.3505</li><li>Shapiro, S. S., &amp; Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). <em>Biometrika, 52</em>(3–4), 591–611. https://doi.org/10.1093/biomet/52.3-4.591</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/ihsa-wasfi/">الدرس 1: صِف بياناتك</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/ikhtibar-t-mann-whitney/">الدرس 3: قارن مجموعتين (اختبار t و Mann-Whitney U)</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 

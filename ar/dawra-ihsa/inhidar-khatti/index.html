@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الانحدار الخطي المتعدد في SPSS: شرح خطوة بخطوة</title>
-<meta name="description" content="الانحدار الخطي في SPSS: R²، معاملات B، فترات الثقة، VIF ومخططات البواقي، التفسير وكتابة APA. مخرجات حقيقية، درس فيديو مجاني.">
+<title>الانحدار الخطي المتعدد في SPSS بشرح مبسّط</title>
+<meta name="description" content="الانحدار الخطي في SPSS بكلمات بسيطة: R تربيع، B و Beta، فترات الثقة، VIF، فحص البواقي والكتابة بأسلوب APA، مع ملف مجاني وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-khatti/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-khatti/">
-<meta property="og:title" content="الانحدار الخطي المتعدد في SPSS: شرح خطوة بخطوة">
-<meta property="og:description" content="الانحدار الخطي في SPSS: R²، معاملات B، فترات الثقة، VIF ومخططات البواقي، التفسير وكتابة APA. مخرجات حقيقية، درس فيديو مجاني.">
+<meta property="og:title" content="الانحدار الخطي المتعدد في SPSS بشرح مبسّط">
+<meta property="og:description" content="الانحدار الخطي في SPSS بكلمات بسيطة: R تربيع، B و Beta، فترات الثقة، VIF، فحص البواقي والكتابة بأسلوب APA، مع ملف مجاني وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-khatti/#lesson", "name": "الدرس 6: الانحدار الخطي", "description": "الانحدار الخطي في SPSS: R²، معاملات B، فترات الثقة، VIF ومخططات البواقي، التفسير وكتابة APA. مخرجات حقيقية، درس فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "معامل ساعات الدراسة b = 2.5. ماذا يعني؟", "acceptedAnswer": {"@type": "Answer", "text": "كل ساعة دراسة إضافية ترفع الدرجة بمقدار 2.5 في المتوسط مع ثبات المتغيرات الأخرى."}}, {"@type": "Question", "name": "أحد المتغيرات قيمة VIF له 12. ما المشكلة؟", "acceptedAnswer": {"@type": "Answer", "text": "تعدد خطي قوي: يتداخل كثيرًا مع متغيرات أخرى فيصبح معامله غير مستقر."}}, {"@type": "Question", "name": "مخطط البواقي مقابل القيم المتنبأ بها يتسع على شكل قمع. أي افتراض انتُهك؟", "acceptedAnswer": {"@type": "Answer", "text": "ثبات تباين البواقي."}}, {"@type": "Question", "name": "B أم Beta؟", "acceptedAnswer": {"@type": "Answer", "text": "B بالوحدات الأصلية (نقاط لكل ساعة). Beta معيارية وتساعد على مقارنة متغيرات بمقاييس مختلفة."}}, {"@type": "Question", "name": "كم مشاركًا أحتاج؟", "acceptedAnswer": {"@type": "Answer", "text": "قاعدة تقريبية: 10 إلى 20 لكل متغير مستقل، وتحليل القوة أفضل."}}, {"@type": "Question", "name": "هل أستطيع إدخال متغير فئوي؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، كمتغيرات وهمية (0 أو 1) مقابل فئة مرجعية."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 6: الانحدار الخطي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-khatti/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-khatti/#lesson", "name": "الدرس 8: الانحدار الخطي", "description": "الانحدار الخطي في SPSS بكلمات بسيطة: R تربيع، B و Beta، فترات الثقة، VIF، فحص البواقي والكتابة بأسلوب APA، مع ملف مجاني وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "R² أم R² المعدّل؟", "acceptedAnswer": {"@type": "Answer", "text": "R² المعدّل (.233 هنا) يصحح لعدد المتنبئات. اكتب R²، و R² المعدّل إذا كنت تقارن نماذج."}}, {"@type": "Question", "name": "وماذا عن الانحدار التدريجي (stepwise)؟", "acceptedAnswer": {"@type": "Answer", "text": "تجنبه عند اختبار نظرية: إنه يستفيد من الصدفة. اختر المتنبئات من النظرية وأدخلها معًا."}}, {"@type": "Question", "name": "كيف أضيف مجموعة من ثلاث فئات؟", "acceptedAnswer": {"@type": "Answer", "text": "أنشئ متغيرين وهميين (مثلًا B مقابل A، و C مقابل A) من Transform › Create Dummy Variables، وأدخل الاثنين."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 8: الانحدار الخطي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-khatti/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="الانحدار الخطي المتعدد في SPSS: شرح خطوة بخطوة">
-<meta name="twitter:description" content="الانحدار الخطي في SPSS: R²، معاملات B، فترات الثقة، VIF ومخططات البواقي، التفسير وكتابة APA. مخرجات حقيقية، درس فيديو مجاني.">
+<meta name="twitter:title" content="الانحدار الخطي المتعدد في SPSS بشرح مبسّط">
+<meta name="twitter:description" content="الانحدار الخطي في SPSS بكلمات بسيطة: R تربيع، B و Beta، فترات الثقة، VIF، فحص البواقي والكتابة بأسلوب APA، مع ملف مجاني وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,52 +351,79 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 6: الانحدار الخطي</div>
-<h1>الدرس 6: الانحدار الخطي</h1>
-<p>يتنبأ الانحدار الخطي بمتغير متصل من متغير مستقل واحد أو أكثر، ويبين مقدار تغير النتيجة مع كل منها. يتناول هذا الدرس النموذج وافتراضاته وطريقة قراءة مخرجات SPSS.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 6 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 8: الانحدار الخطي</div>
+<h1>الدرس 8: تنبّأ برقم من عدة أشياء (الانحدار الخطي)</h1>
+<p>أيهما أهم للدرجات، التوتر أم النوم؟ عندما تريد تفسير رقم بعدة متنبئات في وقت واحد، تستخدم الانحدار الخطي. يشرحه هذا الدرس في SPSS بكلمات بسيطة.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 8 من 13 · نحو 35 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>النموذج.</strong> النتيجة = ثابت + b1 × المتغير 1 + b2 × المتغير 2 + خطأ. كل b هو تغير النتيجة لكل وحدة من المتغير مع ثبات المتغيرات الأخرى.</li><li><strong>جودة المطابقة.</strong> R² هو نسبة التباين المفسَّر. مع عدة متغيرات نكتب R² المعدل.</li><li><strong>الافتراضات.</strong> الخطية، واستقلال المشاهدات، وثبات تباين البواقي، وتوزيع البواقي طبيعيًا تقريبًا.</li><li><strong>التعدد الخطي والقيم المؤثرة.</strong> نتحقق من VIF (القيم فوق 5 إلى 10 تقريبًا إنذار) ومن الحالات المؤثرة (مسافة كوك).</li><li><strong>المتغيرات الفئوية.</strong> ندخلها متغيرات وهمية (0 أو 1) مقابل فئة مرجعية. نكتب b وفترة الثقة 95% و p لكل متغير.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>التنبؤ بدرجة 90 طالبًا من ساعات الدراسة أسبوعيًا والتوتر وساعات النوم.</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l6-linear-regression-dialog.jpg" width="964" height="706" loading="lazy" alt="Analyze › Regression › Linear: الدرجة في Dependent وثلاثة متغيرات في Independents بطريقة Enter."><figcaption>Analyze › Regression › Linear: الدرجة في Dependent وثلاثة متغيرات في Independents بطريقة Enter.</figcaption></figure><figure class="sx"><img src="/assets/course/l6-coefficients.jpg" width="1100" height="612" loading="lazy" alt="Coefficients: قيمة B وفترة الثقة 95% و p و VIF لكل متغير."><figcaption>Coefficients: قيمة B وفترة الثقة 95% و p و VIF لكل متغير.</figcaption></figure><figure class="sx"><img src="/assets/course/l6-residual-plot.jpg" width="1100" height="636" loading="lazy" alt="البواقي مقابل القيم المتنبأ بها: سحابة دون قمع أو انحناء."><figcaption>البواقي مقابل القيم المتنبأ بها: سحابة دون قمع أو انحناء.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>Model Summary:</strong> R² = .63، R² المعدل = .61.</li><li><strong>ANOVA:</strong> F(3, 86) = 48.12، p &lt; .001.</li><li><strong>ساعات الدراسة:</strong> B = 2.20، فترة ثقة [1.82، 2.58]، p &lt; .001: كل ساعة إضافية ترتبط بـ 2.2 نقطة أكثر مع ثبات التوتر والنوم.</li><li><strong>التوتر:</strong> B = -0.22، فترة ثقة [-0.37، -0.06]، p = .007. <strong>النوم:</strong> B = 1.65، p = .099، غير دال.</li><li><strong>الفحوص:</strong> قيم VIF قرب 1.0؛ مدرج البواقي طبيعي تقريبًا؛ لا قمع في مخطط البواقي.</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">فسر الانحدار الخطي المتعدد 61% من تباين درجة الامتحان، F(3, 86) = 48.12، p &lt; .001، R² المعدل = .61. وتنبأت ساعات الدراسة (B = 2.20، فترة ثقة 95% [1.82، 2.58]، p &lt; .001) والتوتر (B = -0.22، فترة ثقة 95% [-0.37، -0.06]، p = .007) بالدرجة، ولم يتنبأ النوم (p = .099).</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>الخلط بين Beta المعيارية و B.</li><li>تجاهل مخططات البواقي.</li><li>متغيرات كثيرة لعينة صغيرة.</li></ul>
-<h2>ماذا نقرأ في مخرجات SPSS</h2>
-<div class="tw"><table class="tt"><thead><tr><th>الجدول</th><th>ننظر إلى</th><th>المعنى</th></tr></thead><tbody><tr><th>Model Summary</th><td>R²، R² المعدل</td><td>مقدار التباين الذي يفسره النموذج</td></tr><tr><th>ANOVA</th><td>F، Sig.</td><td>هل يتنبأ النموذج ككل بالنتيجة</td></tr><tr><th>Coefficients</th><td>B، فترة الثقة 95%، Sig.</td><td>أثر كل متغير مستقل</td></tr><tr><th>Coefficients</th><td>VIF</td><td>فحص التعدد الخطي</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › Regression › <strong>Linear</strong>.</li><li>ننقل المتغير التابع إلى <strong>Dependent</strong> والمتغيرات المستقلة إلى <strong>Independent(s)</strong>.</li><li><strong>Statistics</strong>: نحدد Estimates و Confidence intervals و Model fit و Collinearity diagnostics.</li><li><strong>Plots</strong>: نضع *ZRESID على المحور Y و *ZPRED على X، ونحدد Histogram و Normal probability plot.</li><li><strong>Save</strong>: نحدد Cook's distance. نضغط OK ونفحص المخططات قبل قراءة المعاملات.</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code>m &lt;- lm(score ~ age + hours + group, data = df)
-summary(m)          # b, p, R², adjusted R²
-confint(m)          # 95% CI for each b
-par(mfrow = c(2, 2)); plot(m)   # residual diagnostics
 
-# install.packages(&quot;car&quot;)
-car::vif(m)         # multicollinearity</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>معامل ساعات الدراسة b = 2.5. ماذا يعني؟</summary><p><strong>اعرض الإجابة:</strong> كل ساعة دراسة إضافية ترفع الدرجة بمقدار 2.5 في المتوسط مع ثبات المتغيرات الأخرى.</p></details>
-<details class="q"><summary>أحد المتغيرات قيمة VIF له 12. ما المشكلة؟</summary><p><strong>اعرض الإجابة:</strong> تعدد خطي قوي: يتداخل كثيرًا مع متغيرات أخرى فيصبح معامله غير مستقر.</p></details>
-<details class="q"><summary>مخطط البواقي مقابل القيم المتنبأ بها يتسع على شكل قمع. أي افتراض انتُهك؟</summary><p><strong>اعرض الإجابة:</strong> ثبات تباين البواقي.</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>B أم Beta؟</summary><p>B بالوحدات الأصلية (نقاط لكل ساعة). Beta معيارية وتساعد على مقارنة متغيرات بمقاييس مختلفة.</p></details>
-<details class="q"><summary>كم مشاركًا أحتاج؟</summary><p>قاعدة تقريبية: 10 إلى 20 لكل متغير مستقل، وتحليل القوة أفضل.</p></details>
-<details class="q"><summary>هل أستطيع إدخال متغير فئوي؟</summary><p>نعم، كمتغيرات وهمية (0 أو 1) مقابل فئة مرجعية.</p></details>
-<h2>تدرّب</h2>
-<p>خطط لعدد المشاركين باستخدام <a href="/tools/sample-size-calculator/">حاسبة حجم العينة</a> المجانية، واقرأ كيف تكتب النتائج في دليل <a href="/ar/dalil/fasl-al-nataij/">فصل النتائج</a>.</p>
-<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/irtibat-pearson-spearman/">الدرس 5: الارتباط: بيرسون وسبيرمان</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/inhidar-lojisti/">الدرس 7: الانحدار اللوجستي</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+<div class="lo"><h2>الدرس كله في 30 ثانية</h2><ul><li>النتيجة <strong>رقم</strong> ولديك <strong>عدة متنبئات</strong>: الانحدار الخطي.</li><li><strong>R²</strong>: مقدار ما يفسره النموذج. <strong>B</strong>: ما يفعله كل متنبئ مع ثبات البقية.</li><li>قارن الأهمية باستخدام <strong>Beta</strong>، وافحص التداخل الخطي باستخدام <strong>VIF</strong>.</li><li>افحص <strong>البواقي</strong>، لا المتغيرات الخام.</li></ul></div>
+
+<h2 id="data">ما الذي تحتاجه</h2>
+<p>برنامج IBM SPSS Statistics وملف التدريب المجاني. كل دروس الدورة تستخدم الملف نفسه، فتنقر معنا وتحصل على أرقامنا نفسها تمامًا. يضم الملف 240 طالبًا في ثلاثة برامج (A وB وC)، مع درجات التوتر والقلق والنوم واستخدام وسائل التواصل الاجتماعي وإجابات استبيان والمعدل الدراسي.</p>
+<p class="note">البيانات مصنوعة لأغراض التعليم. ليسوا طلابًا حقيقيين.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>حمّل ملف التدريب (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<p>افتحه في SPSS من <strong>File › Open › Data</strong>.</p>
+<h2 id="words">خمس كلمات تحتاجها أولًا</h2>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody><tr><th>النتيجة</th><td>الرقم الذي تريد تفسيره أو التنبؤ به (ويسمى أيضًا المتغير التابع).</td><td>المعدل الدراسي.</td></tr><tr><th>المتنبئات</th><td>الأشياء التي تستخدمها لتفسيره (المتغيرات المستقلة).</td><td>التوتر، النوم، الرياضة.</td></tr><tr><th>B (المعامل)</th><td>مقدار تغيّر النتيجة عندما يزيد المتنبئ بمقدار 1، مع بقاء الآخرين كما هم.</td><td>B = 0.23 للنوم: ساعة نوم إضافية، ومعدل أعلى بـ 0.23.</td></tr><tr><th>R²</th><td>نسبة الفروق في النتيجة التي يفسرها النموذج.</td><td>R² = .24: يفسر النموذج 24%.</td></tr><tr><th>الباقي (residual)</th><td>خطأ النموذج لكل شخص: القيمة الحقيقية ناقص القيمة المتنبأ بها.</td><td>المتنبأ به 7.0 والحقيقي 7.5: الباقي +0.5.</td></tr></tbody></table></div>
+<h2 id="why">لماذا الانحدار؟</h2>
+<p>ينظر الارتباط إلى متغيرين في كل مرة. أما الانحدار فينظر إلى <strong>عدة متنبئات معًا</strong> ويخبرك بأثر كل واحد منها <strong>مع تثبيت البقية</strong>. مثال: هل يظل للنوم أهمية للدرجات بعد أخذ التوتر والرياضة في الحسبان؟</p>
+<div class="rule"><p><strong>استخدم الانحدار الخطي عندما تكون النتيجة رقمًا</strong> (درجة، وزن، معدل). إذا كانت النتيجة نعم/لا، فاستخدم الانحدار اللوجستي (الدرس 9).</p></div>
+<h2 id="run">الخطوة 1. شغّل الانحدار</h2>
+<ol class="steps"><li>انقر <strong>Analyze › Regression › Linear</strong>.</li><li>انقل <em>Grade point average</em> إلى <strong>Dependent</strong>.</li><li>انقل <em>Stress score, start of semester</em> و<em>Sleep per night</em> و<em>Regular exercise</em> إلى <strong>Independent(s)</strong>. أبقِ Method: Enter.</li><li>انقر <strong>Statistics</strong>: حدد Estimates و<strong>Confidence intervals</strong> و Model fit و<strong>Collinearity diagnostics</strong>. Continue.</li><li>انقر <strong>Plots</strong>: ضع *ZRESID على Y و *ZPRED على X، وحدد <strong>Histogram</strong>. Continue ثم OK.</li></ol>
+<h2 id="read">الخطوة 2. اقرأ النتيجة في ثلاثة جداول</h2>
+<h3>الجدول 1: Model Summary (ما مدى جودة النموذج؟)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-model-summary.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-model-summary.jpg" width="760" height="132" loading="lazy" alt="ملخص النموذج في SPSS: R = .492، R square .242، المعدّل .233."></a><figcaption>Model Summary: R Square.</figcaption></figure>
+<p>R² = <strong>.242</strong>. يفسر التوتر والنوم والرياضة معًا نحو <strong>24%</strong> من الفروق في الدرجات. أما الـ 76% الباقية فتعتمد على أشياء لم نقسها (الموهبة، وقت المذاكرة، الحظ).</p>
+<h3>الجدول 2: ANOVA (هل النموذج أفضل من لا شيء؟)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-anova.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-anova.jpg" width="760" height="181" loading="lazy" alt="ANOVA للانحدار في SPSS: F = 25.135، p < .001."></a><figcaption>ANOVA: هل يتنبأ النموذج أفضل من مجرد استخدام المتوسط؟</figcaption></figure>
+<p>F(3, 236) = 25.14، p &lt; .001. نعم، النموذج يعمل.</p>
+<h3>الجدول 3: Coefficients (ماذا يفعل كل متنبئ؟)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-coefficients.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-coefficients.jpg" width="760" height="156" loading="lazy" alt="جدول المعاملات في SPSS: التوتر والنوم والرياضة تتنبأ بالمعدل."></a><figcaption>Coefficients: أهم جدول. اقرأ B و Sig. و 95% CI و VIF.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>التوتر</h3><p>B = <strong>−0.043</strong>، p &lt; .001. كل نقطة توتر إضافية، معدل أقل بـ 0.043. عشر نقاط: نحو 0.43 أقل.</p></div><div><span class="n">2</span><h3>النوم</h3><p>B = <strong>0.229</strong>، p &lt; .001. كل ساعة نوم إضافية، معدل أعلى بـ 0.23.</p></div><div><span class="n">3</span><h3>الرياضة</h3><p>B = 0.195، p = <strong>.143</strong>. غير دالة بعد إدخال التوتر والنوم في النموذج.</p></div><div><span class="n">4</span><h3>من الأهم؟</h3><p>انظر إلى <strong>Beta</strong> (المعياري): التوتر −.350، النوم .226، الرياضة .086. التوتر هو الأهم.</p></div></div><p class="tip"><strong>أمر لافت:</strong> في تمرين الدرس 3 كانت درجات ممارسي الرياضة أعلى. هنا لم تعد الرياضة دالة. لماذا؟ لأن ممارسي الرياضة ينامون أكثر وتوترهم أقل أيضًا، وبعد احتساب ذلك لا تضيف الرياضة وحدها إلا القليل. هذا بالضبط ما وُجد الانحدار من أجله.</p>
+<h2 id="checks">الخطوة 3. افحص الشروط (5 دقائق)</h2>
+<figure class="sx"><a href="/assets/course/v2/l8-residual-histogram.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-residual-histogram.jpg" width="760" height="506" loading="lazy" alt="مدرج تكراري للبواقي المعيارية في SPSS بشكل جرس."></a><figcaption>المدرج التكراري للبواقي: يجب أن يشبه الجرس. وهو كذلك.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l8-residual-scatter.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-residual-scatter.jpg" width="760" height="459" loading="lazy" alt="مخطط انتشار في SPSS للبواقي المعيارية مقابل القيم المتنبأ بها، سحابة بلا شكل."></a><figcaption>البواقي مقابل القيم المتنبأ بها: يجب أن تكون سحابة بلا شكل، دون قمع أو انحناء. وهي كذلك.</figcaption></figure>
+<ul>
+<li><strong>البواقي تشبه الجرس:</strong> نعم (المدرج التكراري).</li>
+<li><strong>التباعد نفسه في كل مكان:</strong> نعم، لا يوجد شكل قمع في المخطط.</li>
+<li><strong>المتنبئات غير متشابهة جدًا (التداخل الخطي):</strong> VIF من 1.07 إلى 1.16، أقل بكثير من حد التحذير 5 (يستخدم بعضهم 10).</li>
+<li><strong>لا بواقي متطرفة:</strong> البواقي المعيارية من −2.46 إلى 2.95، لا شيء منها يتجاوز ±3.</li>
+</ul>
+<blockquote class="apa">أظهر تحليل الانحدار الخطي المتعدد أن التوتر والنوم والرياضة فسّرت معًا 24% من تباين المعدل الدراسي، F(3, 236) = 25.14، p &lt; .001، R² = .24. ارتبط التوتر الأعلى بدرجات أدنى (B = −0.043، 95% CI [−0.057، −0.029]، β = −.35، p &lt; .001)، وارتبط النوم الأطول بدرجات أعلى (B = 0.229، 95% CI [0.107، 0.351]، β = .23، p &lt; .001)، بينما لم تكن ممارسة الرياضة بانتظام متنبئًا دالًا (B = 0.195، 95% CI [−0.067، 0.457]، p = .143).</blockquote>
+<h2 id="syntax">اختصار: انسخ والصق</h2>
+<pre dir="ltr"><code>REGRESSION
+  /STATISTICS COEFF OUTS CI(95) R ANOVA COLLIN TOL
+  /DEPENDENT gpa
+  /METHOD=ENTER stress_pre sleep_hours exercise
+  /SCATTERPLOT=(*ZRESID ,*ZPRED)
+  /RESIDUALS HISTOGRAM(ZRESID) NORMPROB(ZRESID).</code></pre>
+<h2 id="mistakes">الأخطاء الخمسة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>فحص التوزيع الطبيعي للمتغيرات الخام.</strong> افحص البواقي.</li>
+<li><strong>متنبئات كثيرة جدًا بالنسبة للعينة.</strong> قاعدة تقريبية: 10 إلى 20 شخصًا على الأقل لكل متنبئ.</li>
+<li><strong>معاملة فئات من أكثر من مجموعتين كأرقام.</strong> البرنامج 1 و2 و3 ليس رقمًا: أنشئ متغيرات وهمية (dummy).</li>
+<li><strong>مقارنة قيم B بوحدات مختلفة.</strong> استخدم Beta لمقارنة الأهمية.</li>
+<li><strong>«النوم يسبب درجات أفضل».</strong> قل «ارتبط بـ». الانحدار على بيانات استبيان لا يثبت السببية.</li>
+</ol>
+<h2 id="exercises">تدرّب: تمرينان مع الحلول</h2>
+<div class="ex"><h3>التمرين 1. ما الذي يتنبأ بالقلق؟</h3><p>شغّل انحدارًا خطيًا تكون فيه <em>anxiety</em> النتيجة، و<em>stress_pre</em> و<em>sleep_hours</em> المتنبئات.</p><details class="q"><summary>اعرض الحل</summary><p>R² = .227، F(2, 237) = 34.71، p &lt; .001. التوتر: B = 0.206، 95% CI [0.157، 0.255]، β = .49، p &lt; .001. النوم: B = 0.252، p = .224، غير دال. VIF 1.10، مناسب.</p><blockquote class="apa">فسّر التوتر والنوم 23% من تباين القلق، F(2, 237) = 34.71، p &lt; .001، R² = .23. تنبأ التوتر الأعلى بقلق أعلى (B = 0.21، 95% CI [0.16، 0.26]، β = .49، p &lt; .001)، بينما لم يتنبأ النوم بذلك (B = 0.25، p = .224).</blockquote></details></div><div class="ex"><h3>التمرين 2. تنبّأ بطالب</h3><p>باستخدام نموذج المعدل، تنبّأ بمعدل طالب درجة توتره 50، ينام 7 ساعات، ويمارس الرياضة (exercise = 1).</p><details class="q"><summary>اعرض الحل</summary><p>المعدل = 7.309 − 0.043 × 50 + 0.229 × 7 + 0.195 × 1 = 7.309 − 2.15 + 1.603 + 0.195 = <strong>نحو 6.96</strong>.</p></details></div>
+<h2 id="maths">للفضوليين: المعادلة</h2>
+<details class="q math"><summary>اعرض المعادلة</summary>
+<div class="eq" dir="ltr">\[ \hat{y} = b_0 + b_1 x_1 + b_2 x_2 + b_3 x_3 \]</div>
+<p>هنا: \(\widehat{GPA} = 7.309 - 0.043 \times \text{stress} + 0.229 \times \text{sleep} + 0.195 \times \text{exercise}\). يختار SPSS قيم b التي تجعل مربعات البواقي أصغر ما يمكن (طريقة المربعات الصغرى العادية).</p>
+<div class="eq" dir="ltr">\[ R^2 = \frac{SS_{regression}}{SS_{total}} = \frac{74.56}{307.92} = 0.242 \]</div>
+</details>
+<h2 id="faq">أسئلة شائعة</h2><details class="q"><summary>R² أم R² المعدّل؟</summary><p>R² المعدّل (.233 هنا) يصحح لعدد المتنبئات. اكتب R²، و R² المعدّل إذا كنت تقارن نماذج.</p></details><details class="q"><summary>وماذا عن الانحدار التدريجي (stepwise)؟</summary><p>تجنبه عند اختبار نظرية: إنه يستفيد من الصدفة. اختر المتنبئات من النظرية وأدخلها معًا.</p></details><details class="q"><summary>كيف أضيف مجموعة من ثلاث فئات؟</summary><p>أنشئ متغيرين وهميين (مثلًا B مقابل A، و C مقابل A) من Transform › Create Dummy Variables، وأدخل الاثنين.</p></details><h2 id="refs">المراجع</h2><ul class="refs" dir="ltr"><li>Schneider, A., Hommel, G., &amp; Blettner, M. (2010). Linear regression analysis: Part 14 of a series on evaluation of scientific publications. <em>Deutsches Ärzteblatt International, 107</em>(44), 776–782. https://doi.org/10.3238/arztebl.2010.0776</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/irtibat-pearson-spearman/">الدرس 7: الارتباط</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/inhidar-lojisti/">الدرس 9: الانحدار اللوجستي</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اختبار t ومان-ويتني في SPSS: شرح خطوة بخطوة</title>
-<meta name="description" content="اختبار t للعينات المستقلة والمزدوجة ومان-ويتني وويلكوكسون في SPSS: ليفين، d لكوهين، التفسير وكتابة APA والأخطاء الشائعة. مخرجات حقيقية، فيديو مجاني.">
+<title>اختبار t و Mann-Whitney U في SPSS بشرح مبسّط</title>
+<meta name="description" content="قارن مجموعتين في SPSS بكلمات بسيطة: متى تستخدم اختبار t أو Mann-Whitney U، والأرقام الأربعة التي تقرؤها، وكيف تكتبها بأسلوب APA، مع ملف مجاني وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/ikhtibar-t-mann-whitney/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/t-test-mann-whitney/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/t-test-mann-whitney/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/ikhtibar-t-mann-whitney/">
-<meta property="og:title" content="اختبار t ومان-ويتني في SPSS: شرح خطوة بخطوة">
-<meta property="og:description" content="اختبار t للعينات المستقلة والمزدوجة ومان-ويتني وويلكوكسون في SPSS: ليفين، d لكوهين، التفسير وكتابة APA والأخطاء الشائعة. مخرجات حقيقية، فيديو مجاني.">
+<meta property="og:title" content="اختبار t و Mann-Whitney U في SPSS بشرح مبسّط">
+<meta property="og:description" content="قارن مجموعتين في SPSS بكلمات بسيطة: متى تستخدم اختبار t أو Mann-Whitney U، والأرقام الأربعة التي تقرؤها، وكيف تكتبها بأسلوب APA، مع ملف مجاني وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/ikhtibar-t-mann-whitney/#lesson", "name": "الدرس 2: اختبار t واختبار مان-ويتني", "description": "اختبار t للعينات المستقلة والمزدوجة ومان-ويتني وويلكوكسون في SPSS: ليفين، d لكوهين، التفسير وكتابة APA والأخطاء الشائعة. مخرجات حقيقية، فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "اختبار ليفين يعطي p = .01. أي سطر من جدول اختبار t نقرأ في SPSS؟", "acceptedAnswer": {"@type": "Answer", "text": "سطر «Equal variances not assumed» (اختبار ويلش)، لأن تباين المجموعتين مختلف."}}, {"@type": "Question", "name": "نقارن درجات الألم (من 0 إلى 10) بين مجموعتين من 12 مريضًا والبيانات ملتوية. أي اختبار؟", "acceptedAnswer": {"@type": "Answer", "text": "مان-ويتني U مع الوسيط والمدى الربيعي، لأن العينة صغيرة والمقياس ترتيبي والبيانات ملتوية."}}, {"@type": "Question", "name": "نقيس قلق الطلاب أنفسهم قبل دورة وبعدها. ما الاختبارات المناسبة؟", "acceptedAnswer": {"@type": "Answer", "text": "اختبار t المزدوج إذا كانت الفروق طبيعية تقريبًا، وإلا اختبار ويلكوكسون للرتب الموقعة."}}, {"@type": "Question", "name": "ماذا تعني «Equal variances not assumed»؟", "acceptedAnswer": {"@type": "Answer", "text": "هو اختبار ويلش الذي لا يفترض تساوي التباينات. نستخدمه عندما يكون ليفين دالًا، ويستخدمه كثيرون افتراضيًا."}}, {"@type": "Question", "name": "هل يصلح اختبار t مع مجموعات صغيرة؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم إذا كانت البيانات طبيعية تقريبًا في كل مجموعة. وإلا نستخدم مان-ويتني أو ويلكوكسون."}}, {"@type": "Question", "name": "p أحادي أم ثنائي الطرف؟", "acceptedAnswer": {"@type": "Answer", "text": "ثنائي الطرف، ما لم تكن الفرضية الاتجاهية مسجلة مسبقًا."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 2: اختبار t واختبار مان-ويتني", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/ikhtibar-t-mann-whitney/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/ikhtibar-t-mann-whitney/#lesson", "name": "الدرس 3: قارن مجموعتين (اختبار t و Mann-Whitney U)", "description": "قارن مجموعتين في SPSS بكلمات بسيطة: متى تستخدم اختبار t أو Mann-Whitney U، والأرقام الأربعة التي تقرؤها، وكيف تكتبها بأسلوب APA، مع ملف مجاني وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT30M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل يمكنني دائمًا استخدام السطر السفلي (Welch)؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. يوصي به كثير من الإحصائيين، لأنه يعمل عندما يختلف التباعد ولا يخسر شيئًا تقريبًا عندما يتساوى. اذكر فقط في منهجيتك أنك استخدمت اختبار Welch."}}, {"@type": "Question", "name": "في كل مجموعة من مجموعاتي 15 شخصًا فقط. هل يُسمح باختبار t؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، إذا بدا boxplot متماثلًا بشكل معقول دون قيم غريبة جدًا. وإلا فاستخدم Mann-Whitney."}}, {"@type": "Question", "name": "قيمة p أحادية الطرف أم ثنائية الطرف؟", "acceptedAnswer": {"@type": "Answer", "text": "ثنائية الطرف، في أغلب الأحيان. استخدم أحادية الطرف فقط إذا كتبت قبل جمع البيانات أن الفرق لا يمكن أن يكون إلا في اتجاه واحد."}}, {"@type": "Question", "name": "ماذا لو كانت p تساوي .05 بالضبط؟", "acceptedAnswer": {"@type": "Answer", "text": "حد .05 اتفاق وليس سحرًا. اكتب قيمة p الدقيقة وفترة الثقة وحجم الأثر، وصِف النتيجة بأمانة."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 3: قارن مجموعتين (اختبار t و Mann-Whitney U)", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/ikhtibar-t-mann-whitney/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="اختبار t ومان-ويتني في SPSS: شرح خطوة بخطوة">
-<meta name="twitter:description" content="اختبار t للعينات المستقلة والمزدوجة ومان-ويتني وويلكوكسون في SPSS: ليفين، d لكوهين، التفسير وكتابة APA والأخطاء الشائعة. مخرجات حقيقية، فيديو مجاني.">
+<meta name="twitter:title" content="اختبار t و Mann-Whitney U في SPSS بشرح مبسّط">
+<meta name="twitter:description" content="قارن مجموعتين في SPSS بكلمات بسيطة: متى تستخدم اختبار t أو Mann-Whitney U، والأرقام الأربعة التي تقرؤها، وكيف تكتبها بأسلوب APA، مع ملف مجاني وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,53 +351,233 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 2: اختبار t واختبار مان-ويتني</div>
-<h1>الدرس 2: اختبار t واختبار مان-ويتني</h1>
-<p>المقارنة بين مجموعتين هي أكثر التحليلات شيوعًا في الرسائل الجامعية. يوضح هذا الدرس كيف نختار بين اختبار t وبدائله اللامعلمية، وكيف نجريها في SPSS و R ونكتب نتائجها بشكل صحيح.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 2 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 3: قارن مجموعتين</div>
+<h1>الدرس 3: قارن مجموعتين (اختبار t و Mann-Whitney U)</h1>
+<p>لديك مجموعتان من الناس ورقم واحد لكل شخص. هل المجموعتان مختلفتان فعلًا، أم إنها مجرد صدفة؟ يجيب هذا الدرس بكلمات بسيطة، نقرة بعد نقرة في SPSS. لا تحتاج إلى خلفية في الرياضيات.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 3 من 13 · نحو 30 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>مستقلة أم مزدوجة؟</strong> مجموعتان من أشخاص مختلفين: اختبار للعينات المستقلة. الأشخاص أنفسهم مقيسون مرتين: اختبار مزدوج.</li><li><strong>اختبار t.</strong> يقارن المتوسطات، ويحتاج إلى متغير متصل يتوزع توزيعًا طبيعيًا تقريبًا في كل مجموعة (أو مجموعات كبيرة بما يكفي).</li><li><strong>ويلش.</strong> عندما تختلف التباينات (ليفين p &lt; .05) نقرأ سطر «Equal variances not assumed». كثير من الإحصائيين يستخدمون ويلش افتراضيًا.</li><li><strong>مان-ويتني.</strong> الخيار القائم على الرتب للبيانات الملتوية أو الترتيبية أو العينات الصغيرة. نكتب الوسيط والمدى الربيعي، لا المتوسط.</li><li><strong>حجم الأثر.</strong> نكتب d لكوهين مع اختبار t، و r (قيمة Z مقسومة على الجذر التربيعي لـ N) مع مان-ويتني، إلى جانب قيمة p.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>درجات التوتر لـ 30 طالبًا في البرنامج أ و 30 في البرنامج ب (مجموعتان مستقلتان)، وتوتر الطلاب أنفسهم قبل دورة وبعدها (بيانات مزدوجة).</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l2-t-test-dialog.jpg" width="1050" height="576" loading="lazy" alt="Analyze › Compare Means and Proportions › Independent-Samples T Test مع تحديد Homogeneity of variance test و Estimate effect sizes."><figcaption>Analyze › Compare Means and Proportions › Independent-Samples T Test مع تحديد Homogeneity of variance test و Estimate effect sizes.</figcaption></figure><figure class="sx"><img src="/assets/course/l2-t-test-output.jpg" width="1100" height="311" loading="lazy" alt="Independent Samples Test: قيمة t ودرجات الحرية وقيم p لسطر Equal variances assumed."><figcaption>Independent Samples Test: قيمة t ودرجات الحرية وقيم p لسطر Equal variances assumed.</figcaption></figure><figure class="sx"><img src="/assets/course/l2-effect-sizes.jpg" width="1100" height="332" loading="lazy" alt="أحجام الأثر: d لكوهين مع فترة ثقة 95%."><figcaption>أحجام الأثر: d لكوهين مع فترة ثقة 95%.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>الإحصاءات الوصفية:</strong> البرنامج أ المتوسط = 53.23 (الانحراف 8.97)، البرنامج ب = 47.33 (10.70).</li><li><strong>اختبار ليفين:</strong> p = .209، التباينات متقاربة: نقرأ سطر Equal variances assumed.</li><li><strong>اختبار t:</strong> t(58) = 2.31، p ثنائي الطرف = .024، فرق المتوسطات 5.90، فترة ثقة 95% [0.80، 11.00].</li><li><strong>حجم الأثر:</strong> d لكوهين = 0.60، فترة ثقة [0.08، 1.11]، أثر متوسط.</li><li><strong>البيانات المزدوجة:</strong> انخفض التوتر من 48.47 إلى 45.22، t(89) = 4.69، p &lt; .001، d = 0.49. واتفق معه اختبار ويلكوكسون (Z = -4.20، p &lt; .001).</li><li><strong>متغير ملتوٍ:</strong> لا فرق في ساعات وسائل التواصل، مان-ويتني U = 441.5، Z = -0.13، p = .900.</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">كان التوتر أعلى في البرنامج أ (M = 53.23، SD = 8.97) منه في البرنامج ب (M = 47.33، SD = 10.70)، t(58) = 2.31، p = .024، فرق المتوسطات = 5.90، فترة ثقة 95% [0.80، 11.00]، d = 0.60.</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>استخدام اختبار t للعينات المستقلة لقياسات قبل وبعد على الأشخاص أنفسهم.</li><li>قراءة السطر الخطأ من الجدول عندما يكون ليفين دالًا.</li><li>كتابة «p &lt; .05» فقط دون المتوسطات وفترة الثقة وحجم الأثر.</li></ul>
-<h2>أي اختبار لمجموعتين؟</h2>
-<div class="tw"><table class="tt"><thead><tr><th>التصميم</th><th>توزيع طبيعي تقريبًا</th><th>بيانات ملتوية أو ترتيبية أو عينة صغيرة</th></tr></thead><tbody><tr><th>مجموعتان مستقلتان</th><td>اختبار t للعينات المستقلة (أو ويلش)</td><td>مان-ويتني U</td></tr><tr><th>الأشخاص أنفسهم، قياسان</th><td>اختبار t المزدوج</td><td>ويلكوكسون للرتب الموقعة</td></tr><tr><th>ما نكتبه</th><td>المتوسط (الانحراف المعياري)، t(df)، p، d، فترة ثقة 95%</td><td>الوسيط (المدى الربيعي)، U أو Z، p، r</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › Compare Means and Proportions › <strong>Independent-Samples T Test</strong>.</li><li>ننقل المتغير التابع إلى <strong>Test Variable(s)</strong> والمجموعة إلى <strong>Grouping Variable</strong>، ثم نضغط <strong>Define Groups</strong> (مثلًا 1 و 2).</li><li>نُبقي <strong>Estimate effect sizes</strong> محددًا ونضغط OK. نقرأ اختبار ليفين ثم السطر المناسب من الجدول.</li><li>لاختبار مان-ويتني: Analyze › Nonparametric Tests › Legacy Dialogs › <strong>2 Independent Samples</strong> ونحدد Mann-Whitney U.</li><li>للبيانات المزدوجة: Analyze › Compare Means and Proportions › <strong>Paired-Samples T Test</strong> أو Legacy Dialogs › 2 Related Samples (ويلكوكسون).</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code># Two independent groups
-t.test(score ~ group, data = df)                   # Welch (default in R)
-t.test(score ~ group, data = df, var.equal = TRUE) # classic t-test
-wilcox.test(score ~ group, data = df)              # Mann-Whitney U
 
-# Same people, two time points
-t.test(df$after, df$before, paired = TRUE)
-wilcox.test(df$after, df$before, paired = TRUE)    # Wilcoxon signed-rank</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>اختبار ليفين يعطي p = .01. أي سطر من جدول اختبار t نقرأ في SPSS؟</summary><p><strong>اعرض الإجابة:</strong> سطر «Equal variances not assumed» (اختبار ويلش)، لأن تباين المجموعتين مختلف.</p></details>
-<details class="q"><summary>نقارن درجات الألم (من 0 إلى 10) بين مجموعتين من 12 مريضًا والبيانات ملتوية. أي اختبار؟</summary><p><strong>اعرض الإجابة:</strong> مان-ويتني U مع الوسيط والمدى الربيعي، لأن العينة صغيرة والمقياس ترتيبي والبيانات ملتوية.</p></details>
-<details class="q"><summary>نقيس قلق الطلاب أنفسهم قبل دورة وبعدها. ما الاختبارات المناسبة؟</summary><p><strong>اعرض الإجابة:</strong> اختبار t المزدوج إذا كانت الفروق طبيعية تقريبًا، وإلا اختبار ويلكوكسون للرتب الموقعة.</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>ماذا تعني «Equal variances not assumed»؟</summary><p>هو اختبار ويلش الذي لا يفترض تساوي التباينات. نستخدمه عندما يكون ليفين دالًا، ويستخدمه كثيرون افتراضيًا.</p></details>
-<details class="q"><summary>هل يصلح اختبار t مع مجموعات صغيرة؟</summary><p>نعم إذا كانت البيانات طبيعية تقريبًا في كل مجموعة. وإلا نستخدم مان-ويتني أو ويلكوكسون.</p></details>
-<details class="q"><summary>p أحادي أم ثنائي الطرف؟</summary><p>ثنائي الطرف، ما لم تكن الفرضية الاتجاهية مسجلة مسبقًا.</p></details>
-<h2>تدرّب</h2>
-<p>خطط لدراسة بمجموعتين باستخدام <a href="/tools/sample-size-calculator/">حاسبة حجم العينة</a> المجانية، وحوّل بين d و r ونسبة الأرجحية باستخدام <a href="/tools/effect-size-converter/">محوّل حجم الأثر</a>.</p>
-<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/istikshaf-al-bayanat/">الدرس 1: استكشاف البيانات والتوزيع الطبيعي: أي اختبار تختار</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/anova-kruskal-wallis/">الدرس 3: تحليل التباين ANOVA وكروسكال-واليس</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+<div class="lo">
+<h2>الدرس كله في 30 ثانية</h2>
+<ul>
+<li>لديك <strong>مجموعتان مختلفتان</strong> من الناس (مثلًا البرنامج A والبرنامج B) و<strong>رقم</strong> لكل شخص (مثلًا درجة التوتر)؟</li>
+<li>إذا كانت الأرقام تشبه <strong>الجرس</strong>: استخدم <strong>اختبار t</strong>. إنه يقارن المتوسطات.</li>
+<li>إذا كانت الأرقام <strong>ملتوية</strong> (قلة من الناس بقيم ضخمة) أو كانت رتبًا وتقديرات: استخدم <strong>اختبار Mann-Whitney U</strong>. إنه يفحص أي مجموعة تميل إلى أن تكون أعلى.</li>
+<li>ثم اكتب ثلاثة أشياء: <strong>حجم الفرق</strong> و<strong>قيمة p</strong> و<strong>حجم الأثر</strong>.</li>
+</ul>
+</div>
+
+<h2 id="data">ما الذي تحتاجه</h2>
+<p>برنامج IBM SPSS Statistics وملف التدريب المجاني. كل دروس الدورة تستخدم الملف نفسه، فتنقر معنا وتحصل على أرقامنا نفسها تمامًا. يضم الملف 240 طالبًا في ثلاثة برامج (A وB وC)، مع درجات التوتر والقلق والنوم واستخدام وسائل التواصل والمعدل الدراسي.</p>
+<p class="note">البيانات مصنوعة لأغراض التعليم. ليسوا طلابًا حقيقيين.</p>
+<figure class="sx"><img src="/assets/course/v2/dataset-data-view.jpg" width="823" height="238" loading="lazy" alt="ملف التدريب مفتوحًا في Data View في SPSS: صف لكل طالب وعمود لكل متغير."><figcaption>ملف التدريب في SPSS. كل <strong>صف</strong> طالب واحد. وكل <strong>عمود</strong> معلومة واحدة عن ذلك الطالب.</figcaption></figure>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>حمّل ملف التدريب (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<p>افتح ملف .sav في SPSS من <strong>File › Open › Data</strong>. هذا كل الإعداد.</p>
+
+<h2 id="words">خمس كلمات تحتاجها أولًا</h2>
+<p>يستخدم الإحصاء كلمات مخيفة لأفكار بسيطة. هذه هي الكلمات الخمس الوحيدة التي تحتاجها في هذا الدرس.</p>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody>
+<tr><th>المتوسط (M)</th><td>اجمع كل القيم واقسم على عددها.</td><td>ثلاثة امتحانات: 50 و60 و70. المتوسط = 60.</td></tr>
+<tr><th>الانحراف المعياري (SD)</th><td>مدى تباعد الأرقام حول المتوسط.</td><td>SD يساوي 2: حصل الجميع على الدرجة نفسها تقريبًا. SD يساوي 20: الدرجات متفرقة جدًا.</td></tr>
+<tr><th>قيمة p</th><td>لو لم يكن هناك أي فرق حقيقي بين المجموعتين، فكم مرة ستعطينا الصدفة وحدها فرقًا بهذا الحجم (أو أكبر)؟</td><td>p = .012 تعني نحو مرة واحدة من كل 80. هذا نادر، لذلك نصدق أن الفرق حقيقي. الحد المعتاد هو .05 (مرة من 20).</td></tr>
+<tr><th>فترة الثقة (95% CI)</th><td>المدى الذي يقع فيه الفرق الحقيقي على الأرجح.</td><td>«بين 0.8 و6.2 نقطة». إذا لم يتضمن المدى الصفر، فالفرق على الأرجح ليس صدفة.</td></tr>
+<tr><th>حجم الأثر (d أو r)</th><td>حجم الفرق على مقياس يفهمه الجميع.</td><td>صغير أو متوسط أو كبير. قد يكون فرق ضئيل «دالًا» في دراسة ضخمة، لذلك اذكر الحجم دائمًا.</td></tr>
+</tbody></table></div>
+
+<h2 id="question">سؤالنا</h2>
+<p><strong>هل طلاب البرنامج A أكثر توترًا من طلاب البرنامج B في بداية الفصل الدراسي؟</strong></p>
+<p>المجموعتان <strong>أشخاص مختلفون</strong>. وهذا مهم. لو قست <strong>الأشخاص أنفسهم</strong> مرتين (قبل شيء ما وبعده)، لاحتجت إلى اختبار آخر، هو الاختبار المزدوج، وله درس خاص (الدرس 4).</p>
+
+<h2 id="decide">أي اختبار؟ أجب عن ثلاثة أسئلة</h2>
+<ol class="steps">
+<li><strong>هل المجموعتان أشخاص مختلفون؟</strong> نعم: تابع. لا، هم الأشخاص أنفسهم مرتين: استخدم الاختبار المزدوج.</li>
+<li><strong>هل نتيجتك رقم حقيقي</strong> (درجة، ساعات، كيلوغرامات) وليست نعم/لا؟ نعم: تابع. إذا كانت نعم/لا، استخدم اختبار كاي تربيع (الدرس 6).</li>
+<li><strong>هل تشبه الأرقام الجرس</strong> في كل مجموعة، دون بضع قيم غريبة جدًا؟ نعم: <strong>اختبار t</strong>. لا: <strong>Mann-Whitney U</strong>.</li>
+</ol>
+<p>السؤال 3 وحده هو الصعب، فلنفحصه في SPSS.</p>
+
+<h2 id="assumptions">الخطوة 1. انظر إلى بياناتك (لا تتخطَّ هذه الخطوة)</h2>
+<p>المحلل الجيد ينظر دائمًا قبل أن يختبر. في SPSS:</p>
+<ol class="steps">
+<li>انقر <strong>Analyze › Descriptive Statistics › Explore</strong>.</li>
+<li>ضع الدرجة (مثلًا <em>Stress score, start of semester</em>) في <strong>Dependent List</strong>.</li>
+<li>ضع <em>Study programme</em> في <strong>Factor List</strong>.</li>
+<li>انقر <strong>Plots</strong> وحدد <strong>Normality plots with tests</strong>. انقر Continue ثم OK.</li>
+</ol>
+<p>يعطيك SPSS الكثير. انظر إلى شيئين فقط: جدول <strong>Tests of Normality</strong> و<strong>boxplot</strong>.</p>
+<figure class="sx"><img src="/assets/course/v2/l2-tests-of-normality.jpg" width="1200" height="313" loading="lazy" alt="جدول Tests of Normality في SPSS للتوتر ووسائل التواصل في البرنامجين A و B."><figcaption>Tests of Normality. اقرأ العمود الأخير فقط، <strong>Sig.</strong> تحت Shapiro-Wilk.</figcaption></figure>
+<div class="rule"><p><strong>القاعدة البسيطة:</strong> Sig. <strong>أكبر من .05</strong> = الأرقام تشبه الجرس، ويمكنك استخدام اختبار t. Sig. <strong>أقل من .05</strong> = لا تشبه الجرس، ففكر في Mann-Whitney.</p></div>
+<ul>
+<li><strong>التوتر:</strong> .348 و .406. كلاهما أكبر من .05. جرس جميل. <strong>استخدم اختبار t.</strong></li>
+<li><strong>ساعات وسائل التواصل:</strong> &lt;.001 في المجموعتين. ليست جرسًا. <strong>استخدم Mann-Whitney.</strong></li>
+</ul>
+<figure class="sx"><img src="/assets/course/v2/l2-boxplot-social-media.jpg" width="1200" height="683" loading="lazy" alt="boxplot في SPSS لساعات وسائل التواصل يوميًا في البرنامجين A و B مع عدة قيم متطرفة مرتفعة."><figcaption>boxplot لساعات وسائل التواصل. الدوائر والنجمة في الأعلى طلاب يستخدمونها أكثر بكثير من الجميع.</figcaption></figure>
+<p><strong>كيف تقرأ boxplot:</strong> الصندوق الأزرق يضم النصف الأوسط من الطلاب. الخط السميك داخله هو الطالب الذي في المنتصف (الوسيط). الدوائر والنجوم فوقه أشخاص غير معتادين. هنا يقضي بضعة طلاب من 8 إلى 13 ساعة يوميًا على وسائل التواصل، بينما يقضي معظمهم نحو ساعتين. هذا يرفع المتوسط ويجعل البيانات ملتوية. وهذه بالضبط الحالة التي ينخدع فيها اختبار t ويكون Mann-Whitney أكثر أمانًا.</p>
+<p class="tip"><strong>من المفيد أن تعرف.</strong> مع المجموعات الكبيرة (مئات الأشخاص) يشتكي اختبار التوزيع الطبيعي من انحرافات صغيرة غير مؤذية. ومع المجموعات الصغيرة يفوّت مشكلات كبيرة. لذلك انظر إلى boxplot أيضًا، لا إلى الرقم وحده.</p>
+
+<h2 id="run-t">الخطوة 2. شغّل اختبار t (التوتر)</h2>
+<ol class="steps">
+<li>انقر <strong>Analyze › Compare Means and Proportions › Independent-Samples T Test</strong>.</li>
+<li>انقل <em>Stress score, start of semester</em> إلى <strong>Test Variable(s)</strong> (حدده وانقر السهم الأزرق).</li>
+<li>انقل <em>Study programme</em> إلى <strong>Grouping Variable</strong>.</li>
+<li>انقر <strong>Define Groups</strong>، واكتب <strong>1</strong> و<strong>2</strong> (رمزا البرنامجين A و B)، وانقر Continue.</li>
+<li>حدد <strong>Homogeneity of variance test</strong>. اترك <strong>Estimate effect sizes</strong> محددًا. انقر <strong>OK</strong>.</li>
+</ol>
+<figure class="sx"><img src="/assets/course/v2/l2-t-test-dialog.jpg" width="1200" height="660" loading="lazy" alt="نافذة Independent-Samples T Test في SPSS بعد ملئها: التوتر متغير الاختبار، و programme(1 2) متغير التجميع، والمربعان محددان."><figcaption>هكذا يجب أن تبدو شاشتك قبل أن تنقر OK.</figcaption></figure>
+
+<h2 id="read-t">الخطوة 3. اقرأ النتيجة (أربعة أرقام فقط تهم)</h2>
+<p>يطبع SPSS عدة جداول مليئة بالأرقام. لا تقلق. تحتاج إلى أربعة منها فقط.</p>
+<figure class="sx"><img src="/assets/course/v2/l2-t-test-output.jpg" width="1200" height="318" loading="lazy" alt="جدولا Group Statistics و Independent Samples Test في SPSS للتوتر حسب البرنامج."><figcaption>في الأعلى: متوسط كل مجموعة. في الأسفل: الاختبار نفسه.</figcaption></figure>
+<div class="four">
+<div><span class="n">1</span><h3>المتوسطات</h3><p><strong>Group Statistics</strong>، عمود Mean: البرنامج A <strong>54.19</strong>، والبرنامج B <strong>50.71</strong>. البرنامج A أكثر توترًا بنحو 3.5 نقاط.</p></div>
+<div><span class="n">2</span><h3>قيمة p</h3><p><strong>Two-Sided p = .012</strong>. أقل من .05، إذن الفرق على الأرجح <strong>حقيقي</strong> وليس صدفة.</p></div>
+<div><span class="n">3</span><h3>المدى</h3><p><strong>95% Confidence Interval: من .760 إلى 6.190</strong>. الفرق الحقيقي على الأرجح بين 0.8 و6.2 نقطة. لا يتضمن الصفر، فيتفق مع قيمة p.</p></div>
+<div><span class="n">4</span><h3>الحجم</h3><p><strong>Cohen's d = .400</strong> (الجدول التالي). فرق صغير إلى متوسط. حقيقي، لكنه ليس ضخمًا.</p></div>
+</div>
+<figure class="sx"><img src="/assets/course/v2/l2-levene-effect-sizes.jpg" width="1200" height="618" loading="lazy" alt="جدول اختبار Levene في SPSS (F = .017، Sig. = .896) وجدول Effect Sizes (Cohen's d = .400، 95% CI من .086 إلى .712)."><figcaption>اختبار Levene (أعلى) وحجم الأثر (أسفل).</figcaption></figure>
+<h3>أي سطر أقرأ؟ (اختبار Levene)</h3>
+<p>لجدول اختبار t سطران. يخبرك اختبار Levene أيهما تقرأ. إنه يفحص شيئًا واحدًا: هل المجموعتان <strong>متساويتان في التباعد</strong>؟</p>
+<div class="rule"><p>Levene <strong>Sig. أكبر من .05</strong> (هنا .896) ← اقرأ السطر العلوي، <strong>Equal variances assumed</strong>.<br>Levene <strong>Sig. أقل من .05</strong> ← اقرأ السطر السفلي، <strong>Equal variances not assumed</strong> (ويسمى اختبار Welch).</p></div>
+<p>هنا لا فرق: السطران يعطيان الإجابة نفسها.</p>
+<h3>ما حجم «الكبير»؟ (Cohen's d)</h3>
+<div class="tw"><table class="tt"><thead><tr><th>Cohen's d</th><th>المعنى</th><th>كيف تشعر به</th></tr></thead><tbody>
+<tr><th>نحو 0.2</th><td>صغير</td><td>تحتاج إلى الإحصاء لتلاحظه.</td></tr>
+<tr><th>نحو 0.5</th><td>متوسط</td><td>سيلاحظه مراقب منتبه.</td></tr>
+<tr><th>0.8 أو أكثر</th><td>كبير</td><td>واضح للجميع.</td></tr>
+</tbody></table></div>
+
+<h2 id="write-t">الخطوة 4. اكتبه في رسالتك</h2>
+<p>انسخ هذه الجملة وغيّر الأرقام. إنها بأسلوب APA 7 الذي تطلبه معظم الجامعات والمجلات.</p>
+<blockquote class="apa">أفاد طلاب البرنامج A بتوتر أعلى في بداية الفصل الدراسي (M = 54.19، SD = 8.59) مقارنة بطلاب البرنامج B (M = 50.71، SD = 8.80)، t(158) = 2.53، p = .012، الفرق بين المتوسطين = 3.48، 95% CI [0.76، 6.19]، d = 0.40.</blockquote>
+<p><strong>من أين يأتي كل رقم:</strong> M و SD من Group Statistics. t = 2.528 و df = 158 من جدول الاختبار (df هو الرقم بين القوسين بعد t). p والفرق بين المتوسطين و 95% CI من السطر نفسه. d من Effect Sizes. قرّب إلى رقمين عشريين.</p>
+
+<h2 id="run-mw">الخطوة 5. الاختبار الآخر: Mann-Whitney U (وسائل التواصل)</h2>
+<p>كانت ساعات وسائل التواصل ملتوية (الخطوة 1)، لذلك قد ينخدع اختبار t بالقلة من المستخدمين بكثرة. لا يستخدم Mann-Whitney الأرقام نفسها. إنه يرتب الطلاب الـ 160 كلهم من الأدنى إلى الأعلى ويفحص هل تميل إحدى المجموعتين إلى الوقوف أعلى في الصف. الطالب صاحب 13 ساعة هو ببساطة «الأعلى»، فلا تستطيع القيم المتطرفة أن تسحب النتيجة.</p>
+<ol class="steps">
+<li>انقر <strong>Analyze › Nonparametric Tests › Legacy Dialogs › 2 Independent Samples</strong>.</li>
+<li>انقل <em>Social media per day</em> إلى <strong>Test Variable List</strong>.</li>
+<li>انقل <em>Study programme</em> إلى <strong>Grouping Variable</strong>، وانقر <strong>Define Groups</strong>، واكتب 1 و2.</li>
+<li>تأكد أن <strong>Mann-Whitney U</strong> محدد. انقر <strong>OK</strong>.</li>
+</ol>
+<figure class="sx"><img src="/assets/course/v2/l2-mann-whitney-output.jpg" width="1109" height="648" loading="lazy" alt="جدولا Ranks و Test Statistics لاختبار Mann-Whitney في SPSS: U = 3065.5، Z = -0.459، p = .646."><figcaption>نتيجة Mann-Whitney. اقرأ Mean Rank ثم السطر الأخير Asymp. Sig.</figcaption></figure>
+<ul>
+<li><strong>Mean Rank:</strong> 82.18 (A) و78.82 (B). الموقع نفسه تقريبًا في الصف.</li>
+<li><strong>Asymp. Sig. (2-tailed) = .646.</strong> أكبر بكثير من .05. <strong>لا فرق حقيقي.</strong></li>
+<li><strong>حجم الأثر r:</strong> لا يعطيه SPSS. احسبه بنفسك: خذ Z بدون إشارة السالب واقسمها على الجذر التربيعي لعدد الأشخاص. 0.459 ÷ √160 = 0.459 ÷ 12.65 = <strong>0.04</strong>. صفر تقريبًا. (r يساوي 0.1 صغير، و0.3 متوسط، و0.5 كبير.)</li>
+<li><strong>اكتب الوسيطات لا المتوسطات.</strong> الوسيط هو الشخص الذي في المنتصف. من Explore: 2.25 ساعة (A) و2.30 ساعة (B).</li>
+</ul>
+<blockquote class="apa">لم يختلف الاستخدام اليومي لوسائل التواصل بين البرنامج A (Mdn = 2.25 ساعة، IQR = 2.6) والبرنامج B (Mdn = 2.30 ساعة، IQR = 2.4)، U = 3065.5، Z = -0.46، p = .646، r = .04.</blockquote>
+<p class="tip"><strong>«غير دال» لا يعني «ثبت أنهما متساويان».</strong> إنه يعني أننا لم نجد دليلًا على وجود فرق. قلها هكذا بالضبط.</p>
+
+<h2 id="syntax">اختصار: افعل كل شيء بالنسخ واللصق</h2>
+<p>بدلًا من النقر، يمكنك لصق هذه الأوامر في SPSS. انقر <strong>File › New › Syntax</strong>، والصق، ثم <strong>Run › All</strong>. سيُسرّ مشرفك بأنك تستطيع إعادة كل شيء في ثوانٍ. أو حمّل <a href="/assets/course/data/lesson02-t-test-mann-whitney.sps" download>الملف الجاهز</a>.</p>
+<pre dir="ltr"><code>* Keep only Programme A (1) and Programme B (2).
+USE ALL.
+COMPUTE ab = (programme LE 2).
+FILTER BY ab.
+* Step 1: look at the data.
+EXAMINE VARIABLES=stress_pre social_media_hours BY programme
+  /PLOT BOXPLOT NPPLOT
+  /STATISTICS DESCRIPTIVES
+  /NOTOTAL.
+* Steps 2 to 4: t-test with effect size.
+T-TEST GROUPS=programme(1 2)
+  /VARIABLES=stress_pre
+  /ES DISPLAY(TRUE)
+  /CRITERIA=CI(.95).
+* Step 5: Mann-Whitney U.
+NPAR TESTS /M-W=social_media_hours BY programme(1 2)
+  /STATISTICS=QUARTILES.
+* Switch the filter off again.
+FILTER OFF.
+USE ALL.</code></pre>
+
+<h2 id="mistakes">الأخطاء الستة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>الأشخاص أنفسهم مرتين مع اختبار مستقل.</strong> قبل وبعد على الأشخاص أنفسهم يحتاج إلى الاختبار المزدوج.</li>
+<li><strong>السطر الخطأ.</strong> إذا كان Levene أقل من .05 فعليك قراءة السطر السفلي.</li>
+<li><strong>عدة اختبارات t لثلاث مجموعات.</strong> A مع B، وA مع C، وB مع C يضاعف احتمال الإنذار الكاذب. استخدم ANOVA (الدرس 5).</li>
+<li><strong>الاكتفاء بـ «p &lt; .05».</strong> اذكر دائمًا المتوسطات و 95% CI وحجم الأثر أيضًا.</li>
+<li><strong>المتوسطات مع Mann-Whitney.</strong> اكتب الوسيطات.</li>
+<li><strong>«دال تقريبًا».</strong> p = .07 ليست «اتجاهًا». اكتب الرقم الدقيق وفترة الثقة.</li>
+</ol>
+
+<h2 id="exercises">تدرّب: 4 تمارين مع الحلول</h2>
+<p>افتح ملف التدريب وجرّب كل تمرين قبل أن تنظر إلى الحل. كل الحلول من SPSS (<a href="/assets/course/data/lesson02-exercises.sps" download>syntax الحلول</a>).</p>
+
+<div class="ex"><h3>التمرين 1. هل يحصل الطلاب الذين يمارسون الرياضة على درجات أفضل؟</h3>
+<p>قارن <em>gpa</em> بين الطلاب الذين يمارسون الرياضة بانتظام والذين لا يمارسونها (المتغير <em>exercise</em>، الرمزان 0 و1).</p>
+<details class="q"><summary>اعرض الحل</summary>
+<p><strong>أي اختبار؟</strong> الدرجات رقم حقيقي يشبه الجرس، ومجموعتان مختلفتان: اختبار t. Define Groups: 0 و1.</p>
+<p><strong>Levene:</strong> Sig. = .983، أكبر من .05، اقرأ السطر العلوي.</p>
+<p><strong>الأرقام الأربعة:</strong> المتوسطان 6.59 (بدون رياضة) و6.99 (مع رياضة). p = .007، فرق حقيقي. 95% CI من -0.68 إلى -0.11 (لا يتضمن الصفر). d = -0.35، صغير إلى متوسط.</p>
+<blockquote class="apa">كان لدى الطلاب الذين يمارسون الرياضة بانتظام معدل دراسي أعلى (M = 6.99، SD = 1.09) من الذين لا يمارسونها (M = 6.59، SD = 1.15)، t(238) = -2.73، p = .007، الفرق بين المتوسطين = -0.39، 95% CI [-0.68، -0.11]، d = -0.35.</blockquote>
+<p><strong>لماذا إشارة السالب؟</strong> يحسب SPSS المجموعة 0 ناقص المجموعة 1. غير الممارسين أدنى، فتكون النتيجة سالبة. لا يوجد خطأ.</p>
+</details></div>
+
+<div class="ex"><h3>التمرين 2. أي سطر؟</h3>
+<p>شغّل اختبار t للمتغير <em>social_media_hours</em> بين البرنامجين A و B. انظر إلى اختبار Levene. أي سطر تقرأ؟</p>
+<details class="q"><summary>اعرض الحل</summary>
+<p>Levene Sig. = .006، <strong>أقل من .05</strong>. المجموعتان غير متساويتين في التباعد (SD 2.47 مقابل 1.62). اقرأ <strong>السطر السفلي</strong>، Equal variances not assumed: t(136.31) = 1.44، p = .151. لاحظ df الغريبة ذات الكسور: هذا طبيعي في السطر السفلي.</p>
+<p><strong>إضافة:</strong> هذه البيانات ملتوية على أي حال، لذلك Mann-Whitney هو الخيار الأفضل، وهو يتفق مع النتيجة (p = .646).</p>
+</details></div>
+
+<div class="ex"><h3>التمرين 3. القلق في البرنامجين A و C</h3>
+<p>القلق (GAD-7) مجموع استبيان من 0 إلى 21. قارن البرنامج A بالبرنامج C باستخدام Mann-Whitney (Define Groups: 1 و3).</p>
+<details class="q"><summary>اعرض الحل</summary>
+<p>Mean Ranks 86.96 (A) و74.04 (C). U = 2683.0، Z = -1.77، Asymp. Sig. = .077، أكبر من .05: لا فرق واضح. r = 1.77 ÷ √160 = 0.14، صغير. الوسيطان 8 (A) و7 (C).</p>
+<blockquote class="apa">لم يختلف القلق اختلافًا دالًا بين البرنامج A (Mdn = 8، IQR = 4) والبرنامج C (Mdn = 7، IQR = 6)، U = 2683.0، Z = -1.77، p = .077، r = .14.</blockquote>
+</details></div>
+
+<div class="ex"><h3>التمرين 4. فكّر في الأمر</h3>
+<p>يقول صديق: «p = .012، إذن البرنامج A <em>يسبب</em> التوتر.» هل هو محق؟</p>
+<details class="q"><summary>اعرض الحل</summary>
+<p>لا. الطلاب اختاروا برامجهم. ربما يختار الطلاب الأكثر قلقًا البرنامج A، أو أن طلاب البرنامج A أكبر سنًا أو يعملون أكثر. يُظهر الاختبار أن المجموعتين <strong>مختلفتان</strong>. ولا يستطيع أن يُظهر <strong>لماذا</strong>. وحدها التجربة التي يوزَّع فيها الناس على المجموعات عشوائيًا تستطيع إظهار السبب والنتيجة.</p>
+</details></div>
+
+<h2 id="maths">للفضوليين: الرياضيات خلف الاختبار</h2>
+<p>لا تحتاج إلى هذا لتشغيل الاختبارات أو كتابتها. افتحه إذا طلب امتحانك أو مشرفك المعادلات.</p>
+<details class="q math"><summary>اعرض المعادلات</summary>
+<p><strong>الفرضيات.</strong> الفرضية «المملة» \(H_0\) تقول إن متوسطي المجتمع متساويان. والفرضية البديلة \(H_1\) تقول إنهما مختلفان.</p>
+<div class="eq" dir="ltr">\[ H_0:\ \mu_A = \mu_B \qquad H_1:\ \mu_A \neq \mu_B \]</div>
+<p><strong>اختبار t.</strong> t هو الفرق بين المتوسطين مقسومًا على «اهتزازه» (الخطأ المعياري). فكر فيه كإشارة مقسومة على ضجيج.</p>
+<div class="eq" dir="ltr">\[ t = \frac{\bar{x}_A - \bar{x}_B}{s_p\sqrt{\dfrac{1}{n_A} + \dfrac{1}{n_B}}} \qquad s_p = \sqrt{\frac{(n_A - 1)s_A^2 + (n_B - 1)s_B^2}{n_A + n_B - 2}} \qquad df = n_A + n_B - 2 \]</div>
+<p>بأرقامنا: \(s_p = 8.693\)، والخطأ المعياري \(= 8.693\sqrt{1/80 + 1/80} = 1.375\)، إذن \(t = 3.475 / 1.375 = 2.528\) مع \(df = 158\)، تمامًا كما طبع SPSS.</p>
+<p><strong>اختبار Welch</strong> (السطر السفلي). يستخدم تباعد كل مجموعة على حدة ويعدّل df:</p>
+<div class="eq" dir="ltr">\[ t_W = \frac{\bar{x}_A - \bar{x}_B}{\sqrt{\dfrac{s_A^2}{n_A} + \dfrac{s_B^2}{n_B}}} \qquad df_W = \frac{\left(\dfrac{s_A^2}{n_A} + \dfrac{s_B^2}{n_B}\right)^2}{\dfrac{(s_A^2/n_A)^2}{n_A - 1} + \dfrac{(s_B^2/n_B)^2}{n_B - 1}} \]</div>
+<p><strong>Cohen's d.</strong> الفرق مقيسًا بالانحرافات المعيارية: \(d = (\bar{x}_A - \bar{x}_B)/s_p = 3.475 / 8.693 = 0.400\).</p>
+<p><strong>95% CI.</strong> الفرق ± 1.975 × الخطأ المعياري = 3.475 ± 2.716 = [0.760، 6.190]. (1.975 هي قيمة t الحرجة عند 158 درجة حرية.)</p>
+<p><strong>Mann-Whitney U.</strong> رتّب الجميع معًا، واجمع رتب كل مجموعة (\(R_A\)، \(R_B\)):</p>
+<div class="eq" dir="ltr">\[ U_A = n_A n_B + \frac{n_A(n_A + 1)}{2} - R_A \qquad U = \min(U_A,\ U_B) \qquad r = \frac{|Z|}{\sqrt{N}} \]</div>
+<p>بأرقامنا: \(U_A = 6400 + 3240 - 6574.5 = 3065.5\)، كما في SPSS.</p>
+</details>
+
+<h2 id="faq">أسئلة شائعة</h2>
+<details class="q"><summary>هل يمكنني دائمًا استخدام السطر السفلي (Welch)؟</summary><p>نعم. يوصي به كثير من الإحصائيين، لأنه يعمل عندما يختلف التباعد ولا يخسر شيئًا تقريبًا عندما يتساوى. اذكر فقط في منهجيتك أنك استخدمت اختبار Welch.</p></details>
+<details class="q"><summary>في كل مجموعة من مجموعاتي 15 شخصًا فقط. هل يُسمح باختبار t؟</summary><p>نعم، إذا بدا boxplot متماثلًا بشكل معقول دون قيم غريبة جدًا. وإلا فاستخدم Mann-Whitney.</p></details>
+<details class="q"><summary>قيمة p أحادية الطرف أم ثنائية الطرف؟</summary><p>ثنائية الطرف، في أغلب الأحيان. استخدم أحادية الطرف فقط إذا كتبت قبل جمع البيانات أن الفرق لا يمكن أن يكون إلا في اتجاه واحد.</p></details>
+<details class="q"><summary>ماذا لو كانت p تساوي .05 بالضبط؟</summary><p>حد .05 اتفاق وليس سحرًا. اكتب قيمة p الدقيقة وفترة الثقة وحجم الأثر، وصِف النتيجة بأمانة.</p></details>
+
+<h2 id="refs">المراجع</h2>
+<ul class="refs" dir="ltr">
+<li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</li>
+<li>Cohen, J. (1988). <em>Statistical power analysis for the behavioral sciences</em> (2nd ed.). Lawrence Erlbaum Associates.</li>
+<li>Delacre, M., Lakens, D., &amp; Leys, C. (2017). Why psychologists should by default use Welch's t-test instead of Student's t-test. <em>International Review of Social Psychology, 30</em>(1), 92–101. https://doi.org/10.5334/irsp.82</li>
+<li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li>
+<li>Mann, H. B., &amp; Whitney, D. R. (1947). On a test of whether one of two random variables is stochastically larger than the other. <em>The Annals of Mathematical Statistics, 18</em>(1), 50–60. https://doi.org/10.1214/aoms/1177730491</li>
+<li>Welch, B. L. (1947). The generalization of "Student's" problem when several different population variances are involved. <em>Biometrika, 34</em>(1–2), 28–35. https://doi.org/10.1093/biomet/34.1-2.28</li>
+</ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/istikshaf-al-bayanat/">الدرس 2: استكشاف البيانات والتوزيع الطبيعي</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/ikhtibarat-muzdawaja/">الدرس 4: الأشخاص أنفسهم، قيسوا مرة أخرى</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 

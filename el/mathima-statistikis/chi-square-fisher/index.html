@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Έλεγχος Χ² (chi-square) στο SPSS και Fisher exact test</title>
-<meta name="description" content="Έλεγχος ανεξαρτησίας Χ² στο SPSS με Crosstabs: αναμενόμενες συχνότητες, Cramer&#x27;s V, πότε Fisher exact test και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<title>Chi-Square και Fisher's Exact Test στο SPSS, Απλά Εξηγημένα</title>
+<meta name="description" content="Συγκρίνετε ποσοστά στο SPSS με απλά λόγια: crosstabs, chi-square, Fisher&#x27;s exact test, phi, Cramér&#x27;s V και odds ratio, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.">
 <link rel="canonical" href="https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/chi-square-fisher/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/chi-square-fisher/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/">
-<meta property="og:title" content="Έλεγχος Χ² (chi-square) στο SPSS και Fisher exact test">
-<meta property="og:description" content="Έλεγχος ανεξαρτησίας Χ² στο SPSS με Crosstabs: αναμενόμενες συχνότητες, Cramer&#x27;s V, πότε Fisher exact test και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta property="og:title" content="Chi-Square και Fisher&#x27;s Exact Test στο SPSS, Απλά Εξηγημένα">
+<meta property="og:description" content="Συγκρίνετε ποσοστά στο SPSS με απλά λόγια: crosstabs, chi-square, Fisher&#x27;s exact test, phi, Cramér&#x27;s V και odds ratio, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/#lesson", "name": "Μάθημα 4: chi-square και Fisher's exact test", "description": "Έλεγχος ανεξαρτησίας Χ² στο SPSS με Crosstabs: αναμενόμενες συχνότητες, Cramer's V, πότε Fisher exact test και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Στον πίνακα 2x2 μια αναμενόμενη συχνότητα είναι 3. Ποιο τεστ αναφέρουμε;", "acceptedAnswer": {"@type": "Answer", "text": "Το Fisher's exact test, γιατί αναμενόμενη συχνότητα κάτω από 5 σε πίνακα 2x2 κάνει το chi-square αναξιόπιστο."}}, {"@type": "Question", "name": "Το chi-square είναι σημαντικό σε πίνακα 3x4. Ποιο μέγεθος επίδρασης;", "acceptedAnswer": {"@type": "Answer", "text": "Cramér's V, γιατί το phi είναι για πίνακες 2x2."}}, {"@type": "Question", "name": "Οι ίδιοι ασθενείς απαντούν ναι ή όχι πριν και μετά τη θεραπεία. Ποιο τεστ;", "acceptedAnswer": {"@type": "Answer", "text": "McNemar, γιατί οι δύο μετρήσεις είναι εξαρτημένες."}}, {"@type": "Question", "name": "Ποιος είναι ο κανόνας για τις αναμενόμενες συχνότητες;", "acceptedAnswer": {"@type": "Answer", "text": "Τουλάχιστον 5 στα περισσότερα κελιά (περίπου 80%) και καμία κάτω από 1. Αλλιώς Fisher ή συγχώνευση κατηγοριών."}}, {"@type": "Question", "name": "Ποια γραμμή του Chi-Square Tests αναφέρω;", "acceptedAnswer": {"@type": "Answer", "text": "Συνήθως το Pearson Chi-Square. Σε 2x2 με μικρές αναμενόμενες συχνότητες, το Fisher's Exact Test."}}, {"@type": "Question", "name": "Δείχνει το chi-square ποια ομάδα διαφέρει;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι άμεσα. Κοιτάμε τα ποσοστά γραμμής ή τα adjusted standardized residuals στο Cells."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 4: chi-square και Fisher's exact test", "item": "https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/#lesson", "name": "Μάθημα 6: Σύγκριση ποσοστών", "description": "Συγκρίνετε ποσοστά στο SPSS με απλά λόγια: crosstabs, chi-square, Fisher's exact test, phi, Cramér's V και odds ratio, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT25M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Να χρησιμοποιήσω τη διόρθωση συνέχειας (continuity correction);", "acceptedAnswer": {"@type": "Answer", "text": "Οι περισσότεροι οδηγοί σήμερα γράφουν το Pearson chi-square, ή το Fisher's exact test για μικρά δείγματα. Η διόρθωση συνέχειας είναι πολύ συντηρητική."}}, {"@type": "Question", "name": "Ποια η διαφορά ανάμεσα σε odds ratio και risk ratio;", "acceptedAnswer": {"@type": "Answer", "text": "Το risk συγκρίνει πιθανότητες (55,8% έναντι 31,5%: risk ratio 1,77). Τα odds συγκρίνουν odds. Μοιάζουν μόνο όταν το αποτέλεσμα είναι σπάνιο."}}, {"@type": "Question", "name": "Μπορώ να λάβω υπόψη και άλλες μεταβλητές;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, με λογιστική παλινδρόμηση (Μάθημα 9)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 6: Σύγκριση ποσοστών", "item": "https://reviewconsulting.eu/el/mathima-statistikis/chi-square-fisher/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,10 +569,11 @@ pre{border-radius:6px!important}
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-el.jpg">
 <meta property="og:site_name" content="Review Consulting">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Έλεγχος Χ² (chi-square) στο SPSS και Fisher exact test">
-<meta name="twitter:description" content="Έλεγχος ανεξαρτησίας Χ² στο SPSS με Crosstabs: αναμενόμενες συχνότητες, Cramer&#x27;s V, πότε Fisher exact test και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta name="twitter:title" content="Chi-Square και Fisher&#x27;s Exact Test στο SPSS, Απλά Εξηγημένα">
+<meta name="twitter:description" content="Συγκρίνετε ποσοστά στο SPSS με απλά λόγια: crosstabs, chi-square, Fisher&#x27;s exact test, phi, Cramér&#x27;s V και odds ratio, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/el/mathima-statistikis/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Μαθήματα Στατιστικής</span></a><a href="/portal/?lang=el"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,53 +581,71 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 4: chi-square και Fisher's exact test</div>
-<h1>Μάθημα 4: chi-square και Fisher's exact test</h1>
-<p>Όταν και οι δύο μεταβλητές είναι κατηγορίες (ναι ή όχι, ομάδα Α ή Β), συγκρίνουμε συχνότητες, όχι μέσους όρους. Εδώ βλέπουμε το chi-square, πότε περνάμε στο Fisher και πώς αναφέρουμε έναν πίνακα συνάφειας.</p>
-<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 4 από 9</div>
+<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 6: Σύγκριση ποσοστών</div>
+<h1>Μάθημα 6: Σύγκριση ποσοστών (chi-square και Fisher's exact test)</h1>
+<p>Περνούν πιο συχνά την εξέταση όσοι γυμνάζονται; Είναι οι καπνιστές πιο συχνά άνδρες; Όταν και τα δύο πράγματα είναι κατηγορίες, συγκρίνετε ποσοστά με το chi-square. Αυτό το μάθημα το δείχνει στο SPSS, με απλά λόγια.</p>
+<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 6 από 13 · Περίπου 25 λεπτά · Λογισμικό: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Τα βασικά σημεία</h2>
-<ol><li><strong>Δύο κατηγορικές μεταβλητές.</strong> Φτιάχνουμε πίνακα συνάφειας (crosstab) και αναφέρουμε n (%) σε κάθε κελί.</li><li><strong>Chi-square ανεξαρτησίας.</strong> Ελέγχει αν η κατανομή της μίας μεταβλητής διαφέρει ανάμεσα στις κατηγορίες της άλλης.</li><li><strong>Ελέγχουμε τις αναμενόμενες συχνότητες.</strong> Το chi-square λειτουργεί όταν οι αναμενόμενες συχνότητες είναι τουλάχιστον 5 στα περισσότερα κελιά (περίπου 80%) και καμία κάτω από 1.</li><li><strong>Fisher's exact test.</strong> Για μικρά δείγματα ή μικρές αναμενόμενες συχνότητες, κυρίως σε πίνακα 2x2.</li><li><strong>Μέγεθος επίδρασης και ζεύγη.</strong> Phi (2x2) ή Cramér's V. Για τα ίδια άτομα μετρημένα δύο φορές (ναι ή όχι), McNemar.</li></ol>
-<h2>Λυμένο παράδειγμα στο SPSS</h2>
-<p>Αν 90 φοιτητές πέρασαν την εξέταση ανά πρόγραμμα, και η εξουθένωση (burnout) ανά φύλο.</p>
-<p class="note">Πραγματικά παράθυρα και output του IBM SPSS Statistics. Τα δεδομένα είναι ενδεικτικά, για εκπαιδευτικούς σκοπούς.</p>
-<figure class="sx"><img src="/assets/course/l4-crosstabs-dialog.jpg" width="1016" height="646" loading="lazy" alt="Analyze › Descriptive Statistics › Crosstabs: η μία μεταβλητή στο Rows, η άλλη στο Columns· στο Statistics τα Chi-square και Phi and Cramer&#x27;s V."><figcaption>Analyze › Descriptive Statistics › Crosstabs: η μία μεταβλητή στο Rows, η άλλη στο Columns· στο Statistics τα Chi-square και Phi and Cramer's V.</figcaption></figure><figure class="sx"><img src="/assets/course/l4-crosstabulation.jpg" width="1100" height="622" loading="lazy" alt="Πίνακας συνάφειας με συχνότητες, αναμενόμενες συχνότητες και ποσοστά γραμμής."><figcaption>Πίνακας συνάφειας με συχνότητες, αναμενόμενες συχνότητες και ποσοστά γραμμής.</figcaption></figure><figure class="sx"><img src="/assets/course/l4-fisher-exact-test.jpg" width="1100" height="448" loading="lazy" alt="Chi-Square Tests για πίνακα 2x2, με το Fisher&#x27;s Exact Test και την υποσημείωση για τις αναμενόμενες συχνότητες."><figcaption>Chi-Square Tests για πίνακα 2x2, με το Fisher's Exact Test και την υποσημείωση για τις αναμενόμενες συχνότητες.</figcaption></figure>
-<h3>Πώς διαβάζουμε το output</h3>
-<ul><li><strong>Ποσοστά επιτυχίας:</strong> Α 70.0%, Β 46.7%, Γ 63.3%.</li><li><strong>Αναμενόμενες συχνότητες:</strong> όλες 12 ή περισσότερο, άρα το chi-square είναι έγκυρο.</li><li><strong>Chi-square:</strong> χ²(2) = 3.61, p = .164· Cramér's V = .20, μικρή συσχέτιση.</li><li><strong>Burnout ανά φύλο:</strong> 13.5% στις γυναίκες, 5.3% στους άνδρες. Ένα κελί (25%) έχει αναμενόμενη συχνότητα κάτω από 5, άρα Fisher's exact test: p = .293.</li></ul>
-<h3>Πώς το γράφουμε σε APA</h3>
-<blockquote class="apa">Τα ποσοστά επιτυχίας ήταν 70.0% στο Πρόγραμμα Α, 46.7% στο Β και 63.3% στο Γ, χ²(2, N = 90) = 3.61, p = .164, Cramér&#x27;s V = .20.</blockquote>
-<h3>Συχνά λάθη</h3>
-<ul><li>Αγνοούμε την υποσημείωση και κάνουμε chi-square με πολύ μικρές αναμενόμενες συχνότητες.</li><li>Βάζουμε ποσοστά αντί για συχνότητες.</li><li>Αναφέρουμε μόνο p χωρίς πίνακα και μέγεθος επίδρασης.</li></ul>
-<h2>Ποιο τεστ για κατηγορικά δεδομένα;</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Περίπτωση</th><th>Τεστ</th><th>Αναφέρουμε</th></tr></thead><tbody><tr><th>2 κατηγορικές, αρκετά δεδομένα</th><td>Chi-square</td><td>χ²(df, N), p, Cramér's V</td></tr><tr><th>Μικρές αναμενόμενες συχνότητες (συχνά 2x2)</th><td>Fisher's exact test</td><td>Ακριβές p, odds ratio</td></tr><tr><th>Ίδια άτομα, πριν και μετά (ναι ή όχι)</th><td>McNemar</td><td>p, τα ζεύγη που άλλαξαν</td></tr><tr><th>Μία μεταβλητή έναντι αναμενόμενων ποσοστών</th><td>Chi-square καλής προσαρμογής</td><td>χ²(df), p</td></tr></tbody></table></div>
-<h2>Στο SPSS</h2>
-<ol><li>Analyze › Descriptive Statistics › <strong>Crosstabs</strong>.</li><li>Βάζουμε τη μία μεταβλητή στο <strong>Rows</strong> και την άλλη στο <strong>Columns</strong>.</li><li><strong>Statistics</strong>: τσεκάρουμε Chi-square και Phi and Cramer's V (και McNemar για ζεύγη).</li><li><strong>Cells</strong>: τσεκάρουμε Observed, Expected και ποσοστά γραμμής ή στήλης.</li><li>Διαβάζουμε την υποσημείωση κάτω από το Chi-Square Tests: λέει πόσα κελιά έχουν αναμενόμενη συχνότητα κάτω από 5. Σε πίνακα 2x2 το SPSS δίνει και το Fisher's Exact Test.</li></ol>
-<h2>Το ίδιο σε R</h2>
-<pre><code>tab &lt;- table(df$group, df$outcome)
-tab; prop.table(tab, 1)          # counts and row %
 
-res &lt;- chisq.test(tab)
-res; res$expected                # check expected counts
-fisher.test(tab)                 # small samples, gives an odds ratio
+<div class="lo"><h2>Όλο το μάθημα σε 30 δευτερόλεπτα</h2><ul><li>Και οι δύο μεταβλητές είναι <strong>κατηγορίες</strong> (ναι/όχι, A/B/C): χρησιμοποιήστε <strong>chi-square</strong>.</li><li>Αν κάποια <strong>αναμενόμενη συχνότητα</strong> είναι κάτω από 5: χρησιμοποιήστε <strong>Fisher's exact test</strong>.</li><li>Δείχνετε πάντα τα <strong>ποσοστά γραμμής</strong> με n/N.</li><li>Γράφετε χ², df, p και ένα μέγεθος επίδρασης (phi ή odds ratio).</li></ul></div>
 
-mcnemar.test(table(df$before, df$after))  # paired yes or no</code></pre>
-<h2>Μικρό quiz</h2>
-<details class="q"><summary>Στον πίνακα 2x2 μια αναμενόμενη συχνότητα είναι 3. Ποιο τεστ αναφέρουμε;</summary><p><strong>Δείτε την απάντηση:</strong> Το Fisher's exact test, γιατί αναμενόμενη συχνότητα κάτω από 5 σε πίνακα 2x2 κάνει το chi-square αναξιόπιστο.</p></details>
-<details class="q"><summary>Το chi-square είναι σημαντικό σε πίνακα 3x4. Ποιο μέγεθος επίδρασης;</summary><p><strong>Δείτε την απάντηση:</strong> Cramér's V, γιατί το phi είναι για πίνακες 2x2.</p></details>
-<details class="q"><summary>Οι ίδιοι ασθενείς απαντούν ναι ή όχι πριν και μετά τη θεραπεία. Ποιο τεστ;</summary><p><strong>Δείτε την απάντηση:</strong> McNemar, γιατί οι δύο μετρήσεις είναι εξαρτημένες.</p></details>
-<h2>Συχνές ερωτήσεις</h2>
-<details class="q"><summary>Ποιος είναι ο κανόνας για τις αναμενόμενες συχνότητες;</summary><p>Τουλάχιστον 5 στα περισσότερα κελιά (περίπου 80%) και καμία κάτω από 1. Αλλιώς Fisher ή συγχώνευση κατηγοριών.</p></details>
-<details class="q"><summary>Ποια γραμμή του Chi-Square Tests αναφέρω;</summary><p>Συνήθως το Pearson Chi-Square. Σε 2x2 με μικρές αναμενόμενες συχνότητες, το Fisher's Exact Test.</p></details>
-<details class="q"><summary>Δείχνει το chi-square ποια ομάδα διαφέρει;</summary><p>Όχι άμεσα. Κοιτάμε τα ποσοστά γραμμής ή τα adjusted standardized residuals στο Cells.</p></details>
-<h2>Εξάσκηση</h2>
-<p>Διαβάστε τον οδηγό <a href="/el/odigos/poio-statistiko-test-spss/">ποιο στατιστικό τεστ στο SPSS</a> και μετατρέψτε odds ratio με τον δωρεάν <a href="/tools/effect-size-converter/">μετατροπέα μεγέθους επίδρασης</a>.</p>
-<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/anova-kruskal-wallis/">Μάθημα 3: ANOVA και Kruskal-Wallis</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/sysxetisi-pearson-spearman/">Μάθημα 5: Συσχέτιση: Pearson και Spearman</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
+<h2 id="data">Τι χρειάζεστε</h2>
+<p>Το IBM SPSS Statistics και το δωρεάν αρχείο εξάσκησης. Όλα τα μαθήματα χρησιμοποιούν το ίδιο αρχείο, ώστε να κάνετε τα ίδια κλικ και να βγάλετε ακριβώς τους δικούς μας αριθμούς. Έχει 240 φοιτητές σε τρία προγράμματα (A, B και C), με το άγχος (stress), την ανησυχία (anxiety), τον ύπνο, τη χρήση social media, τις απαντήσεις σε ερωτηματολόγιο και τους βαθμούς τους.</p>
+<p class="note">Τα δεδομένα είναι φτιαγμένα για διδασκαλία. Δεν είναι πραγματικοί φοιτητές.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Κατεβάστε το αρχείο εξάσκησης (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Το ίδιο αρχείο σε CSV</a>
+</div>
+<p>Ανοίξτε το στο SPSS με <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Τέσσερις λέξεις που χρειάζεστε πρώτα</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Λέξη</th><th>Τι σημαίνει στην πράξη</th><th>Παράδειγμα από την καθημερινότητα</th></tr></thead><tbody><tr><th>Πίνακας διασταύρωσης (crosstab)</th><td>Ένας πίνακας που μετράει τους ανθρώπους με δύο κατηγορίες μαζί.</td><td>Γραμμές: γυμναστική ναι/όχι. Στήλες: πέρασε ναι/όχι.</td></tr><tr><th>Αναμενόμενη συχνότητα</th><td>Πόσοι άνθρωποι θα ήταν σε κάθε κελί αν τα δύο πράγματα δεν είχαν καμία σχέση μεταξύ τους.</td><td>Αν συνολικά περνά το 43%, περιμένετε να περάσει και το 43% όσων γυμνάζονται.</td></tr><tr><th>Chi-square (χ²)</th><td>Μετράει πόσο απέχουν οι πραγματικές συχνότητες από τις αναμενόμενες. Μεγάλο χ² = πραγματική σχέση.</td><td>χ² κοντά στο 0: καμία σχέση.</td></tr><tr><th>Odds ratio (OR)</th><td>Πόσες φορές μεγαλύτερες είναι οι πιθανότητες (odds) για κάτι στη μία ομάδα σε σχέση με την άλλη.</td><td>OR = 2,7: τα odds είναι 2,7 φορές μεγαλύτερα.</td></tr></tbody></table></div>
+<h2 id="why">Πότε το χρησιμοποιείτε</h2>
+<p>Χρησιμοποιήστε το chi-square όταν <strong>και τα δύο</strong> πράγματα είναι κατηγορίες (ναι/όχι, A/B/C) και θέλετε να μάθετε αν συνδέονται. Παράδειγμα: περνούν πιο συχνά την εξέταση στατιστικής οι φοιτητές που γυμνάζονται;</p>
+<div class="rule"><p><strong>Διαλέξτε τεστ:</strong> δύο κατηγορικές μεταβλητές → <strong>chi-square</strong>. Αν κάποια <strong>αναμενόμενη</strong> συχνότητα είναι κάτω από 5 (μικρά δείγματα) → <strong>Fisher's exact test</strong>.</p></div>
+<h2 id="run">Βήμα 1. Φτιάξτε τον πίνακα και τρέξτε το τεστ</h2>
+<ol class="steps"><li>Πατήστε <strong>Analyze › Descriptive Statistics › Crosstabs</strong>.</li><li>Βάλτε το <em>Regular exercise</em> στο <strong>Row(s)</strong> και το <em>Passed the statistics exam</em> στο <strong>Column(s)</strong>.</li><li>Πατήστε <strong>Statistics</strong>: τσεκάρετε <strong>Chi-square</strong>, <strong>Phi and Cramer's V</strong> και <strong>Risk</strong>. Continue.</li><li>Πατήστε <strong>Cells</strong>: τσεκάρετε Observed, <strong>Expected</strong> και <strong>Row</strong> percentages. Continue και μετά OK.</li></ol>
+<h2 id="read">Βήμα 2. Διαβάστε το αποτέλεσμα</h2>
+<figure class="sx"><a href="/assets/course/v2/l6-crosstab.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l6-crosstab.jpg" width="702" height="305" loading="lazy" alt="Πίνακας διασταύρωσης του SPSS: γυμναστική με επιτυχία στην εξέταση."></a><figcaption>Ο πίνακας: συχνότητες, αναμενόμενες συχνότητες και ποσοστά γραμμής.</figcaption></figure>
+<p><strong>Η βασική γραμμή:</strong> από τους φοιτητές που <strong>δεν</strong> γυμνάζονται πέρασε το 31,5%. Από όσους <strong>γυμνάζονται</strong> πέρασε το <strong>55,8%</strong>. Φαίνεται μεγάλη διαφορά. Είναι πραγματική;</p>
+<figure class="sx"><a href="/assets/course/v2/l6-chi-square-tests.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l6-chi-square-tests.jpg" width="760" height="262" loading="lazy" alt="Chi-square tests στο SPSS: Pearson chi-square 14,361, df 1, p < .001."></a><figcaption>Chi-Square Tests. Διαβάστε την πρώτη γραμμή (Pearson Chi-Square) και την υποσημείωση a.</figcaption></figure><div class="rule"><p>Ελέγξτε πρώτα την <strong>υποσημείωση a</strong>: «0 cells have expected count less than 5» → χρησιμοποιήστε το <strong>Pearson Chi-Square</strong>. Αν κάποια κελιά έχουν αναμενόμενη συχνότητα κάτω από 5 → χρησιμοποιήστε το <strong>Fisher's Exact Test</strong>.</p></div><figure class="sx"><a href="/assets/course/v2/l6-phi.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l6-phi.jpg" width="531" height="134" loading="lazy" alt="Symmetric measures στο SPSS: phi .245."></a><figcaption>Phi: το μέγεθος επίδρασης για πίνακα 2 × 2.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l6-risk-estimate.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l6-risk-estimate.jpg" width="689" height="176" loading="lazy" alt="Risk estimate στο SPSS: odds ratio 2,741, 95% CI 1,618 έως 4,643."></a><figcaption>Risk Estimate: το odds ratio με το 95% CI του.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Τα ποσοστά</h3><p>Πέρασαν: <strong>55,8%</strong> όσων γυμνάζονται έναντι <strong>31,5%</strong> όσων δεν γυμνάζονται.</p></div><div><span class="n">2</span><h3>Η τιμή p</h3><p>χ²(1) = <strong>14,36</strong>, p <strong>&lt; .001</strong>. Πραγματική σχέση.</p></div><div><span class="n">3</span><h3>Το μέγεθος</h3><p>Phi = <strong>.245</strong>: μικρή προς μεσαία σχέση (.1 μικρή, .3 μεσαία, .5 μεγάλη).</p></div><div><span class="n">4</span><h3>Το odds ratio</h3><p>OR = <strong>2,74</strong>, 95% CI 1,62 έως 4,64. Προσέξτε την κατεύθυνση (δείτε παρακάτω).</p></div></div>
+<p><strong>Προσοχή στην κατεύθυνση του odds ratio:</strong> το SPSS γράφει «Odds Ratio for Regular exercise (No / Yes)» και συγκρίνει την πρώτη στήλη (Passed = No). Άρα το 2,74 σημαίνει: τα odds να <strong>κοπούν</strong> είναι 2,74 φορές μεγαλύτερα για όσους δεν γυμνάζονται. Αλλιώς ειπωμένο: όσοι γυμνάζονται έχουν 2,74 φορές μεγαλύτερα odds να <strong>περάσουν</strong>. Ίδιο εύρημα, πιο φιλική πρόταση.</p>
+<blockquote class="apa">Οι φοιτητές που γυμνάζονταν τακτικά πέρασαν πιο συχνά την εξέταση στατιστικής (63/113, 55,8%) από όσους δεν γυμνάζονταν (40/127, 31,5%), χ²(1, N = 240) = 14,36, p &lt; .001, φ = .25, OR = 2,74, 95% CI [1,62, 4,64].</blockquote>
+<h2 id="bigger">Μεγαλύτεροι πίνακες: τρεις ομάδες</h2>
+<p>Τα ίδια βήματα δουλεύουν και με περισσότερες κατηγορίες, για παράδειγμα πρόγραμμα (A, B, C) με αποτέλεσμα εξέτασης.</p>
+<figure class="sx"><a href="/assets/course/v2/l6-crosstab-programme.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l6-crosstab-programme.jpg" width="760" height="378" loading="lazy" alt="Πίνακας του SPSS πρόγραμμα με επιτυχία: πέρασαν 35,0%, 42,5%, 51,2%."></a><figcaption>Πρόγραμμα με αποτέλεσμα εξέτασης.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l6-chi-square-programme.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l6-chi-square-programme.jpg" width="681" height="189" loading="lazy" alt="Chi-square στο SPSS: 4,320, df 2, p = .115."></a><figcaption>Chi-square για πίνακα 3 × 2.</figcaption></figure>
+<p>Τα ποσοστά επιτυχίας ανεβαίνουν από 35,0% (A) σε 42,5% (B) και 51,2% (C), αλλά χ²(2) = 4,32, p = .115: όχι σημαντικό. Για πίνακες μεγαλύτερους από 2 × 2 γράψτε το <strong>Cramér's V</strong> (εδώ .134) αντί για phi.</p>
+<h2 id="syntax">Συντόμευση: αντιγραφή και επικόλληση</h2>
+<pre><code>CROSSTABS /TABLES=exercise BY exam_pass
+  /STATISTICS=CHISQ PHI RISK
+  /CELLS=COUNT EXPECTED ROW.
+CROSSTABS /TABLES=programme BY exam_pass
+  /STATISTICS=CHISQ PHI
+  /CELLS=COUNT EXPECTED ROW.</code></pre>
+<h2 id="mistakes">Τα 5 πιο συχνά λάθη</h2>
+<ol>
+<li><strong>Κοιτάτε τα λάθος ποσοστά.</strong> Βάλτε την ομάδα στις γραμμές και ζητήστε Row percentages.</li>
+<li><strong>Αγνοείτε τις αναμενόμενες συχνότητες.</strong> Αναμενόμενη κάτω από 5 σημαίνει Fisher's exact test.</li>
+<li><strong>Ποσοστά χωρίς αριθμούς.</strong> Δίνετε πάντα και n/N (63/113).</li>
+<li><strong>Διαβάζετε το odds ratio ανάποδα.</strong> Ελέγξτε ποια κατηγορία συγκρίνει το SPSS.</li>
+<li><strong>Τα ίδια άτομα δύο φορές.</strong> Ναι/όχι πριν και μετά στους ίδιους ανθρώπους θέλει το τεστ McNemar, όχι chi-square.</li>
+</ol>
+<h2 id="exercises">Εξάσκηση: 2 ασκήσεις με λύσεις</h2>
+<div class="ex"><h3>Άσκηση 1. Φύλο και επιτυχία</h3><p>Συνδέεται η επιτυχία στην εξέταση με το φύλο; Τρέξτε Crosstabs με chi-square, phi και risk.</p><details class="q"><summary>Δείτε τη λύση</summary><p>Ποσοστά επιτυχίας: γυναίκες 40,1% (57/142), άνδρες 46,9% (46/98). χ²(1) = 1,09, <strong>p = .296</strong>, φ = .07. Όχι σημαντικό. Όλες οι αναμενόμενες συχνότητες είναι πάνω από 5 (η μικρότερη 42,06), οπότε το Pearson chi-square είναι εντάξει.</p><blockquote class="apa">Τα ποσοστά επιτυχίας στην εξέταση δεν διέφεραν μεταξύ γυναικών (57/142, 40,1%) και ανδρών (46/98, 46,9%), χ²(1, N = 240) = 1,09, p = .296, φ = .07.</blockquote></details></div><div class="ex"><h3>Άσκηση 2. Πότε Fisher;</h3><p>Σε μια μελέτη 20 ασθενών, το SPSS λέει «2 cells (50.0%) have expected count less than 5». Ποια γραμμή γράφετε;</p><details class="q"><summary>Δείτε τη λύση</summary><p>Το <strong>Fisher's Exact Test</strong>, γιατί οι αναμενόμενες συχνότητες είναι πολύ μικρές για την προσέγγιση του chi-square.</p></details></div>
+<h2 id="maths">Για τους περίεργους: οι τύποι</h2>
+<details class="q math"><summary>Δείτε τους τύπους</summary>
+<p>Η <strong>αναμενόμενη συχνότητα</strong> σε ένα κελί = σύνολο γραμμής × σύνολο στήλης ÷ γενικό σύνολο. Για όσους δεν γυμνάζονται και κόπηκαν: 127 × 137 / 240 = 72,5, ακριβώς όπως δείχνει το SPSS.</p>
+<div class="eq">\[ \chi^2 = \sum \frac{(O - E)^2}{E} \qquad \varphi = \sqrt{\frac{\chi^2}{N}} = \sqrt{\frac{14.361}{240}} = 0.245 \]</div>
+<p><strong>Odds ratio</strong> από τον πίνακα 2 × 2: (87 × 63) / (40 × 50) = 5481 / 2000 = 2,74.</p>
+</details>
+<h2 id="faq">Συχνές ερωτήσεις</h2><details class="q"><summary>Να χρησιμοποιήσω τη διόρθωση συνέχειας (continuity correction);</summary><p>Οι περισσότεροι οδηγοί σήμερα γράφουν το Pearson chi-square, ή το Fisher's exact test για μικρά δείγματα. Η διόρθωση συνέχειας είναι πολύ συντηρητική.</p></details><details class="q"><summary>Ποια η διαφορά ανάμεσα σε odds ratio και risk ratio;</summary><p>Το risk συγκρίνει πιθανότητες (55,8% έναντι 31,5%: risk ratio 1,77). Τα odds συγκρίνουν odds. Μοιάζουν μόνο όταν το αποτέλεσμα είναι σπάνιο.</p></details><details class="q"><summary>Μπορώ να λάβω υπόψη και άλλες μεταβλητές;</summary><p>Ναι, με λογιστική παλινδρόμηση (Μάθημα 9).</p></details><h2 id="refs">Βιβλιογραφία</h2><ul class="refs"><li>McHugh, M. L. (2013). The chi-square test of independence. <em>Biochemia Medica, 23</em>(2), 143–149. https://doi.org/10.11613/BM.2013.018</li><li>Szumilas, M. (2010). Explaining odds ratios. <em>Journal of the Canadian Academy of Child and Adolescent Psychiatry, 19</em>(3), 227–229.</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/anova-kruskal-wallis/">Μάθημα 5: Σύγκριση τριών ή περισσότερων ομάδων</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/sysxetisi-pearson-spearman/">Μάθημα 7: Συσχέτιση</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Κολλήσατε στην ανάλυση;</h2>
-<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, να το τρέξετε σε SPSS ή R, να ελέγξετε το output και να το γράψετε σωστά. Η ανάλυση μένει δική σας. Δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Στατιστική ανάλυση</a></div>
+<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, μπορούμε να σας βοηθήσουμε με τη στατιστική ανάλυση στο SPSS, ελέγχουμε τα αποτελέσματα και πώς τα γράφετε σωστά. Η ανάλυση παραμένει δική σας. Λάβετε δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Βοήθεια στη στατιστική ανάλυση</a></div>
 </div>
 </div></section>
 

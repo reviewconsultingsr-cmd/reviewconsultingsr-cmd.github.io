@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Έλεγχος κανονικότητας στο SPSS: Shapiro-Wilk και Q-Q plot</title>
-<meta name="description" content="Έλεγχος κανονικότητας στο SPSS βήμα βήμα με το Explore: Shapiro-Wilk, ιστόγραμμα, Q-Q plot, ερμηνεία πραγματικών αποτελεσμάτων και επιλογή τεστ. Δωρεάν βίντεο.">
+<title>Έλεγχος Κανονικότητας και Διερεύνηση Δεδομένων στο SPSS, Απλά Εξηγημένα</title>
+<meta name="description" content="Ελέγξτε την κανονικότητα στο SPSS με απλά λόγια: ιστογράμματα, Q-Q plots, Shapiro-Wilk, ακραίες τιμές και πώς διαλέγετε παραμετρικό ή μη παραμετρικό τεστ. Δωρεάν αρχείο και ασκήσεις.">
 <link rel="canonical" href="https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/data-exploration-normality/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">
-<meta property="og:title" content="Έλεγχος κανονικότητας στο SPSS: Shapiro-Wilk και Q-Q plot">
-<meta property="og:description" content="Έλεγχος κανονικότητας στο SPSS βήμα βήμα με το Explore: Shapiro-Wilk, ιστόγραμμα, Q-Q plot, ερμηνεία πραγματικών αποτελεσμάτων και επιλογή τεστ. Δωρεάν βίντεο.">
+<meta property="og:title" content="Έλεγχος Κανονικότητας και Διερεύνηση Δεδομένων στο SPSS, Απλά Εξηγημένα">
+<meta property="og:description" content="Ελέγξτε την κανονικότητα στο SPSS με απλά λόγια: ιστογράμματα, Q-Q plots, Shapiro-Wilk, ακραίες τιμές και πώς διαλέγετε παραμετρικό ή μη παραμετρικό τεστ. Δωρεάν αρχείο και ασκήσεις.">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/#lesson", "name": "Μάθημα 1: διερεύνηση δεδομένων, κανονικότητα και ποιο τεστ επιλέγω", "description": "Έλεγχος κανονικότητας στο SPSS βήμα βήμα με το Explore: Shapiro-Wilk, ιστόγραμμα, Q-Q plot, ερμηνεία πραγματικών αποτελεσμάτων και επιλογή τεστ. Δωρεάν βίντεο.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Το Shapiro-Wilk δίνει p = .03 με 900 συμμετέχοντες, αλλά το ιστόγραμμα είναι καμπανοειδές. Τι κάνετε;", "acceptedAnswer": {"@type": "Answer", "text": "Εμπιστεύεστε και τα γραφήματα: σε μεγάλα δείγματα το τεστ πιάνει μικρές αποκλίσεις. Συνήθως το t-test είναι εντάξει και μπορείτε να αναφέρετε και τα δύο."}}, {"@type": "Question", "name": "Συγκρίνετε στρες ανάμεσα σε δύο ανεξάρτητες ομάδες των 15 ατόμων και τα δεδομένα είναι ασύμμετρα. Ποιο τεστ;", "acceptedAnswer": {"@type": "Answer", "text": "Mann-Whitney U, με διάμεσο (IQR) για κάθε ομάδα."}}, {"@type": "Question", "name": "Έχετε τρεις ομάδες. Γιατί όχι τρία t-tests;", "acceptedAnswer": {"@type": "Answer", "text": "Κάθε επιπλέον τεστ αυξάνει την πιθανότητα ψευδώς θετικού. Χρησιμοποιήστε one-way ANOVA (ή Kruskal-Wallis)."}}, {"@type": "Question", "name": "Χρειάζεται έλεγχος κανονικότητας για κάθε τεστ;", "acceptedAnswer": {"@type": "Answer", "text": "Για παραμετρικά τεστ (t-test, ANOVA, Pearson, γραμμική παλινδρόμηση) ναι, αλλά ελέγχουμε ό,τι έχει σημασία: την κανονικότητα μέσα σε κάθε ομάδα ή των καταλοίπων στην παλινδρόμηση."}}, {"@type": "Question", "name": "Kolmogorov-Smirnov ή Shapiro-Wilk;", "acceptedAnswer": {"@type": "Answer", "text": "Το Shapiro-Wilk προτιμάται συνήθως σε μικρά και μεσαία δείγματα. Πάντα κοιτάμε και τα διαγράμματα."}}, {"@type": "Question", "name": "Τι κάνω αν το δείγμα είναι μεγάλο;", "acceptedAnswer": {"@type": "Answer", "text": "Με μεγάλες ομάδες το t-test είναι αρκετά ανθεκτικό και τα τυπικά τεστ γίνονται πολύ ευαίσθητα. Βασιζόμαστε περισσότερο στο ιστόγραμμα και στο Q-Q plot."}}]}, {"@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "Έλεγχος κανονικότητας στο SPSS βήμα βήμα με το Explore: Shapiro-Wilk, ιστόγραμμα, Q-Q plot, ερμηνεία πραγματικών αποτελεσμάτων και επιλογή τεστ. Δωρεάν βίντεο.", "thumbnailUrl": ["https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg"], "uploadDate": "2026-12-21", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 1: διερεύνηση δεδομένων, κανονικότητα και ποιο τεστ επιλέγω", "item": "https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/#lesson", "name": "Μάθημα 2: Διερεύνηση δεδομένων και κανονικότητα", "description": "Ελέγξτε την κανονικότητα στο SPSS με απλά λόγια: ιστογράμματα, Q-Q plots, Shapiro-Wilk, ακραίες τιμές και πώς διαλέγετε παραμετρικό ή μη παραμετρικό τεστ. Δωρεάν αρχείο και ασκήσεις.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT25M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ποιο τεστ κανονικότητας γράφω;", "acceptedAnswer": {"@type": "Answer", "text": "Το Shapiro-Wilk, μαζί με μια περιγραφή του ιστογράμματος ή του Q-Q plot."}}, {"@type": "Question", "name": "Μπορώ να μετασχηματίσω στραβά δεδομένα;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, για παράδειγμα ένας λογαριθμικός μετασχηματισμός κάνει πιο συμμετρικά δεδομένα με ουρά δεξιά. Όμως τα αποτελέσματα είναι τότε σε λογαριθμική κλίμακα, που εξηγείται δυσκολότερα. Ένα μη παραμετρικό τεστ είναι συχνά πιο απλό."}}, {"@type": "Question", "name": "Ελέγχω την κανονικότητα των αρχικών δεδομένων στην παλινδρόμηση;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Στην παλινδρόμηση ελέγχετε τα υπόλοιπα (τα σφάλματα), όχι τις αρχικές μεταβλητές. Δείτε το Μάθημα 8."}}]}, {"@type": "VideoObject", "name": "How to Start a Statistical Analysis in SPSS: Normality and Which Test", "description": "Έλεγχος κανονικότητας στο SPSS βήμα βήμα με το Explore: Shapiro-Wilk, ιστόγραμμα, Q-Q plot, ερμηνεία πραγματικών αποτελεσμάτων και επιλογή τεστ. Δωρεάν βίντεο.", "thumbnailUrl": ["https://i.ytimg.com/vi/HekfszZCH-U/hqdefault.jpg"], "uploadDate": "2026-12-21", "embedUrl": "https://www.youtube.com/embed/HekfszZCH-U", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 2: Διερεύνηση δεδομένων και κανονικότητα", "item": "https://reviewconsulting.eu/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,10 +569,11 @@ pre{border-radius:6px!important}
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-el.jpg">
 <meta property="og:site_name" content="Review Consulting">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Έλεγχος κανονικότητας στο SPSS: Shapiro-Wilk και Q-Q plot">
-<meta name="twitter:description" content="Έλεγχος κανονικότητας στο SPSS βήμα βήμα με το Explore: Shapiro-Wilk, ιστόγραμμα, Q-Q plot, ερμηνεία πραγματικών αποτελεσμάτων και επιλογή τεστ. Δωρεάν βίντεο.">
+<meta name="twitter:title" content="Έλεγχος Κανονικότητας και Διερεύνηση Δεδομένων στο SPSS, Απλά Εξηγημένα">
+<meta name="twitter:description" content="Ελέγξτε την κανονικότητα στο SPSS με απλά λόγια: ιστογράμματα, Q-Q plots, Shapiro-Wilk, ακραίες τιμές και πώς διαλέγετε παραμετρικό ή μη παραμετρικό τεστ. Δωρεάν αρχείο και ασκήσεις.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/el/mathima-statistikis/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Μαθήματα Στατιστικής</span></a><a href="/portal/?lang=el"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,59 +581,85 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 1: διερεύνηση δεδομένων, κανονικότητα και ποιο τεστ επιλέγω</div>
-<h1>Μάθημα 1: διερεύνηση δεδομένων, κανονικότητα και ποιο τεστ επιλέγω</h1>
-<p>Τα περισσότερα λάθη στη στατιστική γίνονται πριν από το τεστ. Το μάθημα δείχνει τη σειρά που ακολουθούμε σε κάθε ανάλυση: καθάρισμα, διερεύνηση, έλεγχος κανονικότητας, επιλογή τεστ και γραφή των αποτελεσμάτων.</p>
-<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 1 από 9</div>
+<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 2: Διερεύνηση δεδομένων και κανονικότητα</div>
+<h1>Μάθημα 2: Κοιτάξτε πρώτα τα δεδομένα σας (διερεύνηση και κανονικότητα)</h1>
+<p>Πριν διαλέξετε τεστ, πρέπει να δείτε τους αριθμούς σας: σχηματίζουν μια ωραία καμπάνα ή είναι στραβοί; Αυτό το μάθημα σας δείχνει πώς να αποφασίσετε σε πέντε λεπτά στο SPSS, και γιατί αυτό μετράει για κάθε τεστ που ακολουθεί.</p>
+<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 2 από 13 · Περίπου 25 λεπτά · Λογισμικό: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Δείτε το μάθημα (στα αγγλικά)</h2>
-<div class="vw"><div class="fr"><iframe src="https://www.youtube-nocookie.com/embed/HekfszZCH-U?rel=0" title="Μάθημα 1: διερεύνηση δεδομένων, κανονικότητα και ποιο τεστ επιλέγω" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
-<h2>Τα βασικά σημεία</h2>
-<ol><li><strong>Πρώτα καθάρισμα.</strong> Ελέγξτε την κωδικοποίηση (0 = όχι, 1 = ναι), τις ελλείπουσες τιμές, τις αδύνατες τιμές και τα outliers.</li><li><strong>Διερεύνηση.</strong> Μέση τιμή και SD ή διάμεσος και IQR, συχνότητες, ιστόγραμμα και boxplot για κάθε συνεχή μεταβλητή.</li><li><strong>Κανονικότητα πρώτα με γραφήματα.</strong> Ιστόγραμμα και Q-Q plot, μετά Shapiro-Wilk. Σε μεγάλα δείγματα μικρές αποκλίσεις βγαίνουν σημαντικές, οπότε εμπιστευτείτε και τα γραφήματα.</li><li><strong>Επιλέξτε το τεστ</strong> με βάση το ερώτημα και τα δεδομένα (πίνακας παρακάτω).</li><li><strong>Γράψτε</strong> τη στατιστική τιμή, τους βαθμούς ελευθερίας, την ακριβή p και ένα effect size με 95% διάστημα εμπιστοσύνης.</li></ol>
-<h2>Λυμένο παράδειγμα στο SPSS</h2>
-<p>Σκορ στρες και ώρες social media την εβδομάδα για 60 φοιτητές σε δύο προγράμματα. Πριν από οποιοδήποτε τεστ, διερευνούμε τις μεταβλητές και ελέγχουμε την κανονικότητα σε κάθε ομάδα.</p>
-<p class="note">Πραγματικά παράθυρα και output του IBM SPSS Statistics. Τα δεδομένα είναι ενδεικτικά, για εκπαιδευτικούς σκοπούς.</p>
-<figure class="sx"><img src="/assets/course/l1-explore-dialog.jpg" width="800" height="532" loading="lazy" alt="Analyze › Descriptive Statistics › Explore: οι μεταβλητές στο Dependent List, η ομάδα στο Factor List και στο Plots τσεκαρισμένο το Normality plots with tests."><figcaption>Analyze › Descriptive Statistics › Explore: οι μεταβλητές στο Dependent List, η ομάδα στο Factor List και στο Plots τσεκαρισμένο το Normality plots with tests.</figcaption></figure><figure class="sx"><img src="/assets/course/l1-tests-of-normality.jpg" width="1100" height="591" loading="lazy" alt="Tests of Normality: κοιτάμε τη στήλη Sig. του Shapiro-Wilk για κάθε ομάδα."><figcaption>Tests of Normality: κοιτάμε τη στήλη Sig. του Shapiro-Wilk για κάθε ομάδα.</figcaption></figure><figure class="sx"><img src="/assets/course/l1-qq-plot.jpg" width="1100" height="617" loading="lazy" alt="Normal Q-Q plot: σημεία κοντά στη γραμμή σημαίνουν περίπου κανονική κατανομή."><figcaption>Normal Q-Q plot: σημεία κοντά στη γραμμή σημαίνουν περίπου κανονική κατανομή.</figcaption></figure>
-<h3>Πώς διαβάζουμε το output</h3>
-<ul><li><strong>Στρες:</strong> Shapiro-Wilk p = .485 και .673. Καμία ένδειξη κατά της κανονικότητας, άρα το t-test ταιριάζει.</li><li><strong>Ώρες social media:</strong> p = .004 και .031 και το ιστόγραμμα έχει θετική ασυμμετρία. Χρησιμοποιούμε μη παραμετρικό τεστ, όπως το Mann-Whitney U.</li><li><strong>Πρώτα τα διαγράμματα:</strong> σε μεγάλα δείγματα το Shapiro-Wilk βγαίνει σημαντικό για μικρές αποκλίσεις, οπότε αποφασίζουμε μαζί με το ιστόγραμμα και το Q-Q plot.</li></ul>
-<h3>Πώς το γράφουμε σε APA</h3>
-<blockquote class="apa">Τα σκορ στρες ακολουθούσαν περίπου κανονική κατανομή και στα δύο προγράμματα (Shapiro-Wilk p = .485 και p = .673), ενώ οι εβδομαδιαίες ώρες social media είχαν θετική ασυμμετρία (p = .004 και p = .031). Γι&#x27; αυτό το στρες συγκρίθηκε με t-test ανεξάρτητων δειγμάτων και οι ώρες social media με το Mann-Whitney U.</blockquote>
-<h3>Συχνά λάθη</h3>
-<ul><li>Έλεγχος κανονικότητας σε όλο το δείγμα αντί για κάθε ομάδα χωριστά.</li><li>Χρήση μόνο του p του Shapiro-Wilk χωρίς τα διαγράμματα.</li><li>Αφαίρεση ακραίων τιμών χωρίς να ελέγξουμε αν είναι λάθη καταχώρισης.</li></ul>
-<h2>Ποιο τεστ για ποιο ερώτημα;</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Το ερώτημά σας</th><th>Περίπου κανονικά</th><th>Όχι κανονικά ή μικρό δείγμα</th></tr></thead><tbody><tr><th>2 ανεξάρτητες ομάδες</th><td>Independent t-test</td><td>Mann-Whitney U</td></tr><tr><th>Ίδια άτομα, 2 φορές</th><td>Paired t-test</td><td>Wilcoxon signed-rank</td></tr><tr><th>3+ ανεξάρτητες ομάδες</th><td>One-way ANOVA</td><td>Kruskal-Wallis</td></tr><tr><th>Ίδια άτομα, 3+ φορές</th><td>Repeated measures ANOVA</td><td>Friedman</td></tr><tr><th>Δύο συνεχείς μεταβλητές</th><td>Pearson</td><td>Spearman</td></tr><tr><th>Δύο κατηγορικές μεταβλητές</th><td>Chi-square</td><td>Fisher (μικρές συχνότητες)</td></tr></tbody></table></div>
-<h2>Στο SPSS</h2>
-<ol><li>Analyze › Descriptive Statistics › Explore.</li><li>Βάλτε τις συνεχείς μεταβλητές στο <strong>Dependent List</strong> και τις ομάδες στο <strong>Factor List</strong>.</li><li>Πατήστε <strong>Plots</strong> και τσεκάρετε <strong>Histogram</strong> και <strong>Normality plots with tests</strong>.</li><li>Διαβάστε τον πίνακα <strong>Tests of Normality</strong> (Shapiro-Wilk) μαζί με τα ιστογράμματα και τα Q-Q plots.</li></ol>
-<h2>Το ίδιο σε R</h2>
-<pre><code># 1. Explore
-summary(df$score)
-hist(df$score)
-boxplot(score ~ group, data = df)
 
-# 2. Normality, per group
-by(df$score, df$group, shapiro.test)
-qqnorm(df$score); qqline(df$score)
+<div class="lo"><h2>Όλο το μάθημα σε 30 δευτερόλεπτα</h2><ul><li>Τα περισσότερα τεστ έρχονται σε ζευγάρια: ένα για δεδομένα <strong>σε σχήμα καμπάνας</strong> και ένα για <strong>στραβά</strong> δεδομένα.</li><li>Κοιτάτε τρία πράγματα: το <strong>ιστόγραμμα</strong>, το <strong>Q-Q plot</strong> και το <strong>Shapiro-Wilk</strong>.</li><li>Shapiro-Wilk Sig. πάνω από .05: καμπάνα. Κάτω από .05: όχι καμπάνα.</li><li>Ποτέ μη σβήνετε μια ακραία τιμή επειδή σας ενοχλεί. Σβήνετε μόνο πραγματικά λάθη.</li></ul></div>
 
-# 3. The test
-t.test(score ~ group, data = df)        # roughly normal
-wilcox.test(score ~ group, data = df)   # not normal</code></pre>
-<h2>Μικρό quiz</h2>
-<details class="q"><summary>Το Shapiro-Wilk δίνει p = .03 με 900 συμμετέχοντες, αλλά το ιστόγραμμα είναι καμπανοειδές. Τι κάνετε;</summary><p><strong>Δείτε την απάντηση:</strong> Εμπιστεύεστε και τα γραφήματα: σε μεγάλα δείγματα το τεστ πιάνει μικρές αποκλίσεις. Συνήθως το t-test είναι εντάξει και μπορείτε να αναφέρετε και τα δύο.</p></details>
-<details class="q"><summary>Συγκρίνετε στρες ανάμεσα σε δύο ανεξάρτητες ομάδες των 15 ατόμων και τα δεδομένα είναι ασύμμετρα. Ποιο τεστ;</summary><p><strong>Δείτε την απάντηση:</strong> Mann-Whitney U, με διάμεσο (IQR) για κάθε ομάδα.</p></details>
-<details class="q"><summary>Έχετε τρεις ομάδες. Γιατί όχι τρία t-tests;</summary><p><strong>Δείτε την απάντηση:</strong> Κάθε επιπλέον τεστ αυξάνει την πιθανότητα ψευδώς θετικού. Χρησιμοποιήστε one-way ANOVA (ή Kruskal-Wallis).</p></details>
-<h2>Συχνές ερωτήσεις</h2>
-<details class="q"><summary>Χρειάζεται έλεγχος κανονικότητας για κάθε τεστ;</summary><p>Για παραμετρικά τεστ (t-test, ANOVA, Pearson, γραμμική παλινδρόμηση) ναι, αλλά ελέγχουμε ό,τι έχει σημασία: την κανονικότητα μέσα σε κάθε ομάδα ή των καταλοίπων στην παλινδρόμηση.</p></details>
-<details class="q"><summary>Kolmogorov-Smirnov ή Shapiro-Wilk;</summary><p>Το Shapiro-Wilk προτιμάται συνήθως σε μικρά και μεσαία δείγματα. Πάντα κοιτάμε και τα διαγράμματα.</p></details>
-<details class="q"><summary>Τι κάνω αν το δείγμα είναι μεγάλο;</summary><p>Με μεγάλες ομάδες το t-test είναι αρκετά ανθεκτικό και τα τυπικά τεστ γίνονται πολύ ευαίσθητα. Βασιζόμαστε περισσότερο στο ιστόγραμμα και στο Q-Q plot.</p></details>
-<h2>Εξάσκηση</h2>
-<p>Δοκιμάστε τα δωρεάν <a href="/el/ergaleia/">εργαλεία</a> του site.</p>
-<p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/t-test-mann-whitney/">Μάθημα 2: t-test και Mann-Whitney U</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
+<h2 id="data">Τι χρειάζεστε</h2>
+<p>Το IBM SPSS Statistics και το δωρεάν αρχείο εξάσκησης. Όλα τα μαθήματα χρησιμοποιούν το ίδιο αρχείο, ώστε να κάνετε τα ίδια κλικ και να βγάλετε ακριβώς τους δικούς μας αριθμούς. Έχει 240 φοιτητές σε τρία προγράμματα (A, B και C), με το άγχος (stress), την ανησυχία (anxiety), τον ύπνο, τη χρήση social media, τις απαντήσεις σε ερωτηματολόγιο και τους βαθμούς τους.</p>
+<p class="note">Τα δεδομένα είναι φτιαγμένα για διδασκαλία. Δεν είναι πραγματικοί φοιτητές.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Κατεβάστε το αρχείο εξάσκησης (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Το ίδιο αρχείο σε CSV</a>
+</div>
+<p>Ανοίξτε το στο SPSS με <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Τέσσερις λέξεις που χρειάζεστε πρώτα</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Λέξη</th><th>Τι σημαίνει στην πράξη</th><th>Παράδειγμα από την καθημερινότητα</th></tr></thead><tbody><tr><th>Κανονική κατανομή</th><td>Το διάσημο σχήμα καμπάνας: οι περισσότεροι στη μέση, λιγότεροι στις άκρες, οι δύο πλευρές ίδιες.</td><td>Το ύψος των ενηλίκων.</td></tr><tr><th>Ασύμμετρη (στραβή)</th><td>Στραβή. Μακριά ουρά από τη μία πλευρά.</td><td>Το εισόδημα: οι περισσότεροι παίρνουν έναν μέσο μισθό, λίγοι παίρνουν εκατομμύρια.</td></tr><tr><th>Ακραία τιμή (outlier)</th><td>Μια τιμή πολύ μακριά από όλες τις άλλες.</td><td>Ένας φοιτητής που κοιμάται 3,5 ώρες ενώ όλοι κοιμούνται 6 έως 8.</td></tr><tr><th>Παραμετρικό τεστ</th><td>Τεστ που προϋποθέτει το σχήμα καμπάνας (t-test, ANOVA, Pearson). Τα υπόλοιπα λέγονται μη παραμετρικά.</td><td>Αν λείπει η καμπάνα, χρησιμοποιήστε το μη παραμετρικό «ζευγάρι».</td></tr></tbody></table></div>
+<h2 id="why">Γιατί κοιτάμε πρώτα τα δεδομένα;</h2>
+<p>Τα περισσότερα τεστ αυτού του μαθήματος έρχονται σε ζευγάρια: ένα για δεδομένα σε σχήμα καμπάνας και ένα για όλα τα άλλα. Εδώ μαθαίνετε να αποφασίζετε, σε πέντε λεπτά, ποιο από τα δύο χρειάζεστε. Είναι το βήμα που οι περισσότεροι φοιτητές παραλείπουν και που οι περισσότεροι εξεταστές ρωτούν.</p>
+<div class="rule"><p><strong>Τρία πράγματα να κοιτάξετε:</strong> 1. το <strong>ιστόγραμμα</strong> (μοιάζει με καμπάνα;), 2. το <strong>Q-Q plot</strong> (κάθονται οι τελείες πάνω στη γραμμή;), 3. το <strong>Shapiro-Wilk</strong> (είναι το Sig. πάνω από .05;). Αποφασίζετε με όλα τα τρία, όχι με ένα.</p></div>
+<h2 id="run">Βήμα 1. Τρέξτε το Explore στο SPSS</h2>
+<ol class="steps"><li>Πατήστε <strong>Analyze › Descriptive Statistics › Explore</strong>.</li><li>Μεταφέρετε τα <em>Grade point average</em>, <em>Sleep per night</em> και <em>Social media per day</em> στο <strong>Dependent List</strong>.</li><li>Πατήστε <strong>Statistics</strong> και τσεκάρετε <strong>Outliers</strong>. Continue.</li><li>Πατήστε <strong>Plots</strong>: τσεκάρετε <strong>Histogram</strong> και <strong>Normality plots with tests</strong>. Continue και μετά OK.</li></ol>
+<h2 id="hist">Βήμα 2. Κοιτάξτε τα ιστογράμματα</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-histogram-gpa.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-histogram-gpa.jpg" width="760" height="508" loading="lazy" alt="Ιστόγραμμα του SPSS για τον μέσο όρο βαθμολογίας, περίπου σε σχήμα καμπάνας."></a><figcaption>Μέσος όρος βαθμολογίας: σχήμα καμπάνας. Οι περισσότεροι φοιτητές στη μέση, λιγότεροι στις άκρες.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l2-histogram-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-histogram-social-media.jpg" width="760" height="508" loading="lazy" alt="Ιστόγραμμα του SPSS για τις ώρες στα social media, με ασυμμετρία προς τα δεξιά."></a><figcaption>Χρήση social media: όχι καμπάνα. Ψηλός σωρός αριστερά και μακριά ουρά δεξιά.</figcaption></figure>
+<p>Δεν χρειάζεστε στατιστική για να δείτε τη διαφορά. Ο μέσος όρος βαθμολογίας μοιάζει με καμπάνα. Η χρήση social media μοιάζει με πίστα του σκι.</p>
+<h2 id="qq">Βήμα 3. Κοιτάξτε τα Q-Q plots</h2>
+<p>Το Q-Q plot συγκρίνει τα δεδομένα σας με μια τέλεια καμπάνα. Αν τα δεδομένα είναι κανονικά, <strong>οι τελείες κάθονται πάνω στην ευθεία γραμμή</strong>.</p>
+<figure class="sx"><a href="/assets/course/v2/l2-qq-gpa.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-qq-gpa.jpg" width="760" height="440" loading="lazy" alt="Normal Q-Q plot του μέσου όρου βαθμολογίας με τις τελείες πάνω στη γραμμή."></a><figcaption>Μέσος όρος βαθμολογίας: οι τελείες ακολουθούν τη γραμμή σχεδόν τέλεια.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l2-qq-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-qq-social-media.jpg" width="760" height="440" loading="lazy" alt="Normal Q-Q plot των ωρών στα social media που απομακρύνεται από τη γραμμή."></a><figcaption>Social media: οι τελείες φεύγουν από τη γραμμή και στις δύο άκρες, σαν μπανάνα. Τυπικό για στραβά δεδομένα.</figcaption></figure>
+<h2 id="test">Βήμα 4. Διαβάστε το τεστ κανονικότητας</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-tests-of-normality.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-tests-of-normality.jpg" width="749" height="216" loading="lazy" alt="Tests of Normality του SPSS για βαθμολογία, ύπνο και social media."></a><figcaption>Tests of Normality. Διαβάστε την τελευταία στήλη: Sig. κάτω από το Shapiro-Wilk.</figcaption></figure><div class="rule"><p>Shapiro-Wilk <strong>Sig. πάνω από .05</strong> → συμβατό με σχήμα καμπάνας. <strong>Κάτω από .05</strong> → όχι καμπάνα.</p></div>
+<ul>
+<li><strong>Μέσος όρος βαθμολογίας:</strong> Sig. = .622. Καμπάνα. Χρησιμοποιήστε παραμετρικά τεστ.</li>
+<li><strong>Ύπνος:</strong> Sig. = .613. Καμπάνα.</li>
+<li><strong>Social media:</strong> Sig. &lt; .001. Όχι καμπάνα. Χρησιμοποιήστε μη παραμετρικά τεστ ή γράψτε τη διάμεσο.</li>
+</ul>
+<p>Ο πίνακας Descriptives συμφωνεί: η ασυμμετρία (skewness) είναι 0,07 για τη βαθμολογία, −0,09 για τον ύπνο αλλά <strong>1,62</strong> για τα social media. Ασυμμετρία κοντά στο 0 σημαίνει συμμετρικό. Πάνω από 1 (ή κάτω από −1) σημαίνει καθαρά στραβό.</p>
+<p class="tip"><strong>Σημαντικό:</strong> σε μεγάλα δείγματα (μερικές εκατοντάδες άτομα) το Shapiro-Wilk γίνεται πολύ αυστηρό και «χτυπάει» για μικρές, αθώες αποκλίσεις. Σε μικρά δείγματα χάνει μεγάλα προβλήματα. Γι' αυτό κοιτάτε πάντα και τα γραφήματα.</p>
+<h2 id="outliers">Βήμα 5. Βρείτε τις ακραίες τιμές</h2>
+<figure class="sx"><a href="/assets/course/v2/l2-extreme-values.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l2-extreme-values.jpg" width="665" height="856" loading="lazy" alt="Πίνακας Extreme Values του SPSS για βαθμολογία, ύπνο και social media."></a><figcaption>Extreme Values: οι 5 υψηλότερες και οι 5 χαμηλότερες τιμές, με τον αριθμό γραμμής (Case Number).</figcaption></figure>
+<p>Ο φοιτητής με αριθμό 1 χρησιμοποιεί social media <strong>13,4 ώρες την ημέρα</strong>, πολύ πάνω από όλους. Πριν σβήσετε οποιονδήποτε, ρωτήστε: <strong>είναι λάθος ή πραγματικός άνθρωπος;</strong> Ένα λάθος πληκτρολόγησης (134 αντί για 13,4) διορθώνεται. Ένας πραγματικός αλλά ασυνήθιστος άνθρωπος μένει στα δεδομένα, και διαλέγετε ένα τεστ που δεν ξεγελιέται από αυτόν (μη παραμετρικό).</p>
+<h2 id="decide">Βήμα 6. Αποφασίστε</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Μεταβλητή</th><th>Ιστόγραμμα</th><th>Q-Q plot</th><th>Shapiro-Wilk</th><th>Απόφαση</th></tr></thead><tbody>
+<tr><th>Μέσος όρος βαθμολογίας</th><td>Καμπάνα</td><td>Πάνω στη γραμμή</td><td>.622</td><td>Παραμετρικά (t-test, ANOVA, Pearson)</td></tr>
+<tr><th>Ύπνος</th><td>Καμπάνα</td><td>Πάνω στη γραμμή</td><td>.613</td><td>Παραμετρικά</td></tr>
+<tr><th>Social media</th><td>Ουρά δεξιά</td><td>Μπανάνα</td><td>&lt;.001</td><td>Μη παραμετρικά (Mann-Whitney, Kruskal-Wallis, Spearman)</td></tr>
+</tbody></table></div>
+<h2 id="write">Γράψτε το στην εργασία σας</h2>
+<blockquote class="apa">Η κανονικότητα ελέγχθηκε με ιστογράμματα, Q-Q plots και το τεστ Shapiro-Wilk. Ο μέσος όρος βαθμολογίας (W = 0,995, p = .622) και η διάρκεια ύπνου (W = 0,995, p = .613) ακολουθούσαν περίπου κανονική κατανομή, ενώ η ημερήσια χρήση social media είχε θετική ασυμμετρία (W = 0,870, p &lt; .001· skewness = 1,62) και γι' αυτό αναλύθηκε με μη παραμετρικά τεστ.</blockquote>
+<h2 id="syntax">Συντόμευση: αντιγραφή και επικόλληση</h2>
+<pre><code>EXAMINE VARIABLES=gpa sleep_hours social_media_hours
+  /PLOT BOXPLOT HISTOGRAM NPPLOT
+  /STATISTICS DESCRIPTIVES EXTREME
+  /CINTERVAL 95.</code></pre>
+<h2 id="mistakes">Τα 5 πιο συχνά λάθη</h2>
+<ol>
+<li><strong>Έλεγχος σε όλο το δείγμα αντί για κάθε ομάδα.</strong> Για t-test, η κανονικότητα μετράει μέσα σε κάθε ομάδα. Βάλτε την ομάδα στο Factor List.</li>
+<li><strong>Εμπιστεύεστε μόνο το p.</strong> Κοιτάτε πάντα το ιστόγραμμα και το Q-Q plot.</li>
+<li><strong>Σβήνετε ακραίες τιμές για να βγει σημαντικό.</strong> Σβήνετε μόνο πραγματικά λάθη, και το γράφετε.</li>
+<li><strong>Πανικός με μεγάλα δείγματα.</strong> Με 200+ άτομα, t-test και ANOVA αντέχουν σε ήπια ασυμμετρία.</li>
+<li><strong>Kolmogorov-Smirnov σε μικρό n.</strong> Το Shapiro-Wilk είναι πιο ισχυρό. Γράψτε το Shapiro-Wilk.</li>
+</ol>
+<h2 id="exercises">Εξάσκηση: 3 ασκήσεις με λύσεις</h2>
+<div class="ex"><h3>Άσκηση 1. Είναι κανονική η ανησυχία;</h3><p>Τρέξτε Explore για το <em>anxiety</em> (GAD-7, 0 έως 21) με normality plots. Τι λέει το Shapiro-Wilk και τι θα κάνατε;</p><details class="q"><summary>Δείτε τη λύση</summary><p>Shapiro-Wilk W = 0,984, <strong>p = .009</strong>: τυπικά όχι κανονική. Όμως η ασυμμετρία είναι μόνο 0,18 και το ιστόγραμμα φαίνεται αρκετά συμμετρικό. Με 240 άτομα είναι μια μικρή, αθώα απόκλιση. Και οι δύο επιλογές στέκουν: παραμετρικό τεστ (αντέχει με αυτό το n) ή, για σιγουριά, μη παραμετρικό. Γράψτε ποιο και γιατί.</p></details></div><div class="ex"><h3>Άσκηση 2. Ποιος είναι ο ακραίος φοιτητής;</h3><p>Στο Extreme Values για τα social media, ποια γραμμή έχει την υψηλότερη τιμή;</p><details class="q"><summary>Δείτε τη λύση</summary><p>Case number <strong>1</strong>, με 13,4 ώρες την ημέρα. Ελέγξτε το αρχικό ερωτηματολόγιο: αν είναι πραγματικό, κρατήστε τον φοιτητή και χρησιμοποιήστε μη παραμετρικό τεστ.</p></details></div><div class="ex"><h3>Άσκηση 3. Ύπνος</h3><p>Ακολουθεί η διάρκεια ύπνου κανονική κατανομή; Δώστε τα στοιχεία.</p><details class="q"><summary>Δείτε τη λύση</summary><p>Ναι. Shapiro-Wilk W = 0,995, p = .613, ασυμμετρία −0,09, και το ιστόγραμμα έχει σχήμα καμπάνας. Χρησιμοποιήστε παραμετρικά τεστ για τον ύπνο.</p></details></div>
+<h2 id="maths">Για τους περίεργους</h2>
+<details class="q math"><summary>Δείτε τις λεπτομέρειες</summary>
+<p>Η <strong>ασυμμετρία (skewness)</strong> μετράει πόσο στραβά είναι τα δεδομένα: 0 είναι συμμετρικό, θετική σημαίνει μακριά ουρά δεξιά. Πρακτικός κανόνας: διαιρέστε την ασυμμετρία με το τυπικό σφάλμα της. Πάνω από περίπου 2 (ή 3 σε μεγάλα δείγματα) σημαίνει καθαρή ασυμμετρία. Για τα social media: 1,615 / 0,157 = 10,3.</p>
+<p>Το <strong>W του Shapiro-Wilk</strong> είναι κοντά στο 1 όταν τα δεδομένα ταιριάζουν με κανονική κατανομή. Το SPSS το δίνει με την τιμή p· η μηδενική υπόθεση είναι «τα δεδομένα είναι κανονικά».</p>
+<div class="eq">\[ W = \frac{\left(\sum a_i x_{(i)}\right)^2}{\sum (x_i - \bar{x})^2} \]</div>
+</details>
+<h2 id="faq">Συχνές ερωτήσεις</h2><details class="q"><summary>Ποιο τεστ κανονικότητας γράφω;</summary><p>Το Shapiro-Wilk, μαζί με μια περιγραφή του ιστογράμματος ή του Q-Q plot.</p></details><details class="q"><summary>Μπορώ να μετασχηματίσω στραβά δεδομένα;</summary><p>Ναι, για παράδειγμα ένας λογαριθμικός μετασχηματισμός κάνει πιο συμμετρικά δεδομένα με ουρά δεξιά. Όμως τα αποτελέσματα είναι τότε σε λογαριθμική κλίμακα, που εξηγείται δυσκολότερα. Ένα μη παραμετρικό τεστ είναι συχνά πιο απλό.</p></details><details class="q"><summary>Ελέγχω την κανονικότητα των αρχικών δεδομένων στην παλινδρόμηση;</summary><p>Όχι. Στην παλινδρόμηση ελέγχετε τα υπόλοιπα (τα σφάλματα), όχι τις αρχικές μεταβλητές. Δείτε το Μάθημα 8.</p></details><h2 id="refs">Βιβλιογραφία</h2><ul class="refs"><li>Ghasemi, A., &amp; Zahediasl, S. (2012). Normality tests for statistical analysis: A guide for non-statisticians. <em>International Journal of Endocrinology and Metabolism, 10</em>(2), 486–489. https://doi.org/10.5812/ijem.3505</li><li>Shapiro, S. S., &amp; Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). <em>Biometrika, 52</em>(3–4), 591–611. https://doi.org/10.1093/biomet/52.3-4.591</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/perigrafiki-statistiki/">Μάθημα 1: Περιγράψτε τα δεδομένα σας</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/t-test-mann-whitney/">Μάθημα 3: Σύγκριση δύο ομάδων (t-test και Mann-Whitney U)</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Κολλήσατε στην ανάλυση;</h2>
-<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, να το τρέξετε σε SPSS ή R, να ελέγξετε το output και να το γράψετε σωστά. Η ανάλυση μένει δική σας. Δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Στατιστική ανάλυση</a></div>
+<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, μπορούμε να σας βοηθήσουμε με τη στατιστική ανάλυση στο SPSS, ελέγχουμε τα αποτελέσματα και πώς τα γράφετε σωστά. Η ανάλυση παραμένει δική σας. Λάβετε δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Βοήθεια στη στατιστική ανάλυση</a></div>
 </div>
 </div></section>
 

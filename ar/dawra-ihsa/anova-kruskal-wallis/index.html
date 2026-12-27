@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تحليل التباين الأحادي ANOVA في SPSS مع توكي وكروسكال-واليس</title>
-<meta name="description" content="تحليل التباين في SPSS خطوة بخطوة: ليفين، اختبار F، مربع إيتا، ويلش، اختبار توكي البعدي وكروسكال-واليس، بمخرجات حقيقية ومثال APA. درس فيديو مجاني.">
+<title>تحليل التباين الأحادي ANOVA و Kruskal-Wallis في SPSS بشرح مبسّط</title>
+<meta name="description" content="قارن ثلاث مجموعات أو أكثر في SPSS بكلمات بسيطة: ANOVA الأحادي، Levene، Welch، Tukey، مربع إيتا و Kruskal-Wallis، مع الكتابة بأسلوب APA وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/anova-kruskal-wallis/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/anova-kruskal-wallis/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/anova-kruskal-wallis/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/anova-kruskal-wallis/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/anova-kruskal-wallis/">
-<meta property="og:title" content="تحليل التباين الأحادي ANOVA في SPSS مع توكي وكروسكال-واليس">
-<meta property="og:description" content="تحليل التباين في SPSS خطوة بخطوة: ليفين، اختبار F، مربع إيتا، ويلش، اختبار توكي البعدي وكروسكال-واليس، بمخرجات حقيقية ومثال APA. درس فيديو مجاني.">
+<meta property="og:title" content="تحليل التباين الأحادي ANOVA و Kruskal-Wallis في SPSS بشرح مبسّط">
+<meta property="og:description" content="قارن ثلاث مجموعات أو أكثر في SPSS بكلمات بسيطة: ANOVA الأحادي، Levene، Welch، Tukey، مربع إيتا و Kruskal-Wallis، مع الكتابة بأسلوب APA وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/anova-kruskal-wallis/#lesson", "name": "الدرس 3: تحليل التباين ANOVA وكروسكال-واليس", "description": "تحليل التباين في SPSS خطوة بخطوة: ليفين، اختبار F، مربع إيتا، ويلش، اختبار توكي البعدي وكروسكال-واليس، بمخرجات حقيقية ومثال APA. درس فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "يعطي تحليل التباين F(2, 87) = 4.1، p = .02. أي المجموعات تختلف؟", "acceptedAnswer": {"@type": "Answer", "text": "لا يحدد اختبار F ذلك. نجري اختبارًا بعديًا (توكي أو غيمز-هاول) لمعرفة الأزواج المختلفة."}}, {"@type": "Question", "name": "اختبار ليفين دال. ماذا نكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "نتيجة ANOVA ويلش مع اختبار غيمز-هاول البعدي، لأنهما لا يفترضان تساوي التباينات."}}, {"@type": "Question", "name": "لدينا أربع مجموعات ومتغير تابع ملتوٍ. أي اختبار؟", "acceptedAnswer": {"@type": "Answer", "text": "كروسكال-واليس، تليه مقارنات زوجية بقيمة p معدلة."}}, {"@type": "Question", "name": "ماذا لو كان تحليل التباين دالًا ولم يكن أي زوج دالًا؟", "acceptedAnswer": {"@type": "Answer", "text": "يحدث ذلك عندما تتوزع الفروق. نذكر ذلك بأمانة مع المتوسطات وفترات الثقة."}}, {"@type": "Question", "name": "مربع إيتا أم مربع أوميغا؟", "acceptedAnswer": {"@type": "Answer", "text": "مربع أوميغا أقل تحيزًا في العينات الصغيرة. يعرض SPSS الاثنين؛ التزم بأحدهما."}}, {"@type": "Question", "name": "الأشخاص أنفسهم ثلاث مرات؟", "acceptedAnswer": {"@type": "Answer", "text": "تحليل التباين للقياسات المتكررة (Analyze › General Linear Model › Repeated Measures) أو اختبار فريدمان."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 3: تحليل التباين ANOVA وكروسكال-واليس", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/anova-kruskal-wallis/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/anova-kruskal-wallis/#lesson", "name": "الدرس 5: قارن ثلاث مجموعات أو أكثر", "description": "قارن ثلاث مجموعات أو أكثر في SPSS بكلمات بسيطة: ANOVA الأحادي، Levene، Welch، Tukey، مربع إيتا و Kruskal-Wallis، مع الكتابة بأسلوب APA وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT30M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Tukey أم Bonferroni؟", "acceptedAnswer": {"@type": "Answer", "text": "صُمم Tukey لمقارنة كل الأزواج وهو أقوى قليلًا. Bonferroni مناسب وشائع جدًا. اذكر أيهما استخدمت."}}, {"@type": "Question", "name": "ماذا لو كانت أحجام مجموعاتي مختلفة جدًا؟", "acceptedAnswer": {"@type": "Answer", "text": "يظل ANOVA صالحًا. وإذا اختلف التباعد أيضًا، فاستخدم Welch و Games-Howell."}}, {"@type": "Question", "name": "هل يمكنني مقارنة المجموعات حسب عاملين معًا؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم: ANOVA الثنائي (Analyze › General Linear Model › Univariate)، مثلًا البرنامج والجنس معًا."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 5: قارن ثلاث مجموعات أو أكثر", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/anova-kruskal-wallis/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="تحليل التباين الأحادي ANOVA في SPSS مع توكي وكروسكال-واليس">
-<meta name="twitter:description" content="تحليل التباين في SPSS خطوة بخطوة: ليفين، اختبار F، مربع إيتا، ويلش، اختبار توكي البعدي وكروسكال-واليس، بمخرجات حقيقية ومثال APA. درس فيديو مجاني.">
+<meta name="twitter:title" content="تحليل التباين الأحادي ANOVA و Kruskal-Wallis في SPSS بشرح مبسّط">
+<meta name="twitter:description" content="قارن ثلاث مجموعات أو أكثر في SPSS بكلمات بسيطة: ANOVA الأحادي، Levene، Welch، Tukey، مربع إيتا و Kruskal-Wallis، مع الكتابة بأسلوب APA وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,53 +351,79 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 3: تحليل التباين ANOVA وكروسكال-واليس</div>
-<h1>الدرس 3: تحليل التباين ANOVA وكروسكال-واليس</h1>
-<p>عند وجود ثلاث مجموعات أو أكثر، يرفع تكرار اختبار t احتمال النتيجة الإيجابية الكاذبة. يختبر تحليل التباين وكروسكال-واليس جميع المجموعات معًا، ثم تُظهر الاختبارات البعدية أي المجموعات تختلف.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 3 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 5: قارن ثلاث مجموعات أو أكثر</div>
+<h1>الدرس 5: قارن ثلاث مجموعات أو أكثر (ANOVA و Kruskal-Wallis)</h1>
+<p>ثلاثة برامج، أربعة مستشفيات، خمس فئات عمرية: عندما تقارن متوسطات أكثر من مجموعتين تحتاج إلى ANOVA، أو شريكه Kruskal-Wallis. يشرح هذا الدرس الاثنين في SPSS بكلمات بسيطة.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 5 من 13 · نحو 30 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>لماذا لا نكرر اختبار t؟</strong> مع ثلاث مجموعات نحتاج ثلاثة اختبارات، فيرتفع احتمال نتيجة إيجابية كاذبة واحدة على الأقل فوق 5% بوضوح.</li><li><strong>تحليل التباين الأحادي.</strong> يقارن متوسطات 3 مجموعات مستقلة أو أكثر. قيمة F الدالة تعني أن مجموعة واحدة على الأقل تختلف، دون تحديدها.</li><li><strong>الاختبارات البعدية.</strong> توكي عندما تتشابه التباينات، وغيمز-هاول عندما تختلف. إذا كان اختبار ليفين دالًا نكتب أيضًا نتيجة ANOVA ويلش.</li><li><strong>كروسكال-واليس.</strong> البديل القائم على الرتب للبيانات الملتوية أو الترتيبية، تليه مقارنات زوجية بقيمة p معدلة (مثل بونفيروني).</li><li><strong>حجم الأثر.</strong> نكتب مربع إيتا (أو مربع أوميغا) مع F(df1, df2) و p.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>درجات التوتر لـ 90 طالبًا في ثلاثة برامج (أ وب وج)، 30 في كل برنامج. وللمتغير الملتوي نستخدم ساعات وسائل التواصل.</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l3-anova-dialog.jpg" width="1100" height="542" loading="lazy" alt="Analyze › Compare Means and Proportions › One-Way ANOVA: المتغير في Dependent List والبرنامج في Factor مع تحديد حجم الأثر."><figcaption>Analyze › Compare Means and Proportions › One-Way ANOVA: المتغير في Dependent List والبرنامج في Factor مع تحديد حجم الأثر.</figcaption></figure><figure class="sx"><img src="/assets/course/l3-anova-table.jpg" width="1081" height="329" loading="lazy" alt="جدول ANOVA: قيمة F ودرجات الحرية و p."><figcaption>جدول ANOVA: قيمة F ودرجات الحرية و p.</figcaption></figure><figure class="sx"><img src="/assets/course/l3-post-hoc-tukey.jpg" width="1100" height="669" loading="lazy" alt="اختبار توكي البعدي: أي أزواج البرامج تختلف."><figcaption>اختبار توكي البعدي: أي أزواج البرامج تختلف.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>المتوسطات:</strong> أ 53.23، ب 47.33، ج 44.83.</li><li><strong>ليفين:</strong> p = .414، التباينات متقاربة؛ نستخدم F المعتاد وتوكي.</li><li><strong>تحليل التباين:</strong> F(2, 87) = 5.97، p = .004. يختلف برنامج واحد على الأقل.</li><li><strong>حجم الأثر:</strong> مربع إيتا = .12، فترة ثقة [.02، .24]. وأعطى ويلش النتيجة نفسها (F = 6.63، p = .003).</li><li><strong>توكي:</strong> يختلف أ عن ج بـ 8.40 نقطة (p = .003)؛ أ مع ب (p = .053) وب مع ج (p = .578) لا.</li><li><strong>كروسكال-واليس</strong> لساعات وسائل التواصل: H(2) = 0.73، p = .695، فلا حاجة لاختبارات بعدية.</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">اختلف التوتر بين البرامج، F(2, 87) = 5.97، p = .004، η² = .12. وأظهرت اختبارات توكي البعدية توترًا أعلى في البرنامج أ مقارنة بالبرنامج ج (فرق المتوسطات = 8.40، p = .003)، ولم تكن الفروق الأخرى دالة.</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>التوقف عند F دالة دون اختبارات بعدية.</li><li>إجراء اختبارات t منفصلة كثيرة بدل تحليل التباين.</li><li>استخدام توكي مع تباينات مختلفة: الأفضل غيمز-هاول وتحليل ويلش.</li></ul>
-<h2>أي اختبار لثلاث مجموعات أو أكثر؟</h2>
-<div class="tw"><table class="tt"><thead><tr><th>التصميم</th><th>توزيع طبيعي تقريبًا</th><th>بيانات ملتوية أو ترتيبية أو عينة صغيرة</th></tr></thead><tbody><tr><th>3 مجموعات مستقلة أو أكثر</th><td>ANOVA أحادي (ويلش إذا اختلفت التباينات)</td><td>كروسكال-واليس H</td></tr><tr><th>الأشخاص أنفسهم، 3 قياسات أو أكثر</th><td>ANOVA للقياسات المتكررة</td><td>اختبار فريدمان</td></tr><tr><th>بعد ذلك</th><td>اختبار توكي أو غيمز-هاول البعدي</td><td>مقارنات زوجية بقيمة p معدلة</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › Compare Means and Proportions › <strong>One-Way ANOVA</strong>.</li><li>ننقل المتغير التابع إلى <strong>Dependent List</strong> والمجموعة إلى <strong>Factor</strong>.</li><li><strong>Options</strong>: نحدد Descriptive و Homogeneity of variance test و Welch.</li><li><strong>Post Hoc</strong>: نحدد Tukey و Games-Howell ونقرأ ما يناسب نتيجة ليفين.</li><li>لكروسكال-واليس: Analyze › Nonparametric Tests › <strong>Independent Samples</strong> ثم نفتح عرض النموذج لرؤية المقارنات الزوجية بقيمة p معدلة.</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code>m &lt;- aov(score ~ group, data = df)
-summary(m)                                   # F and p
-TukeyHSD(m)                                  # post hoc
-oneway.test(score ~ group, data = df)        # Welch ANOVA
 
-kruskal.test(score ~ group, data = df)       # Kruskal-Wallis
-pairwise.wilcox.test(df$score, df$group,
-                     p.adjust.method = &quot;bonferroni&quot;)</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>يعطي تحليل التباين F(2, 87) = 4.1، p = .02. أي المجموعات تختلف؟</summary><p><strong>اعرض الإجابة:</strong> لا يحدد اختبار F ذلك. نجري اختبارًا بعديًا (توكي أو غيمز-هاول) لمعرفة الأزواج المختلفة.</p></details>
-<details class="q"><summary>اختبار ليفين دال. ماذا نكتب؟</summary><p><strong>اعرض الإجابة:</strong> نتيجة ANOVA ويلش مع اختبار غيمز-هاول البعدي، لأنهما لا يفترضان تساوي التباينات.</p></details>
-<details class="q"><summary>لدينا أربع مجموعات ومتغير تابع ملتوٍ. أي اختبار؟</summary><p><strong>اعرض الإجابة:</strong> كروسكال-واليس، تليه مقارنات زوجية بقيمة p معدلة.</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>ماذا لو كان تحليل التباين دالًا ولم يكن أي زوج دالًا؟</summary><p>يحدث ذلك عندما تتوزع الفروق. نذكر ذلك بأمانة مع المتوسطات وفترات الثقة.</p></details>
-<details class="q"><summary>مربع إيتا أم مربع أوميغا؟</summary><p>مربع أوميغا أقل تحيزًا في العينات الصغيرة. يعرض SPSS الاثنين؛ التزم بأحدهما.</p></details>
-<details class="q"><summary>الأشخاص أنفسهم ثلاث مرات؟</summary><p>تحليل التباين للقياسات المتكررة (Analyze › General Linear Model › Repeated Measures) أو اختبار فريدمان.</p></details>
-<h2>تدرّب</h2>
-<p>خطط لحجم المجموعات باستخدام <a href="/tools/sample-size-calculator/">حاسبة حجم العينة</a> المجانية، واقرأ دليل <a href="/ar/dalil/tahlil-ihsai-spss/">التحليل الإحصائي في SPSS</a>.</p>
-<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/ikhtibar-t-mann-whitney/">الدرس 2: اختبار t واختبار مان-ويتني</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/kay-tarbi-fisher/">الدرس 4: اختبار كاي تربيع واختبار فيشر</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+<div class="lo"><h2>الدرس كله في 30 ثانية</h2><ul><li>ثلاث مجموعات مختلفة أو أكثر: <strong>ANOVA الأحادي</strong> (بيانات تشبه الجرس) أو <strong>Kruskal-Wallis</strong> (بيانات ملتوية).</li><li>يسأل ANOVA أولًا سؤالًا واحدًا: <strong>هل يوجد أي فرق؟</strong></li><li>فقط إذا كانت الإجابة نعم، يخبرك <strong>اختبار بعدي</strong> (Tukey) <strong>أي</strong> المجموعات تختلف.</li><li>اكتب المتوسطات و F و df و p وحجم الأثر <strong>η²</strong>.</li></ul></div>
+
+<h2 id="data">ما الذي تحتاجه</h2>
+<p>برنامج IBM SPSS Statistics وملف التدريب المجاني. كل دروس الدورة تستخدم الملف نفسه، فتنقر معنا وتحصل على أرقامنا نفسها تمامًا. يضم الملف 240 طالبًا في ثلاثة برامج (A وB وC)، مع درجات التوتر والقلق والنوم واستخدام وسائل التواصل الاجتماعي وإجابات استبيان والمعدل الدراسي.</p>
+<p class="note">البيانات مصنوعة لأغراض التعليم. ليسوا طلابًا حقيقيين.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>حمّل ملف التدريب (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<p>افتحه في SPSS من <strong>File › Open › Data</strong>.</p>
+<h2 id="words">أربع كلمات تحتاجها أولًا</h2>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody><tr><th>ANOVA</th><td>تحليل التباين. اختبار واحد يقارن متوسطات ثلاث مجموعات أو أكثر في وقت واحد.</td><td>التوتر في البرامج A و B و C.</td></tr><tr><th>F</th><td>رقم ANOVA: مدى اختلاف متوسطات المجموعات مقارنة باختلاف الأشخاص داخل كل مجموعة. الإشارة مقسومة على الضجيج.</td><td>F قريب من 1: لا فرق حقيقي. F كبير: المجموعات مختلفة.</td></tr><tr><th>اختبار بعدي (post hoc)</th><td>بعد أن يقول ANOVA «يوجد فرق في مكان ما»، يجد هذا الاختبار <em>أي</em> المجموعات تختلف.</td><td>Tukey: A مع B، و A مع C، و B مع C.</td></tr><tr><th>مربع إيتا (η²)</th><td>حجم الأثر في ANOVA: نسبة الفروق بين الأشخاص التي تفسرها المجموعات.</td><td>η² = .05 تعني 5%. صغير .01، متوسط .06، كبير .14.</td></tr></tbody></table></div>
+<h2 id="why">لماذا لا نجري ثلاثة اختبارات t فقط؟</h2>
+<p>مع ثلاث مجموعات ستحتاج إلى ثلاثة اختبارات t (A مع B، و A مع C، و B مع C). لكل اختبار احتمال 5% لإنذار كاذب، فيرتفع الاحتمال معًا إلى نحو 14%. يسأل ANOVA <strong>سؤالًا واحدًا</strong> أولًا: هل يوجد أي فرق؟ وفقط إذا كانت الإجابة نعم تنظر إلى الأزواج، مع تصحيح.</p>
+<div class="rule"><p><strong>اختر اختبارك:</strong> 3 مجموعات مستقلة أو أكثر + بيانات تشبه الجرس ← <strong>ANOVA الأحادي</strong>. بيانات ملتوية أو تقديرات ← <strong>Kruskal-Wallis</strong>.</p></div>
+<h2 id="run">الخطوة 1. شغّل ANOVA</h2>
+<p><strong>السؤال:</strong> هل يختلف التوتر في بداية الفصل الدراسي بين البرامج A و B و C؟</p>
+<ol class="steps"><li>انقر <strong>Analyze › Compare Means and Proportions › One-Way ANOVA</strong>.</li><li>انقل <em>Stress score, start of semester</em> إلى <strong>Dependent List</strong> و<em>Study programme</em> إلى <strong>Factor</strong>.</li><li>حدد <strong>Estimate effect size for overall tests</strong>.</li><li>انقر <strong>Post Hoc</strong>: حدد <strong>Tukey</strong> و<strong>Games-Howell</strong>. Continue.</li><li>انقر <strong>Options</strong>: حدد Descriptive و<strong>Homogeneity of variance test</strong> و<strong>Welch</strong>. Continue ثم OK.</li></ol>
+<h2 id="read">الخطوة 2. اقرأ النتيجة</h2>
+<figure class="sx"><a href="/assets/course/v2/l5-descriptives.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-descriptives.jpg" width="760" height="229" loading="lazy" alt="Descriptives في SPSS: A 54.19، B 50.71، C 49.21."></a><figcaption>Descriptives: متوسط كل برنامج.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l5-levene.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-levene.jpg" width="760" height="174" loading="lazy" alt="اختبار Levene في SPSS: 1.173، p = .311."></a><figcaption>اختبار Levene: هل المجموعات متساوية في التباعد؟ اقرأ السطر الأول (Based on Mean).</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l5-anova.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-anova.jpg" width="627" height="182" loading="lazy" alt="ANOVA في SPSS: F(2, 237) = 6.350، p = .002."></a><figcaption>جدول ANOVA: F و Sig.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l5-effect-sizes.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-effect-sizes.jpg" width="760" height="229" loading="lazy" alt="أحجام الأثر لـ ANOVA في SPSS: مربع إيتا .051."></a><figcaption>حجم الأثر: مربع إيتا.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>المتوسطات</h3><p>A <strong>54.19</strong>، B <strong>50.71</strong>، C <strong>49.21</strong>.</p></div><div><span class="n">2</span><h3>Levene</h3><p>Sig. = .311، أكبر من .05: المجموعات متساوية في التباعد. ANOVA العادي مناسب.</p></div><div><span class="n">3</span><h3>قيمة p</h3><p>F(2, 237) = <strong>6.35</strong>، Sig. = <strong>.002</strong>. البرامج مختلفة.</p></div><div><span class="n">4</span><h3>الحجم</h3><p>η² = <strong>.051</strong>: يفسّر البرنامج نحو 5% من الفروق في التوتر. صغير إلى متوسط.</p></div></div><div class="rule"><p>Levene <strong>أكبر من .05</strong> ← ANOVA العادي و<strong>Tukey</strong>. Levene <strong>أقل من .05</strong> ← ANOVA بطريقة <strong>Welch</strong> (جدول Robust Tests) و<strong>Games-Howell</strong>.</p></div>
+<p>هنا يتفق Welch على أي حال: F(2, 157.56) = 6.41، p = .002.</p>
+<h2 id="posthoc">الخطوة 3. أي البرامج تختلف؟ (الاختبار البعدي)</h2>
+<figure class="sx"><a href="/assets/course/v2/l5-multiple-comparisons.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-multiple-comparisons.jpg" width="760" height="429" loading="lazy" alt="المقارنات المتعددة Tukey و Games-Howell في SPSS."></a><figcaption>Multiple Comparisons. اقرأ أسطر Tukey HSD. النجمة (*) تشير إلى الأزواج الدالة.</figcaption></figure>
+<ul>
+<li><strong>A مع B:</strong> فرق 3.48 نقطة، p = .042. مختلفان.</li>
+<li><strong>A مع C:</strong> فرق 4.98 نقطة، p = .002. مختلفان.</li>
+<li><strong>B مع C:</strong> فرق 1.50 نقطة، p = .548. <strong>غير</strong> مختلفين.</li>
+</ul>
+<p>بكلمات بسيطة: البرنامج A أكثر توترًا من B و C، والبرنامجان B و C متشابهان.</p>
+<blockquote class="apa">أظهر تحليل ANOVA الأحادي أن التوتر في بداية الفصل الدراسي اختلف بين البرامج، F(2, 237) = 6.35، p = .002، η² = .05. وأشارت اختبارات Tukey البعدية إلى أن طلاب البرنامج A (M = 54.19، SD = 8.59) أفادوا بتوتر أعلى من طلاب البرنامج B (M = 50.71، SD = 8.80؛ p = .042) والبرنامج C (M = 49.21، SD = 9.75؛ p = .002)، بينما لم يختلف البرنامجان B و C (p = .548).</blockquote>
+<h2 id="kw">الخطوة 4. الشريك اللامعلمي: Kruskal-Wallis</h2>
+<p>استخدام وسائل التواصل ملتوٍ (الدرس 2)، لذلك نقارن البرامج الثلاثة باختبار Kruskal-Wallis. إنه يرتب الطلاب الـ 240 كلهم ويقارن متوسط رتبة كل مجموعة.</p>
+<ol class="steps"><li>انقر <strong>Analyze › Nonparametric Tests › Legacy Dialogs › K Independent Samples</strong>.</li><li>انقل <em>Social media per day</em> إلى Test Variable List و<em>Study programme</em> إلى Grouping Variable.</li><li>انقر <strong>Define Range</strong>: الحد الأدنى 1، والحد الأقصى 3. أبقِ <strong>Kruskal-Wallis H</strong> محددًا. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l5-kruskal-ranks.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-kruskal-ranks.jpg" width="544" height="159" loading="lazy" alt="رتب Kruskal-Wallis في SPSS: 123.09، 118.41، 120.00."></a><figcaption>متوسط الرتب لكل برنامج.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l5-kruskal-test.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l5-kruskal-test.jpg" width="343" height="186" loading="lazy" alt="اختبار Kruskal-Wallis في SPSS: H = .188، df = 2، p = .910."></a><figcaption>Kruskal-Wallis H و df و Asymp. Sig.</figcaption></figure>
+<p>متوسطات الرتب 123.09 و118.41 و120.00 متقاربة جدًا. H(2) = 0.19، p = .910: <strong>لا فرق</strong> في استخدام وسائل التواصل بين البرامج. ولأن الاختبار الكلي غير دال، تتوقف هنا: لا اختبارات زوجية.</p>
+<blockquote class="apa">لم يختلف الاستخدام اليومي لوسائل التواصل بين البرامج، Kruskal-Wallis H(2) = 0.19، p = .910.</blockquote>
+<h2 id="syntax">اختصار: انسخ والصق</h2>
+<pre dir="ltr"><code>ONEWAY stress_pre BY programme
+  /ES=OVERALL
+  /STATISTICS DESCRIPTIVES HOMOGENEITY WELCH
+  /POSTHOC=TUKEY GH ALPHA(0.05).
+NPAR TESTS /K-W=social_media_hours BY programme(1 3).</code></pre>
+<h2 id="mistakes">الأخطاء الخمسة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>عدة اختبارات t بدل ANOVA.</strong> اختبارات أكثر تعني إنذارات كاذبة أكثر.</li>
+<li><strong>اختبارات بعدية بعد ANOVA غير دال.</strong> إذا قال الاختبار الكلي لا، فتوقف.</li>
+<li><strong>تجاهل Levene.</strong> إذا كانت Sig. &lt; .05، اكتب Welch و Games-Howell.</li>
+<li><strong>قيم p فقط.</strong> اكتب متوسطات المجموعات و F و df و p و η².</li>
+<li><strong>ANOVA لبيانات قبل وبعد.</strong> الأشخاص أنفسهم عبر الزمن يحتاجون إلى القياسات المتكررة (الدرس 4).</li>
+</ol>
+<h2 id="exercises">تدرّب: تمرينان مع الحلول</h2>
+<div class="ex"><h3>التمرين 1. الدرجات حسب البرنامج</h3><p>شغّل ANOVA أحاديًا للمتغير <em>gpa</em> حسب <em>programme</em> مع Tukey. اكتب النتيجة.</p><details class="q"><summary>اعرض الحل</summary><p>المتوسطات: A 6.45، B 6.90، C 6.99. Levene p = .175 (مناسب). F(2, 237) = 5.25، <strong>p = .006</strong>، η² = .04. Tukey: A أدنى من B (p = .034) ومن C (p = .008)؛ و B و C متشابهان (p = .857).</p><blockquote class="apa">اختلف المعدل الدراسي بين البرامج، F(2, 237) = 5.25، p = .006، η² = .04. كانت درجات طلاب البرنامج A (M = 6.45، SD = 1.05) أدنى من درجات طلاب البرنامج B (M = 6.90، SD = 1.09؛ p = .034) والبرنامج C (M = 6.99، SD = 1.21؛ p = .008).</blockquote></details></div><div class="ex"><h3>التمرين 2. القلق حسب البرنامج</h3><p>القلق (GAD-7) مجموع استبيان. قارن البرامج الثلاثة باختبار Kruskal-Wallis.</p><details class="q"><summary>اعرض الحل</summary><p>متوسطات الرتب: A 131.19، B 118.53، C 111.78. H(2) = 3.25، <strong>p = .197</strong>: لا فرق دال. لا تُجرِ اختبارات زوجية.</p></details></div>
+<h2 id="maths">للفضوليين: المعادلات</h2>
+<details class="q math"><summary>اعرض المعادلات</summary>
+<p>يقسم ANOVA التباين الكلي إلى تباين «بين المجموعات» وتباين «داخل المجموعات».</p>
+<div class="eq" dir="ltr">\[ F = \frac{MS_{between}}{MS_{within}} = \frac{SS_{between}/(k-1)}{SS_{within}/(N-k)} = \frac{1042.03/2}{19445.96/237} = \frac{521.02}{82.05} = 6.35 \]</div>
+<div class="eq" dir="ltr">\[ \eta^2 = \frac{SS_{between}}{SS_{total}} = \frac{1042.03}{20488.00} = 0.051 \]</div>
+<p>k عدد المجموعات (3) و N عدد الأشخاص (240).</p>
+</details>
+<h2 id="faq">أسئلة شائعة</h2><details class="q"><summary>Tukey أم Bonferroni؟</summary><p>صُمم Tukey لمقارنة كل الأزواج وهو أقوى قليلًا. Bonferroni مناسب وشائع جدًا. اذكر أيهما استخدمت.</p></details><details class="q"><summary>ماذا لو كانت أحجام مجموعاتي مختلفة جدًا؟</summary><p>يظل ANOVA صالحًا. وإذا اختلف التباعد أيضًا، فاستخدم Welch و Games-Howell.</p></details><details class="q"><summary>هل يمكنني مقارنة المجموعات حسب عاملين معًا؟</summary><p>نعم: ANOVA الثنائي (Analyze › General Linear Model › Univariate)، مثلًا البرنامج والجنس معًا.</p></details><h2 id="refs">المراجع</h2><ul class="refs" dir="ltr"><li>Kruskal, W. H., &amp; Wallis, W. A. (1952). Use of ranks in one-criterion variance analysis. <em>Journal of the American Statistical Association, 47</em>(260), 583–621. https://doi.org/10.1080/01621459.1952.10483441</li><li>Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. <em>Frontiers in Psychology, 4</em>, 863. https://doi.org/10.3389/fpsyg.2013.00863</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/ikhtibarat-muzdawaja/">الدرس 4: الأشخاص أنفسهم، قيسوا مرة أخرى</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/kay-tarbi-fisher/">الدرس 6: قارن النسب المئوية</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 

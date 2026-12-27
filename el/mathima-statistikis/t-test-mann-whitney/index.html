@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>t-test στο SPSS και Mann-Whitney: βήμα βήμα με ερμηνεία</title>
-<meta name="description" content="Ανεξάρτητο και ζευγαρωτό t-test, Mann-Whitney και Wilcoxon στο SPSS: Levene, Cohen&#x27;s d, ερμηνεία, γραφή κατά APA και συχνά λάθη. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<title>t-test και Mann-Whitney U στο SPSS, Απλά Εξηγημένα</title>
+<meta name="description" content="Συγκρίνετε δύο ομάδες στο SPSS με απλά λόγια: πότε t-test και πότε Mann-Whitney U, ποιους 4 αριθμούς διαβάζετε και πώς τους γράφετε σε APA, με δωρεάν αρχείο και ασκήσεις.">
 <link rel="canonical" href="https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/t-test-mann-whitney/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/t-test-mann-whitney/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/">
-<meta property="og:title" content="t-test στο SPSS και Mann-Whitney: βήμα βήμα με ερμηνεία">
-<meta property="og:description" content="Ανεξάρτητο και ζευγαρωτό t-test, Mann-Whitney και Wilcoxon στο SPSS: Levene, Cohen&#x27;s d, ερμηνεία, γραφή κατά APA και συχνά λάθη. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta property="og:title" content="t-test και Mann-Whitney U στο SPSS, Απλά Εξηγημένα">
+<meta property="og:description" content="Συγκρίνετε δύο ομάδες στο SPSS με απλά λόγια: πότε t-test και πότε Mann-Whitney U, ποιους 4 αριθμούς διαβάζετε και πώς τους γράφετε σε APA, με δωρεάν αρχείο και ασκήσεις.">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/#lesson", "name": "Μάθημα 2: t-test και Mann-Whitney U", "description": "Ανεξάρτητο και ζευγαρωτό t-test, Mann-Whitney και Wilcoxon στο SPSS: Levene, Cohen's d, ερμηνεία, γραφή κατά APA και συχνά λάθη. Πραγματικά αποτελέσματα, δωρεάν βίντεο.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Το Levene δίνει p = .01. Ποια γραμμή του πίνακα t-test διαβάζουμε στο SPSS;", "acceptedAnswer": {"@type": "Answer", "text": "Τη γραμμή «Equal variances not assumed» (Welch t-test), επειδή οι διακυμάνσεις των δύο ομάδων διαφέρουν."}}, {"@type": "Question", "name": "Συγκρίνουμε σκορ πόνου (0 έως 10) σε δύο ομάδες των 12 ασθενών και τα δεδομένα είναι ασύμμετρα. Ποιο τεστ;", "acceptedAnswer": {"@type": "Answer", "text": "Mann-Whitney U, με διάμεσο και IQR, γιατί το δείγμα είναι μικρό, η κλίμακα διατακτική και τα δεδομένα ασύμμετρα."}}, {"@type": "Question", "name": "Μετράμε το άγχος των ίδιων φοιτητών πριν και μετά από ένα σεμινάριο. Ποια τεστ ταιριάζουν;", "acceptedAnswer": {"@type": "Answer", "text": "t-test ζευγών αν οι διαφορές έχουν περίπου κανονική κατανομή, αλλιώς Wilcoxon signed-rank."}}, {"@type": "Question", "name": "Τι σημαίνει «Equal variances not assumed»;", "acceptedAnswer": {"@type": "Answer", "text": "Είναι το Welch t-test, που δεν προϋποθέτει ίσες διακυμάνσεις. Το χρησιμοποιούμε όταν το Levene είναι σημαντικό· πολλοί το προτιμούν εξ ορισμού."}}, {"@type": "Question", "name": "Γίνεται t-test με μικρές ομάδες;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, αν τα δεδομένα κάθε ομάδας είναι περίπου κανονικά. Με μικρά, ασύμμετρα δείγματα χρησιμοποιούμε Mann-Whitney U ή Wilcoxon."}}, {"@type": "Question", "name": "Μονόπλευρο ή αμφίπλευρο p;", "acceptedAnswer": {"@type": "Answer", "text": "Αμφίπλευρο, εκτός αν η κατευθυντική υπόθεση είχε οριστεί εκ των προτέρων."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 2: t-test και Mann-Whitney U", "item": "https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/#lesson", "name": "Μάθημα 3: Σύγκριση δύο ομάδων (t-test και Mann-Whitney U)", "description": "Συγκρίνετε δύο ομάδες στο SPSS με απλά λόγια: πότε t-test και πότε Mann-Whitney U, ποιους 4 αριθμούς διαβάζετε και πώς τους γράφετε σε APA, με δωρεάν αρχείο και ασκήσεις.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT30M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Μπορώ να διαβάζω πάντα την κάτω γραμμή (Welch);", "acceptedAnswer": {"@type": "Answer", "text": "Ναι. Πολλοί στατιστικοί το προτείνουν, γιατί δουλεύει όταν το άπλωμα διαφέρει και δεν χάνει σχεδόν τίποτα όταν είναι ίδιο. Απλώς γράψτε στη μεθοδολογία ότι χρησιμοποιήσατε το Welch's t-test."}}, {"@type": "Question", "name": "Οι ομάδες μου έχουν μόνο 15 άτομα η καθεμία. Επιτρέπεται t-test;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, αν το boxplot φαίνεται λογικά συμμετρικό χωρίς τρελές τιμές. Αλλιώς, χρησιμοποιήστε Mann-Whitney."}}, {"@type": "Question", "name": "Μονόπλευρο ή δίπλευρο p;", "acceptedAnswer": {"@type": "Answer", "text": "Δίπλευρο, σχεδόν πάντα. Μονόπλευρο μόνο αν γράψατε πριν μαζέψετε τα δεδομένα ότι η διαφορά μπορεί να πάει μόνο προς μία κατεύθυνση."}}, {"@type": "Question", "name": "Τι γίνεται αν το p είναι ακριβώς .05;", "acceptedAnswer": {"@type": "Answer", "text": "Το όριο .05 είναι σύμβαση, όχι μαγεία. Γράψτε το ακριβές p, το διάστημα εμπιστοσύνης και το μέγεθος επίδρασης, και περιγράψτε το αποτέλεσμα με ειλικρίνεια."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 3: Σύγκριση δύο ομάδων (t-test και Mann-Whitney U)", "item": "https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,10 +569,11 @@ pre{border-radius:6px!important}
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-el.jpg">
 <meta property="og:site_name" content="Review Consulting">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="t-test στο SPSS και Mann-Whitney: βήμα βήμα με ερμηνεία">
-<meta name="twitter:description" content="Ανεξάρτητο και ζευγαρωτό t-test, Mann-Whitney και Wilcoxon στο SPSS: Levene, Cohen&#x27;s d, ερμηνεία, γραφή κατά APA και συχνά λάθη. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta name="twitter:title" content="t-test και Mann-Whitney U στο SPSS, Απλά Εξηγημένα">
+<meta name="twitter:description" content="Συγκρίνετε δύο ομάδες στο SPSS με απλά λόγια: πότε t-test και πότε Mann-Whitney U, ποιους 4 αριθμούς διαβάζετε και πώς τους γράφετε σε APA, με δωρεάν αρχείο και ασκήσεις.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/el/mathima-statistikis/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Μαθήματα Στατιστικής</span></a><a href="/portal/?lang=el"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,53 +581,233 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 2: t-test και Mann-Whitney U</div>
-<h1>Μάθημα 2: t-test και Mann-Whitney U</h1>
-<p>Η σύγκριση δύο ομάδων είναι η πιο συχνή ανάλυση σε μια διπλωματική. Σε αυτό το μάθημα βλέπουμε πώς διαλέγουμε ανάμεσα στο t-test και στα μη παραμετρικά αντίστοιχα, πώς τα τρέχουμε σε SPSS και R και πώς τα αναφέρουμε σωστά.</p>
-<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 2 από 9</div>
+<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 3: Σύγκριση δύο ομάδων</div>
+<h1>Μάθημα 3: Σύγκριση δύο ομάδων (t-test και Mann-Whitney U)</h1>
+<p>Έχετε δύο ομάδες ανθρώπων και έναν αριθμό για κάθε άτομο. Διαφέρουν πραγματικά οι ομάδες ή είναι απλώς τύχη; Αυτό το μάθημα το απαντά με απλά λόγια, ένα κλικ τη φορά στο SPSS. Δεν χρειάζονται μαθηματικές γνώσεις.</p>
+<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 3 από 13 · Περίπου 30 λεπτά · Λογισμικό: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Τα βασικά σημεία</h2>
-<ol><li><strong>Ανεξάρτητες ή εξαρτημένες μετρήσεις;</strong> Δύο διαφορετικές ομάδες ατόμων: τεστ ανεξάρτητων δειγμάτων. Τα ίδια άτομα μετρημένα δύο φορές: τεστ ζευγών.</li><li><strong>t-test.</strong> Συγκρίνει μέσους όρους. Χρειάζεται συνεχή μεταβλητή με περίπου κανονική κατανομή σε κάθε ομάδα (ή αρκετά μεγάλες ομάδες).</li><li><strong>Welch.</strong> Όταν οι διακυμάνσεις διαφέρουν (Levene p &lt; .05), διαβάζουμε τη γραμμή «Equal variances not assumed». Πολλοί στατιστικοί χρησιμοποιούν το Welch εξ ορισμού.</li><li><strong>Mann-Whitney U.</strong> Η επιλογή με βαθμίδες για ασύμμετρα δεδομένα, διατακτικές κλίμακες ή μικρά δείγματα. Αναφέρουμε διάμεσο και IQR, όχι μέσο όρο.</li><li><strong>Μέγεθος επίδρασης.</strong> Cohen's d για το t-test και r (Z διά την τετραγωνική ρίζα του N) για το Mann-Whitney, μαζί με το p.</li></ol>
-<h2>Λυμένο παράδειγμα στο SPSS</h2>
-<p>Σκορ στρες 30 φοιτητών στο Πρόγραμμα Α και 30 στο Πρόγραμμα Β (ανεξάρτητες ομάδες), και το στρες των ίδιων φοιτητών πριν και μετά από ένα σεμινάριο (εξαρτημένα δεδομένα).</p>
-<p class="note">Πραγματικά παράθυρα και output του IBM SPSS Statistics. Τα δεδομένα είναι ενδεικτικά, για εκπαιδευτικούς σκοπούς.</p>
-<figure class="sx"><img src="/assets/course/l2-t-test-dialog.jpg" width="1050" height="576" loading="lazy" alt="Analyze › Compare Means and Proportions › Independent-Samples T Test, με τσεκαρισμένα Homogeneity of variance test και Estimate effect sizes."><figcaption>Analyze › Compare Means and Proportions › Independent-Samples T Test, με τσεκαρισμένα Homogeneity of variance test και Estimate effect sizes.</figcaption></figure><figure class="sx"><img src="/assets/course/l2-t-test-output.jpg" width="1100" height="311" loading="lazy" alt="Independent Samples Test: t, df και οι τιμές p για τη γραμμή Equal variances assumed."><figcaption>Independent Samples Test: t, df και οι τιμές p για τη γραμμή Equal variances assumed.</figcaption></figure><figure class="sx"><img src="/assets/course/l2-effect-sizes.jpg" width="1100" height="332" loading="lazy" alt="Μεγέθη επίδρασης: Cohen&#x27;s d με 95% διάστημα εμπιστοσύνης."><figcaption>Μεγέθη επίδρασης: Cohen's d με 95% διάστημα εμπιστοσύνης.</figcaption></figure>
-<h3>Πώς διαβάζουμε το output</h3>
-<ul><li><strong>Περιγραφικά:</strong> Πρόγραμμα Α Μ.Ο. = 53.23 (ΤΑ 8.97), Πρόγραμμα Β Μ.Ο. = 47.33 (ΤΑ 10.70).</li><li><strong>Levene:</strong> p = .209, άρα οι διακυμάνσεις είναι παρόμοιες: διαβάζουμε τη γραμμή Equal variances assumed.</li><li><strong>t-test:</strong> t(58) = 2.31, αμφίπλευρο p = .024, διαφορά μέσων 5.90, 95% ΔΕ [0.80, 11.00].</li><li><strong>Μέγεθος επίδρασης:</strong> Cohen's d = 0.60, 95% ΔΕ [0.08, 1.11], μέτρια επίδραση.</li><li><strong>Εξαρτημένα δεδομένα:</strong> το στρες μειώθηκε από 48.47 σε 45.22, t(89) = 4.69, p &lt; .001, d = 0.49. Το Wilcoxon συμφώνησε (Z = -4.20, p &lt; .001).</li><li><strong>Ασύμμετρη μεταβλητή:</strong> οι ώρες social media δεν διέφεραν, Mann-Whitney U = 441.5, Z = -0.13, p = .900.</li></ul>
-<h3>Πώς το γράφουμε σε APA</h3>
-<blockquote class="apa">Το στρες ήταν υψηλότερο στο Πρόγραμμα Α (M = 53.23, SD = 8.97) σε σχέση με το Πρόγραμμα Β (M = 47.33, SD = 10.70), t(58) = 2.31, p = .024, διαφορά μέσων = 5.90, 95% ΔΕ [0.80, 11.00], d = 0.60.</blockquote>
-<h3>Συχνά λάθη</h3>
-<ul><li>t-test ανεξάρτητων δειγμάτων για μετρήσεις πριν και μετά στα ίδια άτομα.</li><li>Λάθος γραμμή στον πίνακα του t-test όταν το Levene είναι σημαντικό.</li><li>Αναφορά μόνο του «p &lt; .05» χωρίς μέσους όρους, 95% ΔΕ και μέγεθος επίδρασης.</li></ul>
-<h2>Ποιο τεστ για δύο ομάδες;</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Σχεδιασμός</th><th>Περίπου κανονική κατανομή</th><th>Ασύμμετρα, διατακτικά ή μικρό δείγμα</th></tr></thead><tbody><tr><th>2 ανεξάρτητες ομάδες</th><td>t-test ανεξάρτητων δειγμάτων (ή Welch)</td><td>Mann-Whitney U</td></tr><tr><th>Ίδια άτομα, 2 μετρήσεις</th><td>t-test ζευγών (paired)</td><td>Wilcoxon signed-rank</td></tr><tr><th>Τι αναφέρουμε</th><td>Μ.Ο. (ΤΑ), t(df), p, d, 95% ΔΕ</td><td>Διάμεσος (IQR), U ή Z, p, r</td></tr></tbody></table></div>
-<h2>Στο SPSS</h2>
-<ol><li>Analyze › Compare Means and Proportions › <strong>Independent-Samples T Test</strong>.</li><li>Βάζουμε την εξαρτημένη μεταβλητή στο <strong>Test Variable(s)</strong> και την ομάδα στο <strong>Grouping Variable</strong> και πατάμε <strong>Define Groups</strong> (π.χ. 1 και 2).</li><li>Αφήνουμε τσεκαρισμένο το <strong>Estimate effect sizes</strong> και πατάμε OK. Διαβάζουμε το Levene και μετά την αντίστοιχη γραμμή του πίνακα.</li><li>Για Mann-Whitney: Analyze › Nonparametric Tests › Legacy Dialogs › <strong>2 Independent Samples</strong> και τσεκάρουμε Mann-Whitney U.</li><li>Για ζεύγη: Analyze › Compare Means and Proportions › <strong>Paired-Samples T Test</strong> ή Legacy Dialogs › 2 Related Samples (Wilcoxon).</li></ol>
-<h2>Το ίδιο σε R</h2>
-<pre><code># Two independent groups
-t.test(score ~ group, data = df)                   # Welch (default in R)
-t.test(score ~ group, data = df, var.equal = TRUE) # classic t-test
-wilcox.test(score ~ group, data = df)              # Mann-Whitney U
 
-# Same people, two time points
-t.test(df$after, df$before, paired = TRUE)
-wilcox.test(df$after, df$before, paired = TRUE)    # Wilcoxon signed-rank</code></pre>
-<h2>Μικρό quiz</h2>
-<details class="q"><summary>Το Levene δίνει p = .01. Ποια γραμμή του πίνακα t-test διαβάζουμε στο SPSS;</summary><p><strong>Δείτε την απάντηση:</strong> Τη γραμμή «Equal variances not assumed» (Welch t-test), επειδή οι διακυμάνσεις των δύο ομάδων διαφέρουν.</p></details>
-<details class="q"><summary>Συγκρίνουμε σκορ πόνου (0 έως 10) σε δύο ομάδες των 12 ασθενών και τα δεδομένα είναι ασύμμετρα. Ποιο τεστ;</summary><p><strong>Δείτε την απάντηση:</strong> Mann-Whitney U, με διάμεσο και IQR, γιατί το δείγμα είναι μικρό, η κλίμακα διατακτική και τα δεδομένα ασύμμετρα.</p></details>
-<details class="q"><summary>Μετράμε το άγχος των ίδιων φοιτητών πριν και μετά από ένα σεμινάριο. Ποια τεστ ταιριάζουν;</summary><p><strong>Δείτε την απάντηση:</strong> t-test ζευγών αν οι διαφορές έχουν περίπου κανονική κατανομή, αλλιώς Wilcoxon signed-rank.</p></details>
-<h2>Συχνές ερωτήσεις</h2>
-<details class="q"><summary>Τι σημαίνει «Equal variances not assumed»;</summary><p>Είναι το Welch t-test, που δεν προϋποθέτει ίσες διακυμάνσεις. Το χρησιμοποιούμε όταν το Levene είναι σημαντικό· πολλοί το προτιμούν εξ ορισμού.</p></details>
-<details class="q"><summary>Γίνεται t-test με μικρές ομάδες;</summary><p>Ναι, αν τα δεδομένα κάθε ομάδας είναι περίπου κανονικά. Με μικρά, ασύμμετρα δείγματα χρησιμοποιούμε Mann-Whitney U ή Wilcoxon.</p></details>
-<details class="q"><summary>Μονόπλευρο ή αμφίπλευρο p;</summary><p>Αμφίπλευρο, εκτός αν η κατευθυντική υπόθεση είχε οριστεί εκ των προτέρων.</p></details>
-<h2>Εξάσκηση</h2>
-<p>Σχεδιάστε μια μελέτη δύο ομάδων με τον δωρεάν <a href="/tools/sample-size-calculator/">υπολογιστή μεγέθους δείγματος</a> και μετατρέψτε d, r και odds ratio με τον <a href="/tools/effect-size-converter/">μετατροπέα μεγέθους επίδρασης</a>.</p>
-<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">Μάθημα 1: Διερεύνηση δεδομένων και κανονικότητα: ποιο τεστ επιλέγω</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/anova-kruskal-wallis/">Μάθημα 3: ANOVA και Kruskal-Wallis</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
+<div class="lo">
+<h2>Όλο το μάθημα σε 30 δευτερόλεπτα</h2>
+<ul>
+<li><strong>Δύο διαφορετικές ομάδες</strong> ανθρώπων (για παράδειγμα Πρόγραμμα A και Πρόγραμμα B) και ένας <strong>αριθμός</strong> για κάθε άτομο (για παράδειγμα βαθμολογία άγχους);</li>
+<li>Αν οι αριθμοί μοιάζουν με ωραία <strong>καμπάνα</strong>: χρησιμοποιήστε το <strong>t-test</strong>. Συγκρίνει τους μέσους όρους.</li>
+<li>Αν οι αριθμοί είναι <strong>στραβοί</strong> (λίγα άτομα με τεράστιες τιμές) ή είναι κατατάξεις και βαθμολογήσεις: χρησιμοποιήστε το <strong>Mann-Whitney U</strong>. Ελέγχει ποια ομάδα τείνει να είναι ψηλότερα.</li>
+<li>Μετά γράφετε τρία πράγματα: <strong>πόσο μεγάλη είναι η διαφορά</strong>, <strong>την τιμή p</strong> και <strong>το μέγεθος επίδρασης</strong>.</li>
+</ul>
+</div>
+
+<h2 id="data">Τι χρειάζεστε</h2>
+<p>Το IBM SPSS Statistics και το δωρεάν αρχείο εξάσκησης. Όλα τα μαθήματα χρησιμοποιούν το ίδιο αρχείο, ώστε να κάνετε τα ίδια κλικ και να βγάλετε ακριβώς τους δικούς μας αριθμούς. Έχει 240 φοιτητές σε τρία προγράμματα (A, B και C), με το άγχος, την ανησυχία, τον ύπνο, τη χρήση social media και τους βαθμούς τους.</p>
+<p class="note">Τα δεδομένα είναι φτιαγμένα για διδασκαλία. Δεν είναι πραγματικοί φοιτητές.</p>
+<figure class="sx"><img src="/assets/course/v2/dataset-data-view.jpg" width="823" height="238" loading="lazy" alt="Το αρχείο εξάσκησης ανοιχτό στο Data View του SPSS: μία γραμμή για κάθε φοιτητή και μία στήλη για κάθε μεταβλητή."><figcaption>Το αρχείο εξάσκησης στο SPSS. Κάθε <strong>γραμμή</strong> είναι ένας φοιτητής. Κάθε <strong>στήλη</strong> είναι μία πληροφορία για αυτόν τον φοιτητή.</figcaption></figure>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Κατεβάστε το αρχείο εξάσκησης (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Το ίδιο αρχείο σε CSV</a>
+</div>
+<p>Ανοίξτε το αρχείο .sav στο SPSS με <strong>File › Open › Data</strong>. Αυτή είναι όλη η προετοιμασία.</p>
+
+<h2 id="words">Πέντε λέξεις που χρειάζεστε πρώτα</h2>
+<p>Η στατιστική χρησιμοποιεί τρομακτικές λέξεις για απλές ιδέες. Αυτές είναι οι μόνες πέντε που χρειάζεστε σε αυτό το μάθημα.</p>
+<div class="tw"><table class="tt"><thead><tr><th>Λέξη</th><th>Τι σημαίνει στην πράξη</th><th>Παράδειγμα από την καθημερινότητα</th></tr></thead><tbody>
+<tr><th>Μέσος όρος (M)</th><td>Προσθέτετε όλες τις τιμές και διαιρείτε με το πλήθος.</td><td>Τρία διαγωνίσματα: 50, 60 και 70. Μέσος όρος = 60.</td></tr>
+<tr><th>Τυπική απόκλιση (SD)</th><td>Πόσο απλωμένοι είναι οι αριθμοί γύρω από τον μέσο όρο.</td><td>SD 2: όλοι έγραψαν περίπου το ίδιο. SD 20: οι βαθμοί ήταν σκόρπιοι.</td></tr>
+<tr><th>Τιμή p</th><td>Αν στην πραγματικότητα δεν υπήρχε καμία διαφορά μεταξύ των ομάδων, πόσο συχνά θα έβγαζε μόνο η τύχη μια διαφορά τόσο μεγάλη (ή μεγαλύτερη);</td><td>p = .012 σημαίνει περίπου 1 φορά στις 80. Σπάνιο, οπότε πιστεύουμε ότι η διαφορά είναι πραγματική. Το συνηθισμένο όριο είναι .05 (1 στις 20).</td></tr>
+<tr><th>Διάστημα εμπιστοσύνης (95% CI)</th><td>Το εύρος μέσα στο οποίο πιθανότατα βρίσκεται η πραγματική διαφορά.</td><td>«Μεταξύ 0,8 και 6,2 μονάδων». Αν το εύρος δεν περιέχει το 0, η διαφορά μάλλον δεν είναι τύχη.</td></tr>
+<tr><th>Μέγεθος επίδρασης (d ή r)</th><td>Πόσο μεγάλη είναι η διαφορά, σε μια κλίμακα που καταλαβαίνουν όλοι.</td><td>Μικρή, μεσαία ή μεγάλη. Μια μικροσκοπική διαφορά μπορεί να βγει «σημαντική» σε τεράστια μελέτη, γι' αυτό δίνετε πάντα και το μέγεθος.</td></tr>
+</tbody></table></div>
+
+<h2 id="question">Η ερώτησή μας</h2>
+<p><strong>Έχουν οι φοιτητές του Προγράμματος A περισσότερο άγχος από τους φοιτητές του Προγράμματος B στην αρχή του εξαμήνου;</strong></p>
+<p>Οι δύο ομάδες είναι <strong>διαφορετικά άτομα</strong>. Αυτό μετράει. Αν μετρούσατε τα <strong>ίδια</strong> άτομα δύο φορές (πριν και μετά από κάτι), θα χρειαζόσασταν άλλο τεστ, το paired test, που έχει δικό του μάθημα (Μάθημα 4).</p>
+
+<h2 id="decide">Ποιο τεστ; Απαντήστε σε τρεις ερωτήσεις</h2>
+<ol class="steps">
+<li><strong>Είναι οι δύο ομάδες διαφορετικά άτομα;</strong> Ναι: συνεχίστε. Όχι, είναι τα ίδια άτομα δύο φορές: χρησιμοποιήστε το paired test.</li>
+<li><strong>Είναι το αποτέλεσμά σας πραγματικός αριθμός</strong> (βαθμολογία, ώρες, κιλά) και όχι ναι/όχι; Ναι: συνεχίστε. Αν είναι ναι/όχι, χρησιμοποιήστε το chi-square (Μάθημα 6).</li>
+<li><strong>Μοιάζουν οι αριθμοί με καμπάνα</strong> σε κάθε ομάδα, χωρίς μερικές τρελές τιμές; Ναι: <strong>t-test</strong>. Όχι: <strong>Mann-Whitney U</strong>.</li>
+</ol>
+<p>Μόνο η ερώτηση 3 είναι δύσκολη, οπότε ας την ελέγξουμε στο SPSS.</p>
+
+<h2 id="assumptions">Βήμα 1. Κοιτάξτε τα δεδομένα σας (μην το παραλείψετε)</h2>
+<p>Ένας καλός αναλυτής κοιτάζει πάντα πριν κάνει τεστ. Στο SPSS:</p>
+<ol class="steps">
+<li>Πατήστε <strong>Analyze › Descriptive Statistics › Explore</strong>.</li>
+<li>Βάλτε τη βαθμολογία (για παράδειγμα <em>Stress score, start of semester</em>) στο <strong>Dependent List</strong>.</li>
+<li>Βάλτε το <em>Study programme</em> στο <strong>Factor List</strong>.</li>
+<li>Πατήστε <strong>Plots</strong> και τσεκάρετε <strong>Normality plots with tests</strong>. Πατήστε Continue και μετά OK.</li>
+</ol>
+<p>Το SPSS σας δίνει πολλά. Κοιτάξτε μόνο δύο πράγματα: τον πίνακα <strong>Tests of Normality</strong> και το <strong>boxplot</strong>.</p>
+<figure class="sx"><img src="/assets/course/v2/l2-tests-of-normality.jpg" width="1200" height="313" loading="lazy" alt="Πίνακας Tests of Normality του SPSS για άγχος και social media στα Προγράμματα A και B."><figcaption>Tests of Normality. Διαβάστε μόνο την τελευταία στήλη, <strong>Sig.</strong> κάτω από το Shapiro-Wilk.</figcaption></figure>
+<div class="rule"><p><strong>Ο απλός κανόνας:</strong> Sig. <strong>πάνω από .05</strong> = οι αριθμοί μοιάζουν με καμπάνα, μπορείτε να κάνετε t-test. Sig. <strong>κάτω από .05</strong> = δεν μοιάζουν με καμπάνα, σκεφτείτε το Mann-Whitney.</p></div>
+<ul>
+<li><strong>Άγχος:</strong> .348 και .406. Και τα δύο πάνω από .05. Ωραία καμπάνα. <strong>Κάντε t-test.</strong></li>
+<li><strong>Ώρες social media:</strong> &lt;.001 και στις δύο ομάδες. Όχι καμπάνα. <strong>Κάντε Mann-Whitney.</strong></li>
+</ul>
+<figure class="sx"><img src="/assets/course/v2/l2-boxplot-social-media.jpg" width="1200" height="683" loading="lazy" alt="Boxplot του SPSS για τις ώρες social media ανά ημέρα στα Προγράμματα A και B, με αρκετές υψηλές ακραίες τιμές."><figcaption>Boxplot των ωρών στα social media. Οι κύκλοι και το αστεράκι πάνω είναι φοιτητές που τα χρησιμοποιούν πολύ περισσότερο από όλους.</figcaption></figure>
+<p><strong>Πώς διαβάζετε ένα boxplot:</strong> το μπλε κουτί περιέχει το μεσαίο μισό των φοιτητών. Η χοντρή γραμμή μέσα είναι ο μεσαίος φοιτητής (ο διάμεσος). Οι κύκλοι και τα αστεράκια από πάνω είναι ασυνήθιστα άτομα. Εδώ λίγοι φοιτητές περνούν 8 έως 13 ώρες την ημέρα στα social media, ενώ οι περισσότεροι περίπου 2. Αυτό τραβά τον μέσο όρο προς τα πάνω και κάνει τα δεδομένα στραβά. Ακριβώς τότε ξεγελιέται το t-test και το Mann-Whitney είναι πιο ασφαλές.</p>
+<p class="tip"><strong>Καλό να το ξέρετε.</strong> Με μεγάλες ομάδες (εκατοντάδες άτομα), το τεστ κανονικότητας παραπονιέται για μικρές, αθώες αποκλίσεις. Με μικρές ομάδες χάνει μεγάλα προβλήματα. Γι' αυτό κοιτάτε και το boxplot, όχι μόνο τον αριθμό.</p>
+
+<h2 id="run-t">Βήμα 2. Τρέξτε το t-test (άγχος)</h2>
+<ol class="steps">
+<li>Πατήστε <strong>Analyze › Compare Means and Proportions › Independent-Samples T Test</strong>.</li>
+<li>Μεταφέρετε το <em>Stress score, start of semester</em> στο <strong>Test Variable(s)</strong> (επιλέξτε το και πατήστε το μπλε βελάκι).</li>
+<li>Μεταφέρετε το <em>Study programme</em> στο <strong>Grouping Variable</strong>.</li>
+<li>Πατήστε <strong>Define Groups</strong>, γράψτε <strong>1</strong> και <strong>2</strong> (οι κωδικοί των Προγραμμάτων A και B) και πατήστε Continue.</li>
+<li>Τσεκάρετε <strong>Homogeneity of variance test</strong>. Αφήστε τσεκαρισμένο το <strong>Estimate effect sizes</strong>. Πατήστε <strong>OK</strong>.</li>
+</ol>
+<figure class="sx"><img src="/assets/course/v2/l2-t-test-dialog.jpg" width="1200" height="660" loading="lazy" alt="Το παράθυρο Independent-Samples T Test του SPSS συμπληρωμένο: το άγχος ως test variable, το programme(1 2) ως grouping variable, και τα δύο κουτάκια τσεκαρισμένα."><figcaption>Έτσι πρέπει να φαίνεται η οθόνη σας πριν πατήσετε OK.</figcaption></figure>
+
+<h2 id="read-t">Βήμα 3. Διαβάστε το αποτέλεσμα (μόνο 4 αριθμοί μετράνε)</h2>
+<p>Το SPSS τυπώνει αρκετούς πίνακες γεμάτους αριθμούς. Μην πανικοβάλλεστε. Χρειάζεστε τέσσερις.</p>
+<figure class="sx"><img src="/assets/course/v2/l2-t-test-output.jpg" width="1200" height="318" loading="lazy" alt="Πίνακες Group Statistics και Independent Samples Test του SPSS για το άγχος ανά πρόγραμμα."><figcaption>Πάνω: οι μέσοι όροι κάθε ομάδας. Κάτω: το ίδιο το τεστ.</figcaption></figure>
+<div class="four">
+<div><span class="n">1</span><h3>Οι μέσοι όροι</h3><p><strong>Group Statistics</strong>, στήλη Mean: Πρόγραμμα A <strong>54,19</strong>, Πρόγραμμα B <strong>50,71</strong>. Το Πρόγραμμα A έχει περίπου 3,5 μονάδες περισσότερο άγχος.</p></div>
+<div><span class="n">2</span><h3>Η τιμή p</h3><p><strong>Two-Sided p = .012</strong>. Είναι κάτω από .05, άρα η διαφορά πιθανότατα είναι <strong>πραγματική</strong>, όχι τύχη.</p></div>
+<div><span class="n">3</span><h3>Το εύρος</h3><p><strong>95% Confidence Interval: .760 έως 6.190</strong>. Η πραγματική διαφορά είναι πιθανότατα μεταξύ 0,8 και 6,2 μονάδων. Δεν περιέχει το 0, άρα συμφωνεί με την τιμή p.</p></div>
+<div><span class="n">4</span><h3>Το μέγεθος</h3><p><strong>Cohen's d = .400</strong> (επόμενος πίνακας). Μικρή προς μεσαία διαφορά. Πραγματική, αλλά όχι τεράστια.</p></div>
+</div>
+<figure class="sx"><img src="/assets/course/v2/l2-levene-effect-sizes.jpg" width="1200" height="618" loading="lazy" alt="Πίνακας Levene του SPSS (F = .017, Sig. = .896) και πίνακας Effect Sizes (Cohen's d = .400, 95% CI .086 έως .712)."><figcaption>Το τεστ του Levene (πάνω) και το μέγεθος επίδρασης (κάτω).</figcaption></figure>
+<h3>Ποια γραμμή διαβάζω; (τεστ του Levene)</h3>
+<p>Ο πίνακας του t-test έχει δύο γραμμές. Το τεστ του Levene σας λέει ποια να διαβάσετε. Ελέγχει ένα πράγμα: είναι οι δύο ομάδες <strong>εξίσου απλωμένες</strong>;</p>
+<div class="rule"><p>Levene <strong>Sig. πάνω από .05</strong> (εδώ .896) → διαβάζετε την πάνω γραμμή, <strong>Equal variances assumed</strong>.<br>Levene <strong>Sig. κάτω από .05</strong> → διαβάζετε την κάτω γραμμή, <strong>Equal variances not assumed</strong> (αυτό λέγεται Welch test).</p></div>
+<p>Εδώ δεν έχει σημασία: και οι δύο γραμμές δίνουν την ίδια απάντηση.</p>
+<h3>Πόσο μεγάλο είναι το «μεγάλο»; (Cohen's d)</h3>
+<div class="tw"><table class="tt"><thead><tr><th>Cohen's d</th><th>Σημασία</th><th>Πώς το νιώθετε</th></tr></thead><tbody>
+<tr><th>περίπου 0,2</th><td>Μικρή</td><td>Χρειάζεστε στατιστική για να το προσέξετε.</td></tr>
+<tr><th>περίπου 0,5</th><td>Μεσαία</td><td>Ένας προσεκτικός παρατηρητής θα το έβλεπε.</td></tr>
+<tr><th>0,8 ή περισσότερο</th><td>Μεγάλη</td><td>Φανερό σε όλους.</td></tr>
+</tbody></table></div>
+
+<h2 id="write-t">Βήμα 4. Γράψτε το στην εργασία σας</h2>
+<p>Αντιγράψτε αυτή την πρόταση και αλλάξτε τους αριθμούς. Είναι στυλ APA 7, που ζητούν τα περισσότερα πανεπιστήμια και περιοδικά.</p>
+<blockquote class="apa">Οι φοιτητές του Προγράμματος A ανέφεραν περισσότερο άγχος στην αρχή του εξαμήνου (M = 54,19, SD = 8,59) από τους φοιτητές του Προγράμματος B (M = 50,71, SD = 8,80), t(158) = 2,53, p = .012, διαφορά μέσων όρων = 3,48, 95% CI [0,76, 6,19], d = 0,40.</blockquote>
+<p><strong>Από πού έρχεται κάθε αριθμός:</strong> M και SD από το Group Statistics. t = 2,528 και df = 158 από τον πίνακα του τεστ (το df είναι ο αριθμός στην παρένθεση μετά το t). p, διαφορά μέσων όρων και 95% CI από την ίδια γραμμή. d από το Effect Sizes. Στρογγυλέψτε σε δύο δεκαδικά.</p>
+
+<h2 id="run-mw">Βήμα 5. Το άλλο τεστ: Mann-Whitney U (social media)</h2>
+<p>Οι ώρες στα social media ήταν στραβές (Βήμα 1), οπότε το t-test μπορεί να ξεγελαστεί από τους λίγους που τα χρησιμοποιούν πολύ. Το Mann-Whitney δεν χρησιμοποιεί τους ίδιους τους αριθμούς. Βάζει και τους 160 φοιτητές σε σειρά από τον χαμηλότερο στον υψηλότερο και ελέγχει αν μια ομάδα τείνει να βρίσκεται πιο ψηλά στη σειρά. Ένας φοιτητής με 13 ώρες είναι απλώς «ο πρώτος», οπότε οι ακραίες τιμές δεν μπορούν να τραβήξουν το αποτέλεσμα.</p>
+<ol class="steps">
+<li>Πατήστε <strong>Analyze › Nonparametric Tests › Legacy Dialogs › 2 Independent Samples</strong>.</li>
+<li>Μεταφέρετε το <em>Social media per day</em> στο <strong>Test Variable List</strong>.</li>
+<li>Μεταφέρετε το <em>Study programme</em> στο <strong>Grouping Variable</strong>, πατήστε <strong>Define Groups</strong> και γράψτε 1 και 2.</li>
+<li>Ελέγξτε ότι είναι τσεκαρισμένο το <strong>Mann-Whitney U</strong>. Πατήστε <strong>OK</strong>.</li>
+</ol>
+<figure class="sx"><img src="/assets/course/v2/l2-mann-whitney-output.jpg" width="1109" height="648" loading="lazy" alt="Πίνακες Ranks και Test Statistics του Mann-Whitney στο SPSS: U = 3065.5, Z = -0.459, p = .646."><figcaption>Αποτέλεσμα Mann-Whitney. Διαβάστε το Mean Rank και μετά την τελευταία γραμμή, Asymp. Sig.</figcaption></figure>
+<ul>
+<li><strong>Mean Rank:</strong> 82,18 (A) και 78,82 (B). Σχεδόν η ίδια θέση στη σειρά.</li>
+<li><strong>Asymp. Sig. (2-tailed) = .646.</strong> Πολύ πάνω από .05. <strong>Καμία πραγματική διαφορά.</strong></li>
+<li><strong>Μέγεθος επίδρασης r:</strong> το SPSS δεν το δίνει. Υπολογίστε το μόνοι σας: πάρτε το Z χωρίς το μείον και διαιρέστε με την τετραγωνική ρίζα του πλήθους των ατόμων. 0,459 ÷ √160 = 0,459 ÷ 12,65 = <strong>0,04</strong>. Πρακτικά μηδέν. (r 0,1 είναι μικρό, 0,3 μεσαίο, 0,5 μεγάλο.)</li>
+<li><strong>Γράψτε διάμεσους, όχι μέσους όρους.</strong> Ο διάμεσος είναι το άτομο στη μέση. Από το Explore: 2,25 ώρες (A) και 2,30 ώρες (B).</li>
+</ul>
+<blockquote class="apa">Η ημερήσια χρήση social media δεν διέφερε μεταξύ του Προγράμματος A (Mdn = 2,25 ώρες, IQR = 2,6) και του Προγράμματος B (Mdn = 2,30 ώρες, IQR = 2,4), U = 3065,5, Z = -0,46, p = .646, r = .04.</blockquote>
+<p class="tip"><strong>«Μη σημαντικό» δεν σημαίνει «αποδείχθηκε ίδιο».</strong> Σημαίνει ότι δεν βρήκαμε στοιχεία για διαφορά. Γράψτε το ακριβώς έτσι.</p>
+
+<h2 id="syntax">Συντόμευση: όλα με αντιγραφή και επικόλληση</h2>
+<p>Αντί για κλικ, μπορείτε να επικολλήσετε αυτές τις εντολές στο SPSS. Πατήστε <strong>File › New › Syntax</strong>, επικολλήστε και μετά <strong>Run › All</strong>. Ο επιβλέπων σας θα χαρεί που μπορείτε να ξανατρέξετε τα πάντα σε δευτερόλεπτα. Ή κατεβάστε το <a href="/assets/course/data/lesson02-t-test-mann-whitney.sps" download>έτοιμο αρχείο</a>.</p>
+<pre><code>* Keep only Programme A (1) and Programme B (2).
+USE ALL.
+COMPUTE ab = (programme LE 2).
+FILTER BY ab.
+* Step 1: look at the data.
+EXAMINE VARIABLES=stress_pre social_media_hours BY programme
+  /PLOT BOXPLOT NPPLOT
+  /STATISTICS DESCRIPTIVES
+  /NOTOTAL.
+* Steps 2 to 4: t-test with effect size.
+T-TEST GROUPS=programme(1 2)
+  /VARIABLES=stress_pre
+  /ES DISPLAY(TRUE)
+  /CRITERIA=CI(.95).
+* Step 5: Mann-Whitney U.
+NPAR TESTS /M-W=social_media_hours BY programme(1 2)
+  /STATISTICS=QUARTILES.
+* Switch the filter off again.
+FILTER OFF.
+USE ALL.</code></pre>
+
+<h2 id="mistakes">Τα 6 πιο συχνά λάθη</h2>
+<ol>
+<li><strong>Τα ίδια άτομα δύο φορές με ανεξάρτητο τεστ.</strong> Πριν και μετά στα ίδια άτομα θέλει paired test.</li>
+<li><strong>Λάθος γραμμή.</strong> Levene κάτω από .05 σημαίνει ότι διαβάζετε την κάτω γραμμή.</li>
+<li><strong>Πολλά t-test για τρεις ομάδες.</strong> A με B, A με C, B με C πολλαπλασιάζει την πιθανότητα ψευδούς συναγερμού. Κάντε ANOVA (Μάθημα 5).</li>
+<li><strong>Μόνο «p &lt; .05».</strong> Δίνετε πάντα και τους μέσους όρους, το 95% CI και το μέγεθος επίδρασης.</li>
+<li><strong>Μέσοι όροι με Mann-Whitney.</strong> Γράψτε διάμεσους.</li>
+<li><strong>«Σχεδόν σημαντικό».</strong> Το p = .07 δεν είναι «τάση». Γράψτε τον ακριβή αριθμό και το διάστημα εμπιστοσύνης.</li>
+</ol>
+
+<h2 id="exercises">Εξάσκηση: 4 ασκήσεις με λύσεις</h2>
+<p>Ανοίξτε το αρχείο εξάσκησης και δοκιμάστε κάθε άσκηση πριν δείτε τη λύση. Όλες οι λύσεις βγαίνουν από το SPSS (<a href="/assets/course/data/lesson02-exercises.sps" download>syntax των λύσεων</a>).</p>
+
+<div class="ex"><h3>Άσκηση 1. Έχουν καλύτερους βαθμούς όσοι γυμνάζονται;</h3>
+<p>Συγκρίνετε το <em>gpa</em> μεταξύ όσων γυμνάζονται τακτικά και όσων δεν γυμνάζονται (μεταβλητή <em>exercise</em>, κωδικοί 0 και 1).</p>
+<details class="q"><summary>Δείτε τη λύση</summary>
+<p><strong>Ποιο τεστ;</strong> Οι βαθμοί είναι πραγματικός αριθμός σε σχήμα καμπάνας, δύο διαφορετικές ομάδες: t-test. Define Groups: 0 και 1.</p>
+<p><strong>Levene:</strong> Sig. = .983, πάνω από .05, διαβάζετε την πάνω γραμμή.</p>
+<p><strong>Οι 4 αριθμοί:</strong> μέσοι όροι 6,59 (χωρίς γυμναστική) και 6,99 (με γυμναστική). p = .007, πραγματική διαφορά. 95% CI από -0,68 έως -0,11 (χωρίς 0 μέσα). d = -0,35, μικρή προς μεσαία.</p>
+<blockquote class="apa">Οι φοιτητές που γυμνάζονταν τακτικά είχαν υψηλότερο μέσο όρο βαθμολογίας (M = 6,99, SD = 1,09) από όσους δεν γυμνάζονταν (M = 6,59, SD = 1,15), t(238) = -2,73, p = .007, διαφορά μέσων όρων = -0,39, 95% CI [-0,68, -0,11], d = -0,35.</blockquote>
+<p><strong>Γιατί το μείον;</strong> Το SPSS υπολογίζει ομάδα 0 μείον ομάδα 1. Όσοι δεν γυμνάζονται έχουν χαμηλότερο βαθμό, οπότε το αποτέλεσμα βγαίνει αρνητικό. Δεν είναι λάθος.</p>
+</details></div>
+
+<div class="ex"><h3>Άσκηση 2. Ποια γραμμή;</h3>
+<p>Τρέξτε t-test για το <em>social_media_hours</em> μεταξύ των Προγραμμάτων A και B. Κοιτάξτε το τεστ του Levene. Ποια γραμμή διαβάζετε;</p>
+<details class="q"><summary>Δείτε τη λύση</summary>
+<p>Levene Sig. = .006, <strong>κάτω από .05</strong>. Οι ομάδες δεν είναι εξίσου απλωμένες (SD 2,47 έναντι 1,62). Διαβάζετε την <strong>κάτω γραμμή</strong>, Equal variances not assumed: t(136,31) = 1,44, p = .151. Προσέξτε το περίεργο df με δεκαδικά: είναι φυσιολογικό για την κάτω γραμμή.</p>
+<p><strong>Μπόνους:</strong> αυτά τα δεδομένα είναι στραβά ούτως ή άλλως, οπότε το Mann-Whitney είναι καλύτερη επιλογή, και συμφωνεί (p = .646).</p>
+</details></div>
+
+<div class="ex"><h3>Άσκηση 3. Ανησυχία στα Προγράμματα A και C</h3>
+<p>Η ανησυχία (GAD-7) είναι συνολική βαθμολογία ερωτηματολογίου από 0 έως 21. Συγκρίνετε το Πρόγραμμα A με το Πρόγραμμα C με Mann-Whitney (Define Groups: 1 και 3).</p>
+<details class="q"><summary>Δείτε τη λύση</summary>
+<p>Mean Ranks 86,96 (A) και 74,04 (C). U = 2683,0, Z = -1,77, Asymp. Sig. = .077, πάνω από .05: καμία καθαρή διαφορά. r = 1,77 ÷ √160 = 0,14, μικρό. Διάμεσοι 8 (A) και 7 (C).</p>
+<blockquote class="apa">Η ανησυχία δεν διέφερε σημαντικά μεταξύ του Προγράμματος A (Mdn = 8, IQR = 4) και του Προγράμματος C (Mdn = 7, IQR = 6), U = 2683,0, Z = -1,77, p = .077, r = .14.</blockquote>
+</details></div>
+
+<div class="ex"><h3>Άσκηση 4. Σκεφτείτε το</h3>
+<p>Ένας φίλος λέει: «p = .012, άρα το Πρόγραμμα A <em>προκαλεί</em> άγχος.» Έχει δίκιο;</p>
+<details class="q"><summary>Δείτε τη λύση</summary>
+<p>Όχι. Οι φοιτητές διάλεξαν το πρόγραμμά τους. Ίσως οι πιο αγχώδεις διαλέγουν το Πρόγραμμα A, ή οι φοιτητές του A είναι μεγαλύτεροι ή δουλεύουν περισσότερο. Το τεστ δείχνει ότι οι ομάδες <strong>διαφέρουν</strong>. Δεν μπορεί να δείξει <strong>γιατί</strong>. Μόνο ένα πείραμα όπου οι άνθρωποι μπαίνουν τυχαία σε ομάδες μπορεί να δείξει αιτία και αποτέλεσμα.</p>
+</details></div>
+
+<h2 id="maths">Για τους περίεργους: τα μαθηματικά από πίσω</h2>
+<p>Δεν τα χρειάζεστε για να τρέξετε ή να γράψετε τα τεστ. Ανοίξτε τα αν η εξέταση ή ο επιβλέπων σας ζητά τύπους.</p>
+<details class="q math"><summary>Δείτε τους τύπους</summary>
+<p><strong>Υποθέσεις.</strong> Η «βαρετή» υπόθεση \(H_0\) λέει ότι οι δύο μέσοι όροι του πληθυσμού είναι ίσοι. Η εναλλακτική \(H_1\) λέει ότι διαφέρουν.</p>
+<div class="eq">\[ H_0:\ \mu_A = \mu_B \qquad H_1:\ \mu_A \neq \mu_B \]</div>
+<p><strong>t-test.</strong> Το t είναι η διαφορά των μέσων όρων διαιρεμένη με το «τρέμουλό» της (το τυπικό σφάλμα). Σκεφτείτε το σαν σήμα διά θόρυβο.</p>
+<div class="eq">\[ t = \frac{\bar{x}_A - \bar{x}_B}{s_p\sqrt{\dfrac{1}{n_A} + \dfrac{1}{n_B}}} \qquad s_p = \sqrt{\frac{(n_A - 1)s_A^2 + (n_B - 1)s_B^2}{n_A + n_B - 2}} \qquad df = n_A + n_B - 2 \]</div>
+<p>Με τους αριθμούς μας: \(s_p = 8.693\), τυπικό σφάλμα \(= 8.693\sqrt{1/80 + 1/80} = 1.375\), άρα \(t = 3.475 / 1.375 = 2.528\) με \(df = 158\), ακριβώς ό,τι τύπωσε το SPSS.</p>
+<p><strong>Welch test</strong> (κάτω γραμμή). Χρησιμοποιεί το άπλωμα κάθε ομάδας χωριστά και διορθώνει το df:</p>
+<div class="eq">\[ t_W = \frac{\bar{x}_A - \bar{x}_B}{\sqrt{\dfrac{s_A^2}{n_A} + \dfrac{s_B^2}{n_B}}} \qquad df_W = \frac{\left(\dfrac{s_A^2}{n_A} + \dfrac{s_B^2}{n_B}\right)^2}{\dfrac{(s_A^2/n_A)^2}{n_A - 1} + \dfrac{(s_B^2/n_B)^2}{n_B - 1}} \]</div>
+<p><strong>Cohen's d.</strong> Η διαφορά μετρημένη σε τυπικές αποκλίσεις: \(d = (\bar{x}_A - \bar{x}_B)/s_p = 3.475 / 8.693 = 0.400\).</p>
+<p><strong>95% CI.</strong> Διαφορά ± 1,975 × τυπικό σφάλμα = 3,475 ± 2,716 = [0,760, 6,190]. (Το 1,975 είναι η κρίσιμη τιμή t για 158 df.)</p>
+<p><strong>Mann-Whitney U.</strong> Κατατάσσετε όλους μαζί και προσθέτετε τις θέσεις κάθε ομάδας (\(R_A\), \(R_B\)):</p>
+<div class="eq">\[ U_A = n_A n_B + \frac{n_A(n_A + 1)}{2} - R_A \qquad U = \min(U_A,\ U_B) \qquad r = \frac{|Z|}{\sqrt{N}} \]</div>
+<p>Με τους αριθμούς μας: \(U_A = 6400 + 3240 - 6574.5 = 3065.5\), όπως στο SPSS.</p>
+</details>
+
+<h2 id="faq">Συχνές ερωτήσεις</h2>
+<details class="q"><summary>Μπορώ να διαβάζω πάντα την κάτω γραμμή (Welch);</summary><p>Ναι. Πολλοί στατιστικοί το προτείνουν, γιατί δουλεύει όταν το άπλωμα διαφέρει και δεν χάνει σχεδόν τίποτα όταν είναι ίδιο. Απλώς γράψτε στη μεθοδολογία ότι χρησιμοποιήσατε το Welch's t-test.</p></details>
+<details class="q"><summary>Οι ομάδες μου έχουν μόνο 15 άτομα η καθεμία. Επιτρέπεται t-test;</summary><p>Ναι, αν το boxplot φαίνεται λογικά συμμετρικό χωρίς τρελές τιμές. Αλλιώς, χρησιμοποιήστε Mann-Whitney.</p></details>
+<details class="q"><summary>Μονόπλευρο ή δίπλευρο p;</summary><p>Δίπλευρο, σχεδόν πάντα. Μονόπλευρο μόνο αν γράψατε πριν μαζέψετε τα δεδομένα ότι η διαφορά μπορεί να πάει μόνο προς μία κατεύθυνση.</p></details>
+<details class="q"><summary>Τι γίνεται αν το p είναι ακριβώς .05;</summary><p>Το όριο .05 είναι σύμβαση, όχι μαγεία. Γράψτε το ακριβές p, το διάστημα εμπιστοσύνης και το μέγεθος επίδρασης, και περιγράψτε το αποτέλεσμα με ειλικρίνεια.</p></details>
+
+<h2 id="refs">Βιβλιογραφία</h2>
+<ul class="refs">
+<li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</li>
+<li>Cohen, J. (1988). <em>Statistical power analysis for the behavioral sciences</em> (2nd ed.). Lawrence Erlbaum Associates.</li>
+<li>Delacre, M., Lakens, D., &amp; Leys, C. (2017). Why psychologists should by default use Welch's t-test instead of Student's t-test. <em>International Review of Social Psychology, 30</em>(1), 92–101. https://doi.org/10.5334/irsp.82</li>
+<li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li>
+<li>Mann, H. B., &amp; Whitney, D. R. (1947). On a test of whether one of two random variables is stochastically larger than the other. <em>The Annals of Mathematical Statistics, 18</em>(1), 50–60. https://doi.org/10.1214/aoms/1177730491</li>
+<li>Welch, B. L. (1947). The generalization of "Student's" problem when several different population variances are involved. <em>Biometrika, 34</em>(1–2), 28–35. https://doi.org/10.1093/biomet/34.1-2.28</li>
+</ul>
+
+<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/dierevnisi-dedomenon-kanonikotita/">Μάθημα 2: Διερεύνηση δεδομένων και κανονικότητα</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/zeygarika-test-epanalamvanomenes-metriseis/">Μάθημα 4: Τα ίδια άτομα, ξανά μετρημένα</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Κολλήσατε στην ανάλυση;</h2>
-<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, να το τρέξετε σε SPSS ή R, να ελέγξετε το output και να το γράψετε σωστά. Η ανάλυση μένει δική σας. Δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Στατιστική ανάλυση</a></div>
+<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, μπορούμε να σας βοηθήσουμε με τη στατιστική ανάλυση στο SPSS, ελέγχουμε τα αποτελέσματα και πώς τα γράφετε σωστά. Η ανάλυση παραμένει δική σας. Λάβετε δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Βοήθεια στη στατιστική ανάλυση</a></div>
 </div>
 </div></section>
 

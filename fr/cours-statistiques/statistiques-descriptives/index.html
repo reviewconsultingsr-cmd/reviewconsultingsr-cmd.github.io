@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistiques descriptives dans SPSS, expliquées simplement</title>
+<meta name="description" content="Décrivez votre échantillon dans SPSS avec des mots simples : n et %, moyenne et SD, médiane et IQR, histogrammes et Tableau 1 au format APA, avec un fichier gratuit et des exercices.">
+<link rel="canonical" href="https://reviewconsulting.eu/fr/cours-statistiques/statistiques-descriptives/">
+<link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/descriptive-statistics/">
+<link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/perigrafiki-statistiki/">
+<link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/cours-statistiques/statistiques-descriptives/">
+<link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dawra-ihsa/ihsa-wasfi/">
+<link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/descriptive-statistics/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://reviewconsulting.eu/fr/cours-statistiques/statistiques-descriptives/">
+<meta property="og:title" content="Statistiques descriptives dans SPSS, expliquées simplement">
+<meta property="og:description" content="Décrivez votre échantillon dans SPSS avec des mots simples : n et %, moyenne et SD, médiane et IQR, histogrammes et Tableau 1 au format APA, avec un fichier gratuit et des exercices.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="el_GR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:site_name" content="Review Consulting">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/fr/cours-statistiques/statistiques-descriptives/#lesson", "name": "Leçon 1: Décrire vos données", "description": "Décrivez votre échantillon dans SPSS avec des mots simples : n et %, moyenne et SD, médiane et IQR, histogrammes et Tableau 1 au format APA, avec un fichier gratuit et des exercices.", "inLanguage": "fr", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/fr/cours-statistiques/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT25M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dois-je indiquer le SD ou le SE ?", "acceptedAnswer": {"@type": "Answer", "text": "Le SD décrit les personnes (leur dispersion). Le SE décrit la précision de la moyenne. Dans le Tableau 1, indiquez le SD."}}, {"@type": "Question", "name": "Combien de décimales ?", "acceptedAnswer": {"@type": "Answer", "text": "En général une de plus que la mesure d’origine, et deux pour la plupart des scores. Les pourcentages avec une décimale."}}, {"@type": "Question", "name": "SPSS indique-t-il quelles variables sont catégorielles ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, dans Variable View, colonne Measure : Nominal et Ordinal sont des catégories, Scale est numérique. Réglez-la correctement et SPSS vous proposera les bons graphiques."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://reviewconsulting.eu/fr/"}, {"@type": "ListItem", "position": 2, "name": "Cours de statistiques gratuit", "item": "https://reviewconsulting.eu/fr/cours-statistiques/"}, {"@type": "ListItem", "position": 3, "name": "Leçon 1: Décrire vos données", "item": "https://reviewconsulting.eu/fr/cours-statistiques/statistiques-descriptives/"}]}]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>/* Review Consulting v3 */
+:root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
+--serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.65;color:var(--ink2);background:var(--white);font-feature-settings:"kern","liga"}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:2px}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;inset-inline-start:8px;top:8px;transform:translateY(-300%);background:var(--ink);color:#fff;padding:8px 14px;z-index:100}
+.skip:focus{transform:none}
+h1,h2,h3,h4{color:var(--ink);margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.015em}
+h2{font-size:clamp(30px,3.1vw,42px);line-height:1.15}
+h3{font-size:19px;font-weight:600;line-height:1.35}
+/* buttons */
+.b{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:4px;border:1px solid var(--ink);cursor:pointer;font-family:inherit;line-height:1.2}
+.b:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.b-sm{padding:10px 18px;font-size:15px}
+.b-o{background:transparent;color:var(--ink)}
+.b-o:hover{background:var(--ink);border-color:var(--ink)}
+.tl{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--teal-l);text-decoration-thickness:2px;text-underline-offset:5px}
+.tl:hover{color:var(--teal)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+/* header */
+.hd{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--rule)}
+.hd-in{display:flex;align-items:center;gap:32px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:-.01em}
+.logo:hover{color:var(--ink)}
+.logo svg{width:34px;height:34px;flex:none}
+.nav{display:flex;gap:28px;margin-left:auto}
+.nav a{color:var(--ink2);text-decoration:none;font-size:15.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--teal-l)}
+.hd-r{display:flex;align-items:center;gap:14px}
+.lang{display:flex;gap:2px;font-size:13px}
+.lang button,.lang a{background:none;border:0;padding:6px 7px;font:inherit;font-weight:600;color:var(--slate);cursor:pointer;text-decoration:none;border-bottom:2px solid transparent}
+.lang button.on,.lang a.on{color:var(--ink);border-bottom-color:var(--teal-l)}
+.burger{display:none;width:42px;height:42px;background:none;border:1px solid var(--rule);border-radius:4px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:6px}
+.burger span{display:block;width:18px;height:1.5px;background:var(--ink)}
+/* hero */
+.hero{padding:88px 0 0}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.by{margin:0 0 22px;font-size:15px;color:var(--slate)}
+.hero h1{font-size:clamp(34px,3.7vw,52px);line-height:1.08;letter-spacing:-.022em;margin:0 0 26px;max-width:19ch}
+.lead{font-size:20px;line-height:1.55;color:var(--ink2);max-width:34em;margin:0 0 34px}
+.note{margin:22px 0 0;font-size:15px;color:var(--slate)}
+.hero-fig{margin:0;padding:22px 22px 16px;border:1px solid var(--rule);border-radius:6px;background:#fff}
+.hero-fig svg{display:block;width:100%;height:auto}
+.hero-fig figcaption,.prisma figcaption{font-size:13.5px;color:var(--slate);margin-top:12px;line-height:1.5}
+.pubs-strip{margin-top:88px;padding-top:28px;padding-bottom:30px;border-top:1px solid var(--rule);display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:baseline}
+.ps-l{margin:0;font-size:14px;color:var(--slate);line-height:1.45}
+.pubs-strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 34px}
+.pubs-strip li{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink)}
+/* sections */
+.sec{padding:104px 0}
+.sec-m{background:var(--mist)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end;margin-bottom:52px}
+.sh p{margin:0;color:var(--slate);max-width:34em}
+/* service rows */
+.rows{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,5fr) minmax(0,2.6fr);gap:40px;padding:30px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.row h3{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:-.01em}
+.row p{margin:0;color:var(--slate)}
+.row a{justify-self:end;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--teal-l);text-decoration-thickness:2px;text-underline-offset:5px;font-size:15.5px}
+.row a:hover{color:var(--teal)}
+/* method */
+.meth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:72px;align-items:start}
+.stages{list-style:none;margin:0;padding:0;counter-reset:st}
+.stages li{counter-increment:st;display:grid;grid-template-columns:64px 1fr;column-gap:8px;padding:24px 0;border-top:1px solid var(--rule)}
+.stages li:last-child{border-bottom:1px solid var(--rule)}
+.stages li:before{content:counter(st);grid-row:span 2;font-family:var(--serif);font-size:40px;line-height:1;color:var(--teal);font-weight:400}
+.stages h3{margin-bottom:4px}
+.stages p{margin:0;color:var(--slate)}
+.prisma{margin:0;position:sticky;top:110px;background:#fff;border:1px solid var(--rule);border-radius:6px;padding:24px}
+.prisma svg{display:block;width:100%;height:auto}
+.pk{margin-top:88px}
+.pk-h{font-family:var(--serif);font-weight:500;font-size:28px;margin-bottom:28px}
+.pk-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.pk-g>div{padding:26px 32px 26px 0}
+.pk-g>div+div{padding-left:32px;border-left:1px solid var(--rule)}
+.pk-g h4{font-size:20px;font-family:var(--serif);font-weight:600}
+.pk-g p{margin:4px 0 14px;color:var(--slate)}
+.pk-g ul,.ticks{list-style:none;margin:0;padding:0}
+.pk-g li,.ticks li{position:relative;padding-left:22px;margin:7px 0;font-size:15.5px}
+.pk-g li:before,.ticks li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--teal-l)}
+.fine{font-size:14px;color:var(--slate);margin:26px 0 0}
+/* quote */
+.quote-s{background:var(--ink);color:#fff;padding:100px 0}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 48px}
+.quote{margin:0}
+.quote blockquote{margin:0;font-family:var(--serif);font-size:clamp(19px,1.6vw,22px);line-height:1.4;font-weight:400;letter-spacing:-.01em}
+.quote blockquote:before{content:"“";display:block;font-size:80px;line-height:.6;color:var(--teal-l);margin-bottom:18px}
+.quote figcaption{margin-top:26px;color:#AFC0D2;font-size:15.5px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:80px}
+.who{margin:34px 0 0;font-family:var(--serif);font-size:22px;color:var(--ink);font-weight:500}
+.who span{display:block;font-family:var(--sans);font-size:15px;color:var(--slate);font-weight:400;margin-top:4px}
+.links{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.links a{font-weight:600}
+.big{font-family:var(--serif);font-size:23px;line-height:1.5;color:var(--ink);margin:0 0 22px}
+.about-r h3{margin:42px 0 6px}
+.pubs{list-style:none;margin:0 0 20px;padding:0}
+.pubs li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.pubs a{color:var(--ink);text-decoration:none;font-weight:500}
+.pubs a:hover{color:var(--teal);text-decoration:underline}
+.pubs span{display:block;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--slate);margin-top:4px}
+/* resources */
+.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}
+.kit{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--teal-l);border-radius:6px;padding:36px}
+.kit h3,.guides h3{font-family:var(--serif);font-weight:500;font-size:26px;margin-bottom:10px}
+.kit>p{margin:0 0 16px;color:var(--slate)}
+.kitf{display:grid;gap:14px;margin-top:24px;padding-top:24px;border-top:1px solid var(--rule)}
+#kitStatus,#formStatus{margin:0;font-size:15px;color:var(--teal);font-weight:600}
+.gl{list-style:none;margin:0 0 40px;padding:0;border-top:1px solid var(--ink)}
+.gl li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.gl a{font-weight:600;color:var(--ink);text-decoration:none;font-size:17.5px}
+.gl a:hover{color:var(--teal);text-decoration:underline}
+.gl span{display:block;color:var(--slate);font-size:15px}
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:36px}
+.v{border-radius:6px;overflow:hidden;background:var(--ink)}
+.v iframe{display:block;width:100%;aspect-ratio:9/16;border:0}
+/* faq */
+.faq .sh{grid-template-columns:1fr;margin-bottom:0}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:start}
+.qa{border-top:1px solid var(--ink)}
+.qa details{border-bottom:1px solid var(--rule)}
+.qa summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:600;color:var(--ink);font-size:18px;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-75%) rotate(45deg);transition:transform .2s}
+.qa details[open] summary:after{transform:translateY(-25%) rotate(-135deg)}
+.qa details p{margin:0 0 22px;color:var(--slate);max-width:40em}
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:80px;align-items:start}
+.ct-l>p{color:var(--slate);margin:18px 0 0}
+.prom{margin:36px 0 0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px;padding-top:24px;border-top:1px solid var(--rule)}
+.prom dt{font-weight:600;color:var(--ink)}
+.prom dd{margin:0;color:var(--slate)}
+.mail{font-size:15.5px;margin-top:30px!important}
+form{display:grid;gap:18px}
+#assessForm{background:var(--mist);border-radius:6px;padding:36px}
+label{display:grid;gap:6px;font-weight:600;font-size:14.5px;color:var(--ink)}
+input,select,textarea{font:inherit;font-weight:400;font-size:16px;color:var(--ink);background:#fff;border:1px solid #BFC9D5;border-radius:4px;padding:12px 14px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal-l);outline-offset:0;border-color:var(--teal)}
+textarea{min-height:140px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--slate)}
+label.consent input{width:auto;margin-top:4px;flex:none}
+form .b{justify-self:start}
+/* footer */
+.ft{background:var(--ink);color:#AFC0D2;padding:80px 0 40px;font-size:15px}
+.ft .logo{color:#fff}
+.ft-g{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:40px}
+.ft-b p{margin:18px 0 0;max-width:30em;line-height:1.6}
+.ft h4{color:#fff;font-size:15px;font-weight:600;margin:6px 0 14px}
+.ft ul{list-style:none;margin:0;padding:0}
+.ft li{margin:0 0 9px}
+.ft a{color:#D3DDE8;text-decoration:none}
+.ft a:hover{color:#fff;text-decoration:underline}
+.ft-c{margin:60px 0 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:#8597AC}
+.mcta{display:none}
+/* entrance: one orchestrated moment, the hero forest plot */
+@media (prefers-reduced-motion:no-preference){
+ .fp-row{opacity:0;animation:fpIn .5s ease-out forwards}
+ .fp-dia{opacity:0;transform-box:fill-box;transform-origin:center;animation:fpDia .6s cubic-bezier(.2,.7,.2,1) 1.5s forwards}
+ @keyframes fpIn{to{opacity:1}}
+ @keyframes fpDia{from{opacity:0;transform:scaleX(.2)}to{opacity:1;transform:none}}
+}
+/* responsive */
+@media(max-width:1080px){
+ .quotes{grid-template-columns:1fr;gap:48px;max-width:720px}
+ .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--rule);flex-direction:column;gap:0;padding:8px 32px 18px}
+ .nav.open{display:flex}
+ .nav a{padding:14px 0;border-bottom:1px solid var(--rule);font-size:17px}
+ .burger{display:flex}
+ .hd-r{margin-left:auto}
+ .hd-r .b-sm{display:none}
+ .hero-in,.meth,.about,.res,.faq,.ct{grid-template-columns:1fr;gap:48px}
+ .prisma{position:static}
+ .hero h1{max-width:18ch}
+ .ft-g{grid-template-columns:1fr 1fr}.ft-b{grid-column:1/-1}
+}
+@media(max-width:760px){
+ .w{padding:0 20px}
+ .hero{padding-top:48px}
+ .sec{padding:72px 0}
+ .sh{grid-template-columns:1fr;gap:14px;margin-bottom:36px}
+ .row{grid-template-columns:1fr;gap:8px;padding:24px 0}
+ .row a{justify-self:start;margin-top:6px}
+ .pubs-strip{grid-template-columns:1fr;gap:12px;margin-top:56px}
+ .pk-g{grid-template-columns:1fr}
+ .pk-g>div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+ .vids{grid-template-columns:1fr 1fr}.v3{display:none}
+ .r2{grid-template-columns:1fr}
+ #assessForm,.kit{padding:24px}
+ .quote-s{padding:72px 0}
+ .quotes{grid-template-columns:1fr;gap:48px}
+ .mcta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;text-align:center;box-shadow:0 10px 30px rgba(14,32,56,.3);transition:transform .25s}
+ .mcta.hide{transform:translateY(150%)}
+ .ft{padding-bottom:90px}
+}
+@media(max-width:480px){.ft-g{grid-template-columns:1fr}.hd-in{min-height:64px}.logo span{font-size:18px}}
+
+.row-phd{border-bottom-color:var(--ink)}
+.row-phd h3{color:var(--teal)}
+
+.logo,.nav a,.b-sm,.lang a,.lang button{white-space:nowrap}
+html,body{overflow-x:clip}
+@media(min-width:1081px) and (max-width:1500px){.nav{gap:18px}.nav a{font-size:14.5px}.hd-in{gap:22px}}
+/* language dropdown */
+.lsel{position:relative}
+.lsel summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;font-size:13.5px;font-weight:600;color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:7px 10px;line-height:1;user-select:none}
+.lsel summary::-webkit-details-marker{display:none}
+.lsel summary:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);margin-inline-start:2px}
+.lsel[open] summary:after{transform:translateY(1px) rotate(-135deg)}
+.lsel summary svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6}
+.lsel summary:hover{border-color:var(--teal-l)}
+.lsel ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);list-style:none;margin:0;padding:6px;background:#fff;border:1px solid var(--rule);border-radius:6px;box-shadow:0 14px 34px rgba(14,32,56,.14);min-width:160px;z-index:60}
+.lsel li a{display:block;padding:9px 12px;border-radius:4px;color:var(--ink);text-decoration:none;font-size:15px}
+.lsel li a:hover{background:var(--mist)}
+.lsel li a.on{font-weight:600;color:var(--teal)}
+
+:root{--navy:#0E2038;--line:#D6DDE6;--mut:#4E5D71;--muted:#4E5D71;--bg:#F1F4F7}
+.wrap{max-width:820px;margin:0 auto;padding:0 32px}
+.hero{background:#fff;padding:72px 0 56px;border-bottom:1px solid var(--rule)}
+.crumbs{font-size:14px;color:var(--slate);margin-bottom:28px}.crumbs a{color:var(--slate)}
+.meta{color:var(--slate);font-size:14px}
+.hero h1{max-width:none;font-size:clamp(34px,4.4vw,52px);line-height:1.1;letter-spacing:-.022em;margin:0 0 22px}
+.hero p{font-size:19px;line-height:1.6;color:var(--ink2);margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:32px}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:4px;border:1px solid var(--ink);line-height:1.2}
+.btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+section{padding:64px 0}
+section.alt{background:var(--mist)}
+section h2{font-size:clamp(26px,2.8vw,34px);margin:0 0 18px}
+section h3{margin:0 0 6px}
+section p,section li{color:var(--ink2)}
+.steps{counter-reset:s;margin-top:26px;border-top:1px solid var(--ink)}
+.step{counter-increment:s;display:grid;grid-template-columns:56px 1fr;padding:20px 0;border-bottom:1px solid var(--rule)}
+.step:before{content:counter(s);grid-row:span 2;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--teal)}
+.step p{margin:0;color:var(--slate)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:20px;border-top:1px solid var(--ink)}
+.card{padding:20px 0;border-bottom:1px solid var(--rule)}
+.card p{margin:0;color:var(--slate)}
+.quote{margin:40px 0 0;font-family:var(--serif);font-size:22px;line-height:1.5;color:var(--ink);padding-left:24px;border-left:2px solid var(--teal-l)}
+.quote span{display:block;font-family:var(--sans);font-size:15px;color:var(--slate);margin-top:12px}
+.vid{display:grid;grid-template-columns:280px 1fr;gap:32px;align-items:center}
+.vid iframe{width:280px;height:498px;border:0;border-radius:6px;background:var(--ink)}
+details:not(.lsel){border-bottom:1px solid var(--rule)}
+details:not(.lsel):first-of-type{border-top:1px solid var(--ink)}
+details:not(.lsel)>summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-weight:600;color:var(--ink);position:relative}
+summary::-webkit-details-marker{display:none}
+details:not(.lsel)>summary:after{content:"";position:absolute;right:6px;top:50%;width:10px;height:10px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-75%) rotate(45deg)}
+details:not(.lsel)[open]>summary:after{transform:translateY(-25%) rotate(-135deg)}
+details p{margin:0 0 18px;color:var(--slate)}
+.box{background:var(--ink);color:#fff;border-radius:6px;padding:48px}
+.box h2{color:#fff}.box p{color:#C9D5E2;margin:0 0 26px}
+.box .btn{background:#fff;color:var(--ink);border-color:#fff}
+.box .btn:hover{background:var(--teal-l);border-color:var(--teal-l);color:var(--ink)}
+.box .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.box .cta{justify-content:flex-start!important}
+.toc{background:var(--mist);border-radius:6px;padding:20px 24px}
+.fig{border-radius:6px!important}
+pre{border-radius:6px!important}
+.nlpop-pyro{display:none!important}
+.nlpop-box{text-align:left}
+.nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
+.nlpop .btn{width:100%;text-align:center}
+@media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
+</style>
+<style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}</style>
+<style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
+<style>.pbar{background:#0E2038}.pbar-in{max-width:1200px;margin:0 auto;padding:7px 32px;min-height:50px;display:flex;align-items:center;justify-content:flex-end}.pbar a{display:inline-flex;align-items:center;gap:9px;color:#0E2038;background:#40C4B4;font-size:16px;font-weight:700;text-decoration:none;padding:9px 20px;border-radius:999px;white-space:nowrap;transition:background .15s}.pbar a:hover{background:#fff;color:#0E2038}.pbar a:focus-visible{outline:2px solid #fff;outline-offset:3px}.pbar svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;flex:none}@media(max-width:760px){.pbar-in{padding:6px 20px;min-height:46px}.pbar a{font-size:15px;padding:8px 16px}}</style>
+<meta property="og:image" content="https://reviewconsulting.eu/img/og-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Review Consulting : revue systématique, méta-analyse et aide au mémoire">
+<meta name="twitter:image" content="https://reviewconsulting.eu/img/og-fr.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Statistiques descriptives dans SPSS, expliquées simplement">
+<meta name="twitter:description" content="Décrivez votre échantillon dans SPSS avec des mots simples : n et %, moyenne et SD, médiane et IQR, histogrammes et Tableau 1 au format APA, avec un fichier gratuit et des exercices.">
+<style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
+<style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/fr/cours-statistiques/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Cours de statistiques</span></a><a href="/portal/?lang=fr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portail</span></a></div></div>
+<header class="hd"><div class="w hd-in"><a class="logo" href="/fr/" aria-label="Review Consulting"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E2038"/><polygon points="100,30 124,66 76,66" fill="#40C4B4"/><polygon points="73,72 127,72 148,104 52,104" fill="#F5F7FA"/><polygon points="48,110 152,110 172,142 28,142" fill="#F5F7FA" fill-opacity=".7"/></svg><span>Review Consulting</span></a><nav class="nav" id="nav"><a href="/fr/#services">Services</a><a href="/fr/#method">Méthode</a><a href="/fr/#about">À propos</a><a href="/fr/#resources">Ressources gratuites</a><a href="/fr/#faq">Questions fréquentes</a><a href="/fr/guide/">Guides</a></nav><div class="hd-r"><details class="lsel"><summary aria-label="Langue" title="Langue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg><span>FR</span></summary><ul><li><a href="/statistics-course/descriptive-statistics/" hreflang="en" lang="en" onclick="try{localStorage.setItem('rc_lang','en')}catch(e){}">English</a></li><li><a href="/el/mathima-statistikis/perigrafiki-statistiki/" hreflang="el" lang="el" onclick="try{localStorage.setItem('rc_lang','el')}catch(e){}">Ελληνικά</a></li><li><a href="/fr/cours-statistiques/statistiques-descriptives/" hreflang="fr" lang="fr" aria-current="true" class="on" onclick="try{localStorage.setItem('rc_lang','fr')}catch(e){}">Français</a></li><li><a href="/ar/dawra-ihsa/ihsa-wasfi/" hreflang="ar" lang="ar" onclick="try{localStorage.setItem('rc_lang','ar')}catch(e){}">العربية</a></li></ul></details><a class="b b-sm b-o" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Réserver un appel</a><a class="b b-sm" href="/fr/#contact">Évaluation gratuite</a><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div></div></header>
+<main id="main">
+
+<div class="hero"><div class="wrap">
+<div class="crumbs"><a href="/?lang=fr">Accueil</a> › <a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> › Leçon 1 : Décrire vos données</div>
+<h1>Leçon 1 : Décrire vos données (statistiques descriptives)</h1>
+<p>Avant tout test, vous décrivez qui vous avez étudié : combien de personnes, quel âge, combien dans chaque groupe, leurs scores moyens. Cette leçon montre comment faire dans SPSS, avec des mots simples. C’est la leçon la plus facile et chaque mémoire en a besoin.</p>
+<div class="meta">Cours de statistiques gratuit · Leçon 1 sur 13 · Environ 25 minutes · Logiciel : IBM SPSS Statistics</div>
+</div></div>
+
+<section><div class="wrap art">
+
+<div class="lo"><h2>Toute la leçon en 30 secondes</h2><ul><li>Groupes (sexe, programme) : indiquez <strong>combien</strong> et <strong>quel pourcentage</strong>.</li><li>Nombres en forme de cloche (âge, notes) : indiquez la <strong>moyenne et l’écart-type (SD)</strong>.</li><li>Nombres asymétriques (heures en ligne, argent) : indiquez la <strong>médiane et l’IQR</strong>.</li><li>Vérifiez toujours d’abord la plus petite et la plus grande valeur, pour repérer les fautes de saisie.</li></ul></div>
+
+<h2 id="data">Ce dont vous avez besoin</h2>
+<p>IBM SPSS Statistics et notre fichier d’entraînement gratuit. Toutes les leçons du cours utilisent le même fichier : vous cliquez en même temps que nous et vous obtenez exactement nos chiffres. Il contient 240 étudiants de trois programmes (A, B et C), avec leur stress, leur anxiété, leur sommeil, leur usage des réseaux sociaux, leurs réponses à un questionnaire et leurs notes.</p>
+<p class="note">Les données sont inventées pour l’enseignement. Ce ne sont pas de vrais étudiants.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Télécharger le fichier d’entraînement (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Le même fichier en CSV</a>
+</div>
+<p>Ouvrez-le dans SPSS avec <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Cinq mots à connaître d’abord</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Mot</th><th>Ce que cela veut vraiment dire</th><th>Exemple de la vie courante</th></tr></thead><tbody><tr><th>Variable</th><td>Une colonne de votre fichier. Une information sur chaque personne.</td><td>Âge, sexe, score de stress.</td></tr><tr><th>Catégorielle</th><td>Une variable qui range les personnes en groupes. On les compte, on n’en fait pas la moyenne.</td><td>Sexe (femme, homme), programme (A, B, C).</td></tr><tr><th>Numérique (scale)</th><td>Un vrai nombre dont on peut faire la moyenne.</td><td>Âge en années, heures de sommeil, score de 0 à 100.</td></tr><tr><th>Moyenne et médiane</th><td>Moyenne : la somme divisée par le nombre. Médiane : la personne du milieu quand tout le monde est rangé du plus petit au plus grand.</td><td>Salaires 1, 2, 3, 4 et 100 : moyenne 22, médiane 3. La médiane ne se laisse pas tromper par la seule personne riche.</td></tr><tr><th>SD et IQR</th><td>À quel point les nombres sont dispersés. Le SD va avec la moyenne, l’IQR (la moitié du milieu) va avec la médiane.</td><td>SD 1 : tout le monde se ressemble. SD 10 : grandes différences entre les personnes.</td></tr></tbody></table></div>
+<h2 id="why">Pourquoi cette leçon vient en premier</h2>
+<p>Chaque mémoire contient un <strong>Tableau 1</strong> qui décrit les participants : combien, quel âge, combien de femmes, leurs scores moyens. Les examinateurs le lisent en premier. S’il est faux, ils ne font plus confiance à la suite. Les statistiques descriptives ne testent rien. Elles disent simplement au lecteur <strong>qui vous avez étudié et à quoi ressemblent leurs chiffres</strong>.</p>
+<div class="rule"><p><strong>La règle d’or :</strong> groupes (catégorielles) → indiquez <strong>n et %</strong>. Nombres en forme de cloche → indiquez <strong>moyenne et SD</strong>. Nombres asymétriques → indiquez <strong>médiane et IQR</strong>.</p></div>
+<h2 id="cat">Étape 1. Comptez les groupes (Frequencies)</h2>
+<ol class="steps"><li>Cliquez sur <strong>Analyze › Descriptive Statistics › Frequencies</strong>.</li><li>Déplacez à droite <em>Study programme</em>, <em>Sex</em>, <em>Year of study</em> et <em>Regular exercise</em>.</li><li>Laissez <strong>Display frequency tables</strong> coché et cliquez sur <strong>OK</strong>.</li></ol><figure class="sx"><a href="/assets/course/v2/l1-sex-frequencies.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l1-sex-frequencies.jpg" width="573" height="133" loading="lazy" alt="Tableau de fréquences SPSS pour le sexe : 142 femmes (59,2 %) et 98 hommes (40,8 %)."></a><figcaption>Fréquences pour le sexe. Lisez la colonne <strong>Valid Percent</strong>.</figcaption></figure>
+<p><strong>Comment le lire :</strong> 142 étudiants sont des femmes (59,2 %) et 98 des hommes (40,8 %). Utilisez <strong>Valid Percent</strong>, qui ignore les réponses manquantes. Ici personne ne manque, donc Percent et Valid Percent sont identiques.</p>
+<p>Les autres tableaux indiquent : 80 étudiants dans chaque programme (33,3 % chacun) ; 70 en 1re année, 65 en 2e, 59 en 3e et 46 en 4e ; 113 (47,1 %) font régulièrement du sport.</p>
+
+<h2 id="num">Étape 2. Décrivez les nombres (Descriptives)</h2>
+<ol class="steps"><li>Cliquez sur <strong>Analyze › Descriptive Statistics › Descriptives</strong>.</li><li>Déplacez à droite <em>Age</em>, <em>Sleep per night</em>, <em>Stress score, start of semester</em>, <em>Anxiety score</em> et <em>Grade point average</em>.</li><li>Cliquez sur <strong>Options</strong>, gardez Mean, Std. deviation, Minimum et Maximum. Cliquez sur Continue, puis OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l1-descriptive-statistics.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l1-descriptive-statistics.jpg" width="756" height="211" loading="lazy" alt="Tableau Descriptive Statistics de SPSS pour l’âge, le sommeil, le stress, l’anxiété et la moyenne des notes."></a><figcaption>Descriptive Statistics : une ligne par variable.</figcaption></figure>
+<p><strong>Comment le lire :</strong> les étudiants ont en moyenne <strong>24,32 ans (SD 2,24)</strong>, de 20 à 31 ans. Ils dorment 6,91 heures (SD 1,12), leur score de stress est de 51,37 (SD 9,26) et leur moyenne des notes de 6,78 (SD 1,14).</p>
+<p class="tip"><strong>Une vérification rapide qui évite la honte :</strong> regardez toujours Minimum et Maximum. Un âge de 240 ou une note de 99 signifie une faute de saisie dans les données. Corrigez-la avant toute analyse.</p>
+<h2 id="skewed">Étape 3. Quand la moyenne ment : les données asymétriques</h2>
+<p>L’usage des réseaux sociaux est une variable asymétrique classique : la plupart des étudiants les utilisent 1 à 4 heures, quelques-uns 10 heures ou plus. Voyons ce qui se passe.</p>
+<ol class="steps"><li>Cliquez sur <strong>Analyze › Descriptive Statistics › Frequencies</strong> et déplacez <em>Social media per day</em> à droite.</li><li>Décochez <strong>Display frequency tables</strong> (il y aurait trop de lignes).</li><li>Cliquez sur <strong>Statistics</strong> : cochez Mean, Median, Std. deviation, Minimum, Maximum et <strong>Quartiles</strong>.</li><li>Cliquez sur <strong>Charts</strong> : choisissez Histograms et cochez <strong>Show normal curve</strong>. Cliquez sur OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l1-social-media-statistics.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l1-social-media-statistics.jpg" width="260" height="313" loading="lazy" alt="Statistiques SPSS pour les réseaux sociaux : moyenne 2,767, médiane 2,200, quartiles 1,400 et 3,675."></a><figcaption>Statistiques pour l’usage des réseaux sociaux.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l1-histogram-social-media.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l1-histogram-social-media.jpg" width="760" height="524" loading="lazy" alt="Histogramme SPSS des heures sur les réseaux sociaux, avec une longue queue à droite."></a><figcaption>Histogramme : une grande pile à gauche et une longue queue à droite.</figcaption></figure>
+<p><strong>Comment le lire :</strong> la moyenne est de <strong>2,77 heures</strong> mais la médiane n’est que de <strong>2,20 heures</strong>. Les quelques gros utilisateurs (jusqu’à 13,4 heures) tirent la moyenne vers le haut. L’histogramme montre la longue queue à droite. Ici, indiquez donc la <strong>médiane (2,20) et l’IQR</strong> : du 25e percentile (1,40) au 75e (3,68), soit un IQR de 2,28 heures.</p>
+<div class="rule"><p><strong>Test simple :</strong> si la moyenne et la médiane sont nettement différentes, les données sont asymétriques : utilisez la médiane et l’IQR.</p></div>
+<h2 id="groups">Étape 4. Décrivez chaque groupe séparément</h2>
+<p>Le Tableau 1 présente souvent les groupes côte à côte. Utilisez <strong>Analyze › Compare Means and Proportions › Means</strong> : mettez les scores dans Dependent List et <em>Study programme</em> dans Independent List. Dans <strong>Options</strong>, ajoutez Median.</p>
+<figure class="sx"><a href="/assets/course/v2/l1-means-by-programme.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l1-means-by-programme.jpg" width="760" height="478" loading="lazy" alt="Tableau Report de SPSS avec le stress, l’anxiété et la moyenne des notes par programme."></a><figcaption>Moyennes, SD et médianes pour chaque programme.</figcaption></figure>
+<p>Le programme A a le stress le plus élevé (54,19) et les notes les plus basses (6,45). Savoir si ces différences sont réelles ou dues au hasard, c’est la question des leçons suivantes (les tests). Ici, on <strong>décrit</strong> seulement.</p>
+
+<h2 id="write">Étape 5. Rédigez-le dans votre mémoire</h2>
+<blockquote class="apa">L’échantillon comprenait 240 étudiants (142 femmes, 59,2 %), d’un âge moyen de 24,32 ans (SD = 2,24, étendue 20–31). Les étudiants dormaient en moyenne 6,91 heures par nuit (SD = 1,12). L’usage quotidien des réseaux sociaux présentait une asymétrie à droite (Mdn = 2,20 h, IQR = 1,40–3,68).</blockquote>
+<p>En style APA : n et % pour les groupes, M (SD) pour les nombres en forme de cloche, Mdn (IQR) pour les nombres asymétriques. Mettez tous les chiffres dans le Tableau 1 et ne citez dans le texte que les plus importants.</p>
+
+<h2 id="syntax">Raccourci : copier-coller</h2>
+<pre><code>FREQUENCIES VARIABLES=programme sex year exercise /ORDER=ANALYSIS.
+DESCRIPTIVES VARIABLES=age sleep_hours stress_pre anxiety gpa
+  /STATISTICS=MEAN STDDEV MIN MAX.
+FREQUENCIES VARIABLES=social_media_hours /FORMAT=NOTABLE
+  /STATISTICS=MEAN MEDIAN STDDEV MINIMUM MAXIMUM /NTILES=4
+  /HISTOGRAM NORMAL.
+MEANS TABLES=stress_pre anxiety gpa BY programme
+  /CELLS=MEAN COUNT STDDEV MEDIAN.</code></pre>
+<h2 id="mistakes">Les 5 erreurs les plus fréquentes</h2>
+<ol>
+<li><strong>Faire la moyenne d’une catégorie.</strong> « Sexe moyen = 1,41 » ne veut rien dire. Indiquez n et %.</li>
+<li><strong>La moyenne pour des données asymétriques.</strong> Heures en ligne, argent, jours d’hospitalisation : utilisez la médiane et l’IQR.</li>
+<li><strong>Trop de décimales.</strong> Âge 24,316667 ans : arrondissez à une ou deux décimales.</li>
+<li><strong>Oublier les données manquantes.</strong> Si 12 personnes n’ont pas répondu, dites-le (n = 228).</li>
+<li><strong>Ne pas vérifier l’étendue.</strong> Regardez Minimum et Maximum avant toute chose.</li>
+</ol>
+<h2 id="exercises">Entraînement : 4 exercices corrigés</h2>
+<p>Toutes les réponses viennent des résultats SPSS sur le fichier d’entraînement.</p>
+<div class="ex"><h3>Exercice 1. Combien de femmes ?</h3><p>Lancez Frequencies pour <em>sex</em>. Combien y a-t-il de femmes, et quel pourcentage ?</p><details class="q"><summary>Voir la réponse</summary><p>142 femmes, <strong>59,2 %</strong> (Valid Percent). À rédiger ainsi : 142 femmes (59,2 %).</p></details></div><div class="ex"><h3>Exercice 2. L’âge</h3><p>Quels sont la moyenne, le SD, le minimum et le maximum de l’âge ?</p><details class="q"><summary>Voir la réponse</summary><p>M = 24,32, SD = 2,24, de 20 à 31. À rédiger : âge moyen 24,32 ans (SD = 2,24, étendue 20–31).</p></details></div><div class="ex"><h3>Exercice 3. Moyenne ou médiane ?</h3><p>Pour les réseaux sociaux, la moyenne est de 2,77 et la médiane de 2,20. Laquelle indiquer, et pourquoi ?</p><details class="q"><summary>Voir la réponse</summary><p>La <strong>médiane</strong> (avec l’IQR), car les deux nombres sont nettement différents et l’histogramme a une longue queue à droite. Quelques gros utilisateurs tirent la moyenne vers le haut.</p></details></div><div class="ex"><h3>Exercice 4. Quel programme est le plus anxieux ?</h3><p>Avec Means, trouvez la médiane du score d’anxiété dans chaque programme.</p><details class="q"><summary>Voir la réponse</summary><p>Programme A : 8. Programme B : 7. Programme C : 7. Le programme A est le plus anxieux, mais savoir si la différence est réelle demande un test (Leçon 5, Kruskal-Wallis).</p></details></div>
+<h2 id="maths">Pour les curieux : les formules</h2>
+<details class="q math"><summary>Voir les formules</summary>
+<p><strong>Moyenne :</strong> on additionne tout et on divise par n.</p>
+<div class="eq">\[ \bar{x} = \frac{\sum x_i}{n} \]</div>
+<p><strong>Écart-type :</strong> la distance habituelle d’une personne à la moyenne (pour un échantillon, on divise par n − 1).</p>
+<div class="eq">\[ s = \sqrt{\frac{\sum (x_i - \bar{x})^2}{n - 1}} \]</div>
+<p><strong>IQR :</strong> 75e percentile moins 25e percentile. Pour les réseaux sociaux : 3,675 − 1,400 = 2,275 heures.</p>
+</details>
+<h2 id="faq">Questions fréquentes</h2><details class="q"><summary>Dois-je indiquer le SD ou le SE ?</summary><p>Le SD décrit les personnes (leur dispersion). Le SE décrit la précision de la moyenne. Dans le Tableau 1, indiquez le SD.</p></details><details class="q"><summary>Combien de décimales ?</summary><p>En général une de plus que la mesure d’origine, et deux pour la plupart des scores. Les pourcentages avec une décimale.</p></details><details class="q"><summary>SPSS indique-t-il quelles variables sont catégorielles ?</summary><p>Oui, dans Variable View, colonne Measure : Nominal et Ordinal sont des catégories, Scale est numérique. Réglez-la correctement et SPSS vous proposera les bons graphiques.</p></details><h2 id="refs">Références</h2><ul class="refs"><li>Altman, D. G., &amp; Bland, J. M. (1996). Detecting skewness from summary information. <em>BMJ, 313</em>(7066), 1200. https://doi.org/10.1136/bmj.313.7066.1200</li><li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Leçon suivante:</strong> <a href="/fr/cours-statistiques/exploration-normalite/">Leçon 2: Exploration des données et normalité</a></p><p><a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> · <a href="/fr/guide/choisir-test-statistique/">Quel test statistique choisir ?</a> · <a href="/fr/guide/rapporter-statistiques-apa/">Modèles APA pour chaque test</a></p>
+<div class="box" style="margin-top:44px">
+<h2>Bloqué dans votre analyse ?</h2>
+<p>Nous offrons uniquement un accompagnement méthodologique : nous vous aidons à choisir le bon test, nous pouvons vous aider avec l’analyse statistique dans SPSS, nous vérifions les résultats et la façon de les rédiger. L’analyse reste la vôtre. Recevez une évaluation gratuite et confidentielle sous 48 heures.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Réserver un appel gratuit de 30 min</a><a class="btn ghost" href="/?lang=fr#contact">Demander une évaluation gratuite</a><a class="btn ghost" href="/fr/analyse-statistique/">Aide en analyse statistique</a></div>
+</div>
+</div></section>
+
+</main>
+<footer class="ft"><div class="w"><div class="ft-g"><div class="ft-b"><a class="logo" href="/fr/"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="40" fill="#0E2038"/><polygon points="100,30 124,66 76,66" fill="#40C4B4"/><polygon points="73,72 127,72 148,104 52,104" fill="#F5F7FA"/><polygon points="48,110 152,110 172,142 28,142" fill="#F5F7FA" fill-opacity=".7"/></svg><span>Review Consulting</span></a><p>Accompagnement méthodologique pour thèses de doctorat, mémoires, revues systématiques et méta-analyses. En ligne, pour des clients du monde entier.</p><p><a href="mailto:info@reviewconsulting.eu">info@reviewconsulting.eu</a><br><a href="https://reviewconsulting.eu">https://reviewconsulting.eu</a></p></div><div><h4>Services</h4><ul><li><a href="/fr/analyse-statistique/">Analyse statistique</a></li><li><a href="/fr/memoire-de-licence/">Mémoire de licence</a></li><li><a href="/fr/travaux-universitaires/">Travaux universitaires</a></li><li><a href="/fr/revue-systematique/">Revue systématique</a></li><li><a href="/fr/meta-analyse/">Méta-analyse</a></li><li><a href="/fr/aide-memoire/">Aide au mémoire</a></li><li><a href="/fr/these-doctorat/">Thèse de doctorat</a></li><li><a href="/fr/#contact">Évaluation gratuite</a></li></ul></div><div><h4><a href="/fr/guide/">Guides</a></h4><ul><li><a href="/fr/guide/rediger-memoire/">Rédiger un mémoire</a></li><li><a href="/fr/guide/sujets-memoire/">Sujets de mémoire</a></li><li><a href="/fr/guide/revue-systematique-etapes/">Revue systématique en 9 étapes</a></li><li><a href="/fr/guide/lire-forest-plot/">Lire un forest plot</a></li><li><a href="/fr/quiz.html">Quiz</a></li></ul></div><div><h4>Liens rapides</h4><ul><li><a href="/portal/?lang=fr">Portail</a></li><li><a href="/portal/guide/?lang=fr">Guide de connexion</a></li><li><a href="/fr/revue-systematique/">Revue systématique</a></li><li><a href="/fr/meta-analyse/">Méta-analyse</a></li><li><a href="/fr/aide-memoire/">Mémoire</a></li><li><a href="/fr/guide/revue-systematique-etapes/">Guide en 9 étapes</a></li><li><a href="/fr/guide/lire-forest-plot/">Guide du forest plot</a></li><li><a href="/fr/guide/rediger-memoire/">Guide du mémoire</a></li></ul></div><div><h4>Suivez-nous</h4><ul><li><a href="https://www.youtube.com/@ReviewConsultingSR" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://orcid.org/0009-0008-6394-1891" target="_blank" rel="noopener">ORCID</a></li></ul></div></div><p class="ft-c">© 2026 Review Consulting.</p></div></footer>
+<a class="b mcta hide" href="/fr/#contact">Demandez une évaluation gratuite</a>
+
+<div id="nlpop" class="nlpop" hidden role="dialog" aria-modal="true" aria-labelledby="nlpop-t">
+ <div class="nlpop-box">
+  <button type="button" class="nlpop-x" aria-label="Close">&times;</button>
+  <div class="nlpop-form">
+   <svg class="nlpop-pyro" aria-hidden="true" viewBox="0 0 1000 1100"><defs><filter id="pyroW" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="11" result="d"></feMorphology><feFlood flood-color="#F5F7FA"></feFlood><feComposite in2="d" operator="in" result="o"></feComposite><feMerge><feMergeNode in="o"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter></defs><g filter="url(#pyroW)"><line x1="330" y1="640" x2="200" y2="760" stroke="#0E2038" stroke-width="46" stroke-linecap="round"></line><line x1="330" y1="640" x2="200" y2="760" stroke="#40C4B4" stroke-width="30" stroke-linecap="round"></line><circle cx="200" cy="760" r="38" fill="#40C4B4" stroke="#0E2038" stroke-width="7"></circle><line x1="390" y1="880" x2="390" y2="985" stroke="#0E2038" stroke-width="44"></line><line x1="390" y1="880" x2="390" y2="980" stroke="#40C4B4" stroke-width="28"></line><rect x="328" y="968" width="112" height="62" rx="28" fill="#0E2038"></rect><line x1="610" y1="880" x2="610" y2="985" stroke="#0E2038" stroke-width="44"></line><line x1="610" y1="880" x2="610" y2="980" stroke="#40C4B4" stroke-width="28"></line><rect x="548" y="968" width="112" height="62" rx="28" fill="#0E2038"></rect><polygon points="500,134 888,906 112,906" fill="#0E2038"></polygon><polygon points="500.0,140.0 591.5,323.0 408.5,323.0" fill="#40C4B4" stroke="#0E2038" stroke-width="9" stroke-linejoin="round"></polygon><polygon points="401.5,337.0 598.5,337.0 686.5,513.0 313.5,513.0" fill="#F5F7FA" stroke="#0E2038" stroke-width="9" stroke-linejoin="round"></polygon><polygon points="306.5,527.0 693.5,527.0 781.5,703.0 218.5,703.0" fill="#C4CEDC" stroke="#0E2038" stroke-width="9" stroke-linejoin="round"></polygon><polygon points="211.5,717.0 788.5,717.0 880.0,900.0 120.0,900.0" fill="#8096B2" stroke="#0E2038" stroke-width="9" stroke-linejoin="round"></polygon><g class="pw-arm"><line x1="670" y1="600" x2="827" y2="399" stroke="#0E2038" stroke-width="46" stroke-linecap="round"></line><line x1="670" y1="600" x2="827" y2="399" stroke="#40C4B4" stroke-width="30" stroke-linecap="round"></line><circle cx="827" cy="399" r="38" fill="#40C4B4" stroke="#0E2038" stroke-width="7"></circle><path d="M867,324 q40,15 55,55" fill="none" stroke="#40C4B4" stroke-width="10" stroke-linecap="round"></path><path d="M897,294 q55,20 75,78" fill="none" stroke="#40C4B4" stroke-width="10" stroke-linecap="round" opacity=".6"></path></g><g class="eyes"><g class="eye"><ellipse cx="420" cy="600" rx="46" ry="54" fill="white" stroke="#0E2038" stroke-width="8"></ellipse><ellipse cx="420" cy="608" rx="24" ry="26" fill="#0E2038"></ellipse><circle cx="422" cy="596" r="7" fill="white"></circle></g><g class="eye"><ellipse cx="580" cy="600" rx="46" ry="54" fill="white" stroke="#0E2038" stroke-width="8"></ellipse><ellipse cx="580" cy="608" rx="24" ry="26" fill="#0E2038"></ellipse><circle cx="582" cy="596" r="7" fill="white"></circle></g></g><ellipse cx="345" cy="685" rx="28" ry="15" fill="#F08CA0"></ellipse><ellipse cx="655" cy="685" rx="28" ry="15" fill="#F08CA0"></ellipse><path d="M378,528 Q420,502 462,528" fill="none" stroke="#0E2038" stroke-width="10" stroke-linecap="round"></path><path d="M538,528 Q580,502 622,528" fill="none" stroke="#0E2038" stroke-width="10" stroke-linecap="round"></path><path d="M445,775 A55,40 0 0 0 555,775 Z" fill="#0E2038"></path><path d="M472,800 A28,15 0 0 0 528,800 Z" fill="#F08CA0"></path></g></svg>
+   <h3 id="nlpop-t">Starter Kit gratuit de revue systématique</h3>
+   <p>Recevez le guide PDF gratuit et une courte newsletter mensuelle avec des conseils pratiques sur les revues systématiques et la méta-analyse.</p>
+   <form id="nlpop-f" novalidate>
+    <input type="email" name="EMAIL" required placeholder="Votre e-mail" autocomplete="email">
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;border:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);opacity:0;pointer-events:none">
+    <button class="btn" type="submit">Recevoir le kit</button>
+   </form>
+   <p class="nlpop-s">Pas de spam. Désinscription à tout moment.</p>
+  </div>
+  <div class="nlpop-ok" hidden>
+   <h3>Merci !</h3>
+   <p>Vous êtes inscrit.</p>
+   <a class="btn" href="/fr/starter-kit.html">Ouvrir le Starter Kit</a>
+  </div>
+ </div>
+</div>
+<script>
+(function(){
+ var K='rc_nl',p=document.getElementById('nlpop');if(!p)return;
+ var s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+ if(s.done||(s.skip&&Date.now()-s.skip<14*864e5))return;
+ var shown=false;
+ function save(v){try{localStorage.setItem(K,JSON.stringify(v))}catch(e){}}
+ function show(){if(shown||document.querySelector('#contact:target'))return;shown=true;p.hidden=false;document.body.style.overflow='hidden';}
+ function close(){p.hidden=true;document.body.style.overflow='';if(!s.done)save({skip:Date.now()});}
+ 
+ window.addEventListener('scroll',function(){if(window.scrollY>document.body.scrollHeight*0.5)show();},{passive:true});
+ p.querySelector('.nlpop-x').addEventListener('click',close);
+ p.addEventListener('click',function(e){if(e.target===p)close();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)close();});
+ p.querySelector('form').addEventListener('submit',function(e){
+  e.preventDefault();var f=e.target,em=f.EMAIL.value.trim();
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){f.EMAIL.focus();f.EMAIL.style.borderColor='#d64545';return;}
+  if(f.email_address_check.value)return;
+  var b=new URLSearchParams();b.set('EMAIL',em);b.set('email_address_check','');b.set('locale','fr');b.set('html_type','simple');
+  try{fetch('https://0d967963.sibforms.com/serve/MUIFAG-Lng7GbVeFFwYb02ZLHmMB1LYnRk-PgeRmJgF0BUIYavuMZVjGryLaYrCpLAQNWvA5P12eav_4q1r0rX4eo3P2rx0suCs290TZBaHO5o9kNJRit3EXoouHXWm0R2AQGrQvIrA6WQ__quB1tOYBxXSgQJvcjnKd9NBXcqbuGtOE0TYRURHSJFqJiNUFdVMeyqS0kMiRSl6pvA==',{method:'POST',mode:'no-cors',body:b});}catch(x){}
+  s.done=1;save({done:1});
+  p.querySelector('.nlpop-form').hidden=true;p.querySelector('.nlpop-ok').hidden=false;
+ });
+})();
+</script>
+<script>(function(){var b=document.querySelector('.burger'),n=document.getElementById('nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});}
+var m=document.querySelector('.mcta'),h=document.querySelector('.hero');if(m&&h&&'IntersectionObserver' in window){new IntersectionObserver(function(e){m.classList.toggle('hide',e[0].isIntersecting);}).observe(h);}})();</script>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lsel[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});</script>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.lsel[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});</script>
+<script>document.addEventListener("click",function(e){var b=e.target.closest(".ytf");if(!b||b.querySelector("iframe"))return;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.title=b.getAttribute("aria-label");f.allow="accelerometer;autoplay;encrypted-media;picture-in-picture";f.allowFullscreen=true;b.innerHTML="";b.appendChild(f);});</script>
+<script src="/chat.js" defer></script>
+</body>
+</html>

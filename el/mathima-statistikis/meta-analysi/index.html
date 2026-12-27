@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Μετα-ανάλυση στο SPSS: forest plot, Hedges&#x27; g και I²</title>
-<meta name="description" content="Μετα-ανάλυση στο SPSS 28+: Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια I², funnel plot και Egger, με πραγματικά αποτελέσματα. Δωρεάν βίντεο.">
+<title>Μετα-ανάλυση στο SPSS, Απλά Εξηγημένη: Forest Plot, I² και Egger</title>
+<meta name="description" content="Μετα-ανάλυση στο SPSS με απλά λόγια: Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια (I²), funnel plot και Egger, με γραφή σε APA, δωρεάν αρχείο 12 μελετών και ασκήσεις.">
 <link rel="canonical" href="https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/meta-analysis/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/meta-analysis/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/">
-<meta property="og:title" content="Μετα-ανάλυση στο SPSS: forest plot, Hedges&#x27; g και I²">
-<meta property="og:description" content="Μετα-ανάλυση στο SPSS 28+: Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια I², funnel plot και Egger, με πραγματικά αποτελέσματα. Δωρεάν βίντεο.">
+<meta property="og:title" content="Μετα-ανάλυση στο SPSS, Απλά Εξηγημένη: Forest Plot, I² και Egger">
+<meta property="og:description" content="Μετα-ανάλυση στο SPSS με απλά λόγια: Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια (I²), funnel plot και Egger, με γραφή σε APA, δωρεάν αρχείο 12 μελετών και ασκήσεις.">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/#lesson", "name": "Μάθημα 9: μετα-ανάλυση", "description": "Μετα-ανάλυση στο SPSS 28+: Hedges' g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια I², funnel plot και Egger, με πραγματικά αποτελέσματα. Δωρεάν βίντεο.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Η μετα-ανάλυση δίνει I² = 78%. Τι κάνουμε;", "acceptedAnswer": {"@type": "Answer", "text": "Αναφέρουμε σημαντική ετερογένεια, χρησιμοποιούμε μοντέλο τυχαίων επιδράσεων και διερευνούμε τις πηγές της με υποομάδες ή αναλύσεις ευαισθησίας."}}, {"@type": "Question", "name": "Έχουμε 6 μελέτες. Τρέχουμε Egger;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Με λιγότερες από περίπου 10 μελέτες το τεστ έχει πολύ μικρή ισχύ και μπορεί να παραπλανήσει."}}, {"@type": "Question", "name": "Ο ρόμβος σε forest plot με odds ratio τέμνει το 1. Τι σημαίνει;", "acceptedAnswer": {"@type": "Answer", "text": "Το συνολικό αποτέλεσμα δεν είναι στατιστικά σημαντικό: τα δεδομένα είναι συμβατά με μηδενική επίδραση."}}, {"@type": "Question", "name": "Ποια έκδοση του SPSS έχει Meta Analysis;", "acceptedAnswer": {"@type": "Answer", "text": "Το IBM SPSS Statistics 28 και νεότερες, στο Analyze › Meta Analysis."}}, {"@type": "Question", "name": "Σταθερές ή τυχαίες επιδράσεις;", "acceptedAnswer": {"@type": "Answer", "text": "Οι τυχαίες επιδράσεις είναι η συνήθης επιλογή όταν οι μελέτες διαφέρουν σε πληθυσμούς και μεθόδους."}}, {"@type": "Question", "name": "Τι κάνω αν οι μελέτες δίνουν διάμεσο;", "acceptedAnswer": {"@type": "Answer", "text": "Μετατρέπουμε διάμεσο και IQR σε μέσο όρο και ΤΑ με αποδεκτή μέθοδο και το αναφέρουμε στη μεθοδολογία."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 9: μετα-ανάλυση", "item": "https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/#lesson", "name": "Μάθημα 13: Μετα-ανάλυση", "description": "Μετα-ανάλυση στο SPSS με απλά λόγια: Hedges' g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια (I²), funnel plot και Egger, με γραφή σε APA, δωρεάν αρχείο 12 μελετών και ασκήσεις.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Μπορώ να κάνω μετα-ανάλυση με δύο μελέτες;", "acceptedAnswer": {"@type": "Answer", "text": "Τεχνικά ναι, αλλά με πολύ λίγες μελέτες η εκτίμηση τυχαίων επιδράσεων και η ετερογένεια δεν είναι αξιόπιστες. Αν διαφέρουν πολύ, περιγράψτε τις αφηγηματικά."}}, {"@type": "Question", "name": "SPSS, R ή RevMan;", "acceptedAnswer": {"@type": "Answer", "text": "Όλα δίνουν τα ίδια βασικά αποτελέσματα. Το SPSS 28+ έχει πλέον πλήρες μενού μετα-ανάλυσης· το R (metafor) είναι το πιο ευέλικτο."}}, {"@type": "Question", "name": "Τι προηγείται της μετα-ανάλυσης;", "acceptedAnswer": {"@type": "Answer", "text": "Μια συστηματική ανασκόπηση: καταχωρημένο πρωτόκολλο, πλήρης αναζήτηση, screening, εξαγωγή δεδομένων και εκτίμηση κινδύνου μεροληψίας. Η μετα-ανάλυση είναι το τελευταίο βήμα."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 13: Μετα-ανάλυση", "item": "https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,10 +569,11 @@ pre{border-radius:6px!important}
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-el.jpg">
 <meta property="og:site_name" content="Review Consulting">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Μετα-ανάλυση στο SPSS: forest plot, Hedges&#x27; g και I²">
-<meta name="twitter:description" content="Μετα-ανάλυση στο SPSS 28+: Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια I², funnel plot και Egger, με πραγματικά αποτελέσματα. Δωρεάν βίντεο.">
+<meta name="twitter:title" content="Μετα-ανάλυση στο SPSS, Απλά Εξηγημένη: Forest Plot, I² και Egger">
+<meta name="twitter:description" content="Μετα-ανάλυση στο SPSS με απλά λόγια: Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων, forest plot, ετερογένεια (I²), funnel plot και Egger, με γραφή σε APA, δωρεάν αρχείο 12 μελετών και ασκήσεις.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/el/mathima-statistikis/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Μαθήματα Στατιστικής</span></a><a href="/portal/?lang=el"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,52 +581,76 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 9: μετα-ανάλυση</div>
-<h1>Μάθημα 9: μετα-ανάλυση</h1>
-<p>Η μετα-ανάλυση συνδυάζει τα αποτελέσματα πολλών μελετών σε μία συνολική εκτίμηση. Εδώ βλέπουμε τις επιλογές που κάνουμε, πώς διαβάζουμε την ετερογένεια και το forest plot και πώς την τρέχουμε σε SPSS και R.</p>
-<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 9 από 9</div>
+<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 13: Μετα-ανάλυση</div>
+<h1>Μάθημα 13: Πολλές μελέτες σε μία απάντηση (μετα-ανάλυση)</h1>
+<p>Δώδεκα μικρές μελέτες, καθεμία αβέβαιη μόνη της. Η μετα-ανάλυση τις συνδυάζει σε μία πιο καθαρή απάντηση. Αυτό το μάθημα σας δείχνει πώς στο SPSS, βήμα βήμα, με απλά λόγια, από τα δεδομένα μέχρι το forest plot.</p>
+<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 13 από 13 · Περίπου 35 λεπτά · Λογισμικό: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Τα βασικά σημεία</h2>
-<ol><li><strong>Μέγεθος επίδρασης.</strong> Ένα ανά έκβαση: διαφορά μέσων ή τυποποιημένη διαφορά μέσων (SMD) για συνεχείς, odds ratio ή risk ratio για δυαδικές, hazard ratio για χρόνο μέχρι γεγονός.</li><li><strong>Μοντέλο.</strong> Το μοντέλο σταθερής επίδρασης υποθέτει μία αληθινή επίδραση. Το μοντέλο τυχαίων επιδράσεων υποθέτει ότι διαφέρει ανάμεσα στις μελέτες και είναι η συνήθης επιλογή στις επιστήμες υγείας και τις κοινωνικές επιστήμες.</li><li><strong>Ετερογένεια.</strong> Αναφέρουμε Q, τ² και I². Ενδεικτικά, I² γύρω στο 25% είναι χαμηλή, 50% μέτρια και 75% υψηλή. Τη διερευνούμε με υποομάδες ή μετα-παλινδρόμηση.</li><li><strong>Forest plot.</strong> Κάθε τετράγωνο είναι μια μελέτη και ο ρόμβος το συνολικό αποτέλεσμα. Αν ο ρόμβος τέμνει τη γραμμή μηδενικής επίδρασης, το αποτέλεσμα δεν είναι σημαντικό.</li><li><strong>Επίδραση μικρών μελετών.</strong> Κοιτάμε το funnel plot και τρέχουμε Egger μόνο με περίπου 10 ή περισσότερες μελέτες. Αξιολογούμε τη βεβαιότητα της τεκμηρίωσης με GRADE.</li></ol>
-<h2>Λυμένο παράδειγμα στο SPSS</h2>
-<p>Δώδεκα μελέτες που συγκρίνουν παρέμβαση με ομάδα ελέγχου σε συνεχή έκβαση· για κάθε μελέτη έχουμε n, μέσο όρο και ΤΑ ανά ομάδα.</p>
-<p class="note">Πραγματικά παράθυρα και output του IBM SPSS Statistics. Τα δεδομένα είναι ενδεικτικά, για εκπαιδευτικούς σκοπούς.</p>
-<figure class="sx"><img src="/assets/course/l9-meta-analysis-dialog.jpg" width="1100" height="708" loading="lazy" alt="Analyze › Meta Analysis › Continuous Outcomes › Raw Data: n, μέσος όρος και ΤΑ για κάθε ομάδα, Hedges&#x27; g, μοντέλο τυχαίων επιδράσεων."><figcaption>Analyze › Meta Analysis › Continuous Outcomes › Raw Data: n, μέσος όρος και ΤΑ για κάθε ομάδα, Hedges' g, μοντέλο τυχαίων επιδράσεων.</figcaption></figure><figure class="sx"><img src="/assets/course/l9-forest-plot.jpg" width="1100" height="627" loading="lazy" alt="Forest plot: κάθε τετράγωνο είναι μια μελέτη, ο ρόμβος η συνολική επίδραση."><figcaption>Forest plot: κάθε τετράγωνο είναι μια μελέτη, ο ρόμβος η συνολική επίδραση.</figcaption></figure><figure class="sx"><img src="/assets/course/l9-funnel-plot.jpg" width="1100" height="671" loading="lazy" alt="Funnel plot για επίδραση μικρών μελετών."><figcaption>Funnel plot για επίδραση μικρών μελετών.</figcaption></figure>
-<h3>Πώς διαβάζουμε το output</h3>
-<ul><li><strong>Συνολική επίδραση:</strong> Hedges' g = -0.41, 95% ΔΕ [-0.58, -0.25], p &lt; .001.</li><li><strong>Ετερογένεια:</strong> I² = 46%, τ² = 0.04: μέτρια.</li><li><strong>Forest plot:</strong> ο ρόμβος δεν τέμνει το 0· τα βάρη των μελετών είναι περίπου από 6% έως 11%.</li><li><strong>Μικρές μελέτες:</strong> το funnel plot είναι περίπου συμμετρικό και το Egger δεν είναι σημαντικό (p = .268).</li></ul>
-<h3>Πώς το γράφουμε σε APA</h3>
-<blockquote class="apa">Η μετα-ανάλυση τυχαίων επιδράσεων 12 μελετών έδειξε χαμηλότερα σκορ με την παρέμβαση, Hedges&#x27; g = -0.41, 95% ΔΕ [-0.58, -0.25], p &lt; .001, με μέτρια ετερογένεια (I² = 46%, τ² = 0.04).</blockquote>
-<h3>Συχνά λάθη</h3>
-<ul><li>Συνδυάζουμε μελέτες με διαφορετικούς πληθυσμούς ή εκβάσεις.</li><li>Τρέχουμε Egger με λιγότερες από περίπου 10 μελέτες.</li><li>Επιλέγουμε μοντέλο αφού δούμε τα αποτελέσματα.</li></ul>
-<h2>Μέτρα επίδρασης και γραμμή μηδενικής επίδρασης</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Έκβαση</th><th>Μέτρο επίδρασης</th><th>Καμία επίδραση στο</th></tr></thead><tbody><tr><th>Συνεχής, ίδια κλίμακα</th><td>Διαφορά μέσων (MD)</td><td>0</td></tr><tr><th>Συνεχής, διαφορετικές κλίμακες</th><td>Τυποποιημένη διαφορά μέσων (SMD)</td><td>0</td></tr><tr><th>Δυαδική</th><td>Odds ratio ή risk ratio</td><td>1</td></tr><tr><th>Χρόνος μέχρι γεγονός</th><td>Hazard ratio</td><td>1</td></tr></tbody></table></div>
-<h2>Στο SPSS</h2>
-<ol><li>Analyze › <strong>Meta Analysis</strong> › Continuous Outcomes › Raw Data (ή Pre-Calculated Effect Size, ή Binary Outcomes).</li><li>Δηλώνουμε τις μεταβλητές κάθε ομάδας (n, μέσος, ΤΑ) και την ετικέτα μελέτης.</li><li>Διαλέγουμε μέγεθος επίδρασης (π.χ. Hedges' g) και μοντέλο <strong>Random-effects</strong>.</li><li><strong>Plot</strong>: τσεκάρουμε Forest plot. <strong>Bias</strong>: funnel plot και Egger αν έχουμε αρκετές μελέτες.</li><li>Διαβάζουμε τη συνολική επίδραση, το 95% ΔΕ και τον πίνακα ετερογένειας (I², τ², Q).</li></ol>
-<h2>Το ίδιο σε R</h2>
-<pre><code>library(meta)
-m &lt;- metacont(n.e, mean.e, sd.e, n.c, mean.c, sd.c,
-              studlab = study, data = dat, sm = &quot;SMD&quot;)
-summary(m)                       # pooled SMD, I², tau²
-forest(m)                        # forest plot
-funnel(m)                        # funnel plot
-metabias(m, method.bias = &quot;Egger&quot;)  # needs about 10+ studies</code></pre>
-<h2>Μικρό quiz</h2>
-<details class="q"><summary>Η μετα-ανάλυση δίνει I² = 78%. Τι κάνουμε;</summary><p><strong>Δείτε την απάντηση:</strong> Αναφέρουμε σημαντική ετερογένεια, χρησιμοποιούμε μοντέλο τυχαίων επιδράσεων και διερευνούμε τις πηγές της με υποομάδες ή αναλύσεις ευαισθησίας.</p></details>
-<details class="q"><summary>Έχουμε 6 μελέτες. Τρέχουμε Egger;</summary><p><strong>Δείτε την απάντηση:</strong> Όχι. Με λιγότερες από περίπου 10 μελέτες το τεστ έχει πολύ μικρή ισχύ και μπορεί να παραπλανήσει.</p></details>
-<details class="q"><summary>Ο ρόμβος σε forest plot με odds ratio τέμνει το 1. Τι σημαίνει;</summary><p><strong>Δείτε την απάντηση:</strong> Το συνολικό αποτέλεσμα δεν είναι στατιστικά σημαντικό: τα δεδομένα είναι συμβατά με μηδενική επίδραση.</p></details>
-<h2>Συχνές ερωτήσεις</h2>
-<details class="q"><summary>Ποια έκδοση του SPSS έχει Meta Analysis;</summary><p>Το IBM SPSS Statistics 28 και νεότερες, στο Analyze › Meta Analysis.</p></details>
-<details class="q"><summary>Σταθερές ή τυχαίες επιδράσεις;</summary><p>Οι τυχαίες επιδράσεις είναι η συνήθης επιλογή όταν οι μελέτες διαφέρουν σε πληθυσμούς και μεθόδους.</p></details>
-<details class="q"><summary>Τι κάνω αν οι μελέτες δίνουν διάμεσο;</summary><p>Μετατρέπουμε διάμεσο και IQR σε μέσο όρο και ΤΑ με αποδεκτή μέθοδο και το αναφέρουμε στη μεθοδολογία.</p></details>
-<h2>Εξάσκηση</h2>
-<p>Φτιάξτε έτοιμο κώδικα R με τον δωρεάν <a href="/tools/meta-analysis-r-script-generator/">γεννήτορα κώδικα R για μετα-ανάλυση</a>, μετατρέψτε διάμεσο σε μέσο όρο με τον <a href="/tools/median-to-mean-sd-converter/">μετατροπέα</a> και διαβάστε <a href="/el/odigos/pos-diavazo-forest-plot/">πώς διαβάζω ένα forest plot</a>.</p>
-<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/analysi-epiviosis/">Μάθημα 8: Ανάλυση επιβίωσης: Kaplan-Meier και Cox</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
+
+<div class="lo"><h2>Όλο το μάθημα σε 30 δευτερόλεπτα</h2><ul><li>Η μετα-ανάλυση <strong>συνδυάζει πολλές μελέτες</strong> σε μία συνολική επίδραση με διάστημα εμπιστοσύνης.</li><li>Για μέσους όρους και SD χρησιμοποιήστε <strong>Hedges' g</strong> και μοντέλο <strong>τυχαίων επιδράσεων</strong>.</li><li>Διαβάστε το <strong>forest plot</strong>: τα τετράγωνα είναι μελέτες, ο ρόμβος η συνολική απάντηση.</li><li>Ελέγξτε την <strong>ετερογένεια (I²)</strong> και το <strong>σφάλμα δημοσίευσης</strong> (funnel plot, τεστ Egger).</li></ul></div>
+
+
+<h2 id="data">Τι χρειάζεστε</h2>
+<p>Το IBM SPSS Statistics (η έκδοση 28 ή νεότερη έχει το μενού Meta Analysis) και το δεύτερο αρχείο εξάσκησης: 12 φανταστικές μελέτες που σύγκριναν μια ομάδα παρέμβασης με μια ομάδα ελέγχου σε μια βαθμολογία άγχους.</p>
+<p class="note">Οι μελέτες είναι φτιαγμένες για διδασκαλία. Δεν είναι πραγματικές δημοσιεύσεις.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/meta-analysis-studies.sav" download>Κατεβάστε τις 12 μελέτες (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/meta-analysis-studies.csv" download>Το ίδιο αρχείο σε CSV</a>
+</div>
+<figure class="sx"><a href="/assets/course/v2/l13-data-view.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-data-view.jpg" width="760" height="190" loading="lazy" alt="Data View στο SPSS με 12 μελέτες."></a><figcaption>Μία γραμμή ανά μελέτη: μέγεθος δείγματος, μέσος όρος και SD σε κάθε ομάδα, μαζί με το πλαίσιο και τον κίνδυνο μεροληψίας.</figcaption></figure>
+<h2 id="words">Πέντε λέξεις που χρειάζεστε πρώτα</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Λέξη</th><th>Τι σημαίνει στην πράξη</th><th>Παράδειγμα από την καθημερινότητα</th></tr></thead><tbody><tr><th>Μετα-ανάλυση</th><td>Συνδυασμός των αποτελεσμάτων πολλών μελετών σε μία συνολική απάντηση.</td><td>Δώδεκα μικρές μελέτες γίνονται μία μεγάλη, πιο ακριβής απάντηση.</td></tr><tr><th>Μέγεθος επίδρασης (Hedges' g)</th><td>Η διαφορά παρέμβασης και ελέγχου σε μονάδες SD, διορθωμένη για μικρά δείγματα.</td><td>g = −0,38: οι ομάδες παρέμβασης έχουν άγχος 0,38 SD χαμηλότερο.</td></tr><tr><th>Βάρος</th><td>Πόσο μετράει κάθε μελέτη. Οι μεγαλύτερες, πιο ακριβείς μελέτες μετρούν περισσότερο.</td><td>Μελέτη με 170 άτομα μετράει περισσότερο από μία με 78.</td></tr><tr><th>Ετερογένεια (I²)</th><td>Πόσο διαφωνούν οι μελέτες πέρα από ό,τι εξηγεί η τύχη.</td><td>I² = 30%: κάποια διαφωνία, αλλά χαμηλή έως μέτρια.</td></tr><tr><th>Μοντέλο τυχαίων επιδράσεων</th><td>Υποθέτει ότι η πραγματική επίδραση μπορεί να διαφέρει λίγο από μελέτη σε μελέτη. Η συνήθης επιλογή.</td><td>Διαφορετικές χώρες, ελαφρώς διαφορετικά αποτελέσματα.</td></tr></tbody></table></div>
+<h2 id="why">Η ιδέα σε μία εικόνα</h2>
+<p>Κάθε μελέτη μόνη της είναι πολύ μικρή για να είμαστε σίγουροι. Η μετα-ανάλυση τις βάζει στη σειρά, δίνει βάρος στην καθεμία και υπολογίζει μία συνολική επίδραση με διάστημα εμπιστοσύνης. Η εικόνα που τα δείχνει όλα αυτά είναι το <strong>forest plot</strong>.</p>
+<div class="rule"><p><strong>Διαλέξτε μέγεθος επίδρασης:</strong> δύο ομάδες με μέσους όρους και SD → <strong>Hedges' g</strong> (ή η διαφορά μέσων αν όλες οι μελέτες χρησιμοποίησαν την ίδια κλίμακα). Αποτελέσματα ναι/όχι → <strong>odds ratio</strong> ή risk ratio.</p></div>
+<h2 id="run">Βήμα 1. Τρέξτε τη μετα-ανάλυση</h2>
+<ol class="steps"><li>Ανοίξτε το αρχείο με τις 12 μελέτες. Πατήστε <strong>Analyze › Meta Analysis › Continuous Outcomes › Raw Data</strong>.</li><li>Treatment Group: Study Size <em>n_treat</em>, Mean <em>mean_treat</em>, Standard deviation <em>sd_treat</em>.</li><li>Control Group: <em>n_ctrl</em>, <em>mean_ctrl</em>, <em>sd_ctrl</em>. Study Label: <em>study</em>.</li><li>Effect Size: <strong>Hedges' g</strong>. Model: <strong>Random-effects</strong>.</li><li><strong>Plot</strong>: τσεκάρετε Forest plot (με στήλες Effect size, CI και Weight, γραμμές αναφοράς και σημειώσεις) και, στην καρτέλα Funnel Plot, το Funnel plot.</li><li><strong>Bias</strong>: τσεκάρετε <strong>Egger's regression-based test</strong>. Πατήστε OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l13-dialog.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-dialog.jpg" width="760" height="488" loading="lazy" alt="Παράθυρο Meta-Analysis Continuous στο SPSS με Hedges g και random-effects."></a><figcaption>Το παράθυρο Meta-Analysis, συμπληρωμένο.</figcaption></figure>
+<h2 id="read">Βήμα 2. Διαβάστε το συνολικό αποτέλεσμα</h2>
+<figure class="sx"><a href="/assets/course/v2/l13-effect-size-estimates.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-effect-size-estimates.jpg" width="726" height="99" loading="lazy" alt="Effect size estimates στο SPSS: συνολικό Hedges g -0,377, 95% CI -0,505 έως -0,250, p < .001."></a><figcaption>Effect Size Estimates: η συνολική επίδραση με το 95% CI και την τιμή p.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Συνολική επίδραση</h3><p>Hedges' g = <strong>−0,38</strong>: άγχος περίπου 0,38 SD χαμηλότερο με την παρέμβαση.</p></div><div><span class="n">2</span><h3>95% CI</h3><p><strong>−0,51 έως −0,25</strong>. Δεν περιέχει το 0.</p></div><div><span class="n">3</span><h3>Τιμή p</h3><p>Z = −5,79, p <strong>&lt; .001</strong>.</p></div><div><span class="n">4</span><h3>Μέγεθος</h3><p>Μικρό προς μέτριο (0,2 μικρό, 0,5 μέτριο).</p></div></div>
+<h2 id="forest">Βήμα 3. Διαβάστε το forest plot</h2>
+<figure class="sx"><a href="/assets/course/v2/l13-forest.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-forest.jpg" width="760" height="421" loading="lazy" alt="Forest plot στο SPSS με 12 μελέτες και συνολικό ρόμβο στο -0,38."></a><figcaption>Το forest plot. Κάθε τετράγωνο είναι μια μελέτη (μεγαλύτερο τετράγωνο = μεγαλύτερο βάρος), κάθε γραμμή το 95% CI της. Ο ρόμβος είναι το συνολικό αποτέλεσμα.</figcaption></figure>
+<ul>
+<li><strong>Αριστερά του 0:</strong> η παρέμβαση μείωσε το άγχος. Τα περισσότερα τετράγωνα είναι αριστερά.</li>
+<li><strong>Γραμμές που περνούν το 0:</strong> αυτή η μελέτη μόνη της δεν ήταν σημαντική (για παράδειγμα Chen 2017, Jensen 2022).</li>
+<li><strong>Η Andersen 2015</strong> είναι η μόνη μελέτη που δείχνει προς την άλλη μεριά (g = 0,11), με φαρδιά γραμμή: μικρή, αβέβαιη μελέτη.</li>
+<li><strong>Ο ρόμβος</strong> βρίσκεται καθαρά αριστερά του 0: μαζί, οι μελέτες δίνουν μια καθαρή απάντηση που οι περισσότερες δεν μπορούσαν να δώσουν μόνες τους.</li>
+</ul>
+<h2 id="het">Βήμα 4. Συμφωνούν οι μελέτες; (ετερογένεια)</h2>
+<p>Διαβάστε τις γραμμές κάτω από το forest plot: Q = 15,76, df = 11, p = .15, και <strong>I² = 30%</strong> (το SPSS γράφει 0.30).</p>
+<div class="tw"><table class="tt"><thead><tr><th>I²</th><th>Σημασία (πρόχειρος οδηγός)</th></tr></thead><tbody>
+<tr><th>0% έως 40%</th><td>Μάλλον όχι σημαντική</td></tr><tr><th>30% έως 60%</th><td>Μέτρια</td></tr><tr><th>50% έως 90%</th><td>Ουσιαστική</td></tr><tr><th>75% έως 100%</th><td>Σημαντική</td></tr>
+</tbody></table></div>
+<p>Εδώ I² = 30% και το τεστ Q δεν είναι σημαντικό: οι μελέτες συμφωνούν αρκετά καλά.</p>
+<h2 id="bias">Βήμα 5. Λείπει κάτι; (σφάλμα δημοσίευσης)</h2>
+<figure class="sx"><a href="/assets/course/v2/l13-funnel.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-funnel.jpg" width="760" height="483" loading="lazy" alt="Funnel plot στο SPSS με 12 μελέτες."></a><figcaption>Funnel plot: οι μεγάλες μελέτες πάνω, οι μικρές κάτω. Χωρίς σφάλμα, οι κουκκίδες σχηματίζουν συμμετρική χοάνη.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l13-egger.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-egger.jpg" width="748" height="180" loading="lazy" alt="Τεστ Egger στο SPSS: intercept -0,890, p = .075."></a><figcaption>Τεστ Egger: διαβάστε το Sig. της γραμμής (Intercept).</figcaption></figure>
+<p>Η χοάνη φαίνεται αρκετά συμμετρική και το τεστ Egger δίνει p = .075, πάνω από .05: <strong>κανένα καθαρό σημάδι</strong> σφάλματος δημοσίευσης. Με μόνο 12 μελέτες, αυτοί οι έλεγχοι έχουν μικρή ισχύ, οπότε γράψτε το.</p>
+<blockquote class="apa">Μια μετα-ανάλυση τυχαίων επιδράσεων (REML) 12 μελετών έδειξε ότι η παρέμβαση μείωσε το άγχος σε σχέση με την ομάδα ελέγχου, Hedges' g = −0,38, 95% CI [−0,51, −0,25], z = −5,79, p &lt; .001. Η ετερογένεια ήταν χαμηλή έως μέτρια (Q(11) = 15,76, p = .15, I² = 30%, τ² = 0,02). Το funnel plot ήταν περίπου συμμετρικό και το τεστ Egger δεν έδειξε επιδράσεις μικρών μελετών (p = .075).</blockquote>
+<h2 id="mistakes">Τα 5 πιο συχνά λάθη</h2>
+<ol>
+<li><strong>Συνδυάζετε μήλα με πορτοκάλια.</strong> Συνδυάστε μόνο μελέτες που κάνουν την ίδια ερώτηση με παρόμοιες εκβάσεις.</li>
+<li><strong>Σταθερών επιδράσεων εξ ορισμού.</strong> Χρησιμοποιήστε τυχαίες επιδράσεις εκτός αν οι μελέτες είναι πρακτικά ίδιες.</li>
+<li><strong>Αγνοείτε την ετερογένεια.</strong> Με υψηλό I², ψάξτε το γιατί (υποομάδες, μετα-παλινδρόμηση) πριν εμπιστευτείτε τον μέσο όρο.</li>
+<li><strong>Τεστ Egger με λιγότερες από 10 μελέτες.</strong> Έχει πολύ μικρή ισχύ. Περιγράψτε τη χοάνη αντί γι' αυτό.</li>
+<li><strong>Καμία εκτίμηση κινδύνου μεροληψίας.</strong> Μια μετα-ανάλυση μεροληπτικών μελετών δίνει ακριβή αλλά λάθος απάντηση.</li>
+</ol>
+<h2 id="exercises">Εξάσκηση: 3 ασκήσεις με λύσεις</h2>
+<div class="ex"><h3>Άσκηση 1. Μεγαλύτερο βάρος</h3><p>Στο forest plot, ποια μελέτη έχει το μεγαλύτερο βάρος και γιατί;</p><details class="q"><summary>Δείτε τη λύση</summary><p><strong>Dubois 2017</strong> (10,64%). Έχει 170 συμμετέχοντες και ακριβή εκτίμηση. Οι μεγαλύτερες, πιο ακριβείς μελέτες παίρνουν περισσότερο βάρος.</p></details></div><div class="ex"><h3>Άσκηση 2. Διαβάστε το I²</h3><p>Μια άλλη μετα-ανάλυση αναφέρει I² = 82%. Τι σημαίνει και τι θα κάνατε;</p><details class="q"><summary>Δείτε τη λύση</summary><p>Σημαντική ετερογένεια: οι μελέτες διαφωνούν πολύ. Μη γράψετε απλώς τον μέσο όρο: ψάξτε λόγους (πληθυσμός, δόση, κίνδυνος μεροληψίας) με ανάλυση υποομάδων ή μετα-παλινδρόμηση, και ερμηνεύστε τη συνολική επίδραση με προσοχή.</p></details></div><div class="ex"><h3>Άσκηση 3. Μία μελέτη</h3><p>Η Chen 2017 έχει g = −0,15, 95% CI [−0,59, 0,29]. Ήταν σημαντική μόνη της;</p><details class="q"><summary>Δείτε τη λύση</summary><p>Όχι: το CI της περιέχει το 0. Παρ' όλα αυτά συμβάλλει στο συνολικό αποτέλεσμα, που είναι σημαντικό. Γι' αυτό ακριβώς κάνουμε μετα-αναλύσεις.</p></details></div>
+<h2 id="maths">Για τους περίεργους: οι τύποι</h2>
+<details class="q math"><summary>Δείτε τους τύπους</summary>
+<p><strong>Hedges' g</strong> για μία μελέτη (το J διορθώνει τη μεροληψία μικρών δειγμάτων):</p>
+<div class="eq">\[ g = J \times \frac{\bar{x}_T - \bar{x}_C}{s_p}, \qquad J = 1 - \frac{3}{4(n_T + n_C) - 9} \]</div>
+<p><strong>Συνολική εκτίμηση τυχαίων επιδράσεων:</strong> κάθε μελέτη σταθμίζεται με \(w_i = 1/(v_i + \tau^2)\), όπου \(v_i\) η διακύμανσή της και \(\tau^2\) η διακύμανση μεταξύ μελετών.</p>
+<div class="eq">\[ \hat{\theta} = \frac{\sum w_i\, g_i}{\sum w_i} \qquad I^2 = \frac{Q - df}{Q} = \frac{15.76 - 11}{15.76} = 30\% \]</div>
+</details>
+<h2 id="faq">Συχνές ερωτήσεις</h2><details class="q"><summary>Μπορώ να κάνω μετα-ανάλυση με δύο μελέτες;</summary><p>Τεχνικά ναι, αλλά με πολύ λίγες μελέτες η εκτίμηση τυχαίων επιδράσεων και η ετερογένεια δεν είναι αξιόπιστες. Αν διαφέρουν πολύ, περιγράψτε τις αφηγηματικά.</p></details><details class="q"><summary>SPSS, R ή RevMan;</summary><p>Όλα δίνουν τα ίδια βασικά αποτελέσματα. Το SPSS 28+ έχει πλέον πλήρες μενού μετα-ανάλυσης· το R (metafor) είναι το πιο ευέλικτο.</p></details><details class="q"><summary>Τι προηγείται της μετα-ανάλυσης;</summary><p>Μια συστηματική ανασκόπηση: καταχωρημένο πρωτόκολλο, πλήρης αναζήτηση, screening, εξαγωγή δεδομένων και εκτίμηση κινδύνου μεροληψίας. Η μετα-ανάλυση είναι το τελευταίο βήμα.</p></details><h2 id="refs">Βιβλιογραφία</h2><ul class="refs"><li>Borenstein, M., Hedges, L. V., Higgins, J. P. T., &amp; Rothstein, H. R. (2021). <em>Introduction to meta-analysis</em> (2nd ed.). Wiley.</li><li>Egger, M., Davey Smith, G., Schneider, M., &amp; Minder, C. (1997). Bias in meta-analysis detected by a simple, graphical test. <em>BMJ, 315</em>(7109), 629–634. https://doi.org/10.1136/bmj.315.7109.629</li><li>Higgins, J. P. T., &amp; Thompson, S. G. (2002). Quantifying heterogeneity in a meta-analysis. <em>Statistics in Medicine, 21</em>(11), 1539–1558. https://doi.org/10.1002/sim.1186</li><li>Higgins, J. P. T., Thomas, J., Chandler, J., Cumpston, M., Li, T., Page, M. J., &amp; Welch, V. A. (Eds.). (2019). <em>Cochrane handbook for systematic reviews of interventions</em> (2nd ed.). Wiley. https://doi.org/10.1002/9781119536604</li></ul>
+
+<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/megethos-deigmatos-isxys/">Μάθημα 12: Μέγεθος δείγματος και ισχύς</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Κολλήσατε στην ανάλυση;</h2>
-<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, να το τρέξετε σε SPSS ή R, να ελέγξετε το output και να το γράψετε σωστά. Η ανάλυση μένει δική σας. Δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Στατιστική ανάλυση</a></div>
+<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, μπορούμε να σας βοηθήσουμε με τη στατιστική ανάλυση στο SPSS, ελέγχουμε τα αποτελέσματα και πώς τα γράφετε σωστά. Η ανάλυση παραμένει δική σας. Λάβετε δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Βοήθεια στη στατιστική ανάλυση</a></div>
 </div>
 </div></section>
 

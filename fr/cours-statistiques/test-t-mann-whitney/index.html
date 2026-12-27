@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Test t de Student et Mann-Whitney dans SPSS : pas à pas</title>
-<meta name="description" content="Test t indépendant et apparié, Mann-Whitney et Wilcoxon dans SPSS : Levene, d de Cohen, interprétation, rédaction APA et erreurs fréquentes. Vraies sorties, vidéo gratuite.">
+<title>Test t et Mann-Whitney U dans SPSS, expliqués simplement</title>
+<meta name="description" content="Comparez deux groupes dans SPSS avec des mots simples : quand utiliser le test t ou Mann-Whitney U, les 4 chiffres à lire et comment les rédiger en APA, avec un fichier gratuit et des exercices.">
 <link rel="canonical" href="https://reviewconsulting.eu/fr/cours-statistiques/test-t-mann-whitney/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/t-test-mann-whitney/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/t-test-mann-whitney/">
@@ -13,14 +13,14 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/t-test-mann-whitney/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/fr/cours-statistiques/test-t-mann-whitney/">
-<meta property="og:title" content="Test t de Student et Mann-Whitney dans SPSS : pas à pas">
-<meta property="og:description" content="Test t indépendant et apparié, Mann-Whitney et Wilcoxon dans SPSS : Levene, d de Cohen, interprétation, rédaction APA et erreurs fréquentes. Vraies sorties, vidéo gratuite.">
+<meta property="og:title" content="Test t et Mann-Whitney U dans SPSS, expliqués simplement">
+<meta property="og:description" content="Comparez deux groupes dans SPSS avec des mots simples : quand utiliser le test t ou Mann-Whitney U, les 4 chiffres à lire et comment les rédiger en APA, avec un fichier gratuit et des exercices.">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="el_GR">
 <meta property="og:locale:alternate" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/fr/cours-statistiques/test-t-mann-whitney/#lesson", "name": "Leçon 2 : test t et Mann-Whitney U", "description": "Test t indépendant et apparié, Mann-Whitney et Wilcoxon dans SPSS : Levene, d de Cohen, interprétation, rédaction APA et erreurs fréquentes. Vraies sorties, vidéo gratuite.", "inLanguage": "fr", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/fr/cours-statistiques/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le test de Levene donne p = .01. Quelle ligne du tableau du test t lisez-vous dans SPSS ?", "acceptedAnswer": {"@type": "Answer", "text": "La ligne « Equal variances not assumed » (test de Welch), car les variances des deux groupes diffèrent."}}, {"@type": "Question", "name": "Vous comparez des scores de douleur (0 à 10) entre deux groupes de 12 patients et les données sont asymétriques. Quel test ?", "acceptedAnswer": {"@type": "Answer", "text": "Mann-Whitney U, avec médianes et IQR, car l'échantillon est petit, l'échelle ordinale et les données asymétriques."}}, {"@type": "Question", "name": "Vous mesurez l'anxiété des mêmes étudiants avant et après un cours. Quels tests ?", "acceptedAnswer": {"@type": "Answer", "text": "Un test t apparié si les différences sont à peu près normales, sinon le test de Wilcoxon signé."}}, {"@type": "Question", "name": "Que signifie « Equal variances not assumed » ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est le test t de Welch, qui ne suppose pas l'égalité des variances. Utilisez-le si Levene est significatif ; beaucoup l'utilisent par défaut."}}, {"@type": "Question", "name": "Peut-on faire un test t avec de petits groupes ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, si les données de chaque groupe sont à peu près normales. Sinon, Mann-Whitney U ou Wilcoxon."}}, {"@type": "Question", "name": "p unilatéral ou bilatéral ?", "acceptedAnswer": {"@type": "Answer", "text": "Bilatéral, sauf hypothèse directionnelle préenregistrée."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://reviewconsulting.eu/fr/"}, {"@type": "ListItem", "position": 2, "name": "Cours de statistiques gratuit", "item": "https://reviewconsulting.eu/fr/cours-statistiques/"}, {"@type": "ListItem", "position": 3, "name": "Leçon 2 : test t et Mann-Whitney U", "item": "https://reviewconsulting.eu/fr/cours-statistiques/test-t-mann-whitney/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/fr/cours-statistiques/test-t-mann-whitney/#lesson", "name": "Leçon 3: Comparer deux groupes (test t et Mann-Whitney U)", "description": "Comparez deux groupes dans SPSS avec des mots simples : quand utiliser le test t ou Mann-Whitney U, les 4 chiffres à lire et comment les rédiger en APA, avec un fichier gratuit et des exercices.", "inLanguage": "fr", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/fr/cours-statistiques/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT30M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Puis-je toujours utiliser la ligne du bas (Welch) ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Beaucoup de statisticiens le recommandent, car elle fonctionne quand les dispersions diffèrent et ne perd presque rien quand elles sont égales. Indiquez simplement dans vos méthodes que vous avez utilisé le test t de Welch."}}, {"@type": "Question", "name": "Mes groupes n’ont que 15 personnes chacun. Le test t est-il permis ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, si le boxplot paraît raisonnablement symétrique sans valeurs folles. Sinon, utilisez Mann-Whitney."}}, {"@type": "Question", "name": "Valeur p unilatérale ou bilatérale ?", "acceptedAnswer": {"@type": "Answer", "text": "Bilatérale, presque toujours. Utilisez l’unilatérale seulement si vous avez écrit avant de collecter les données que la différence ne pouvait aller que dans un sens."}}, {"@type": "Question", "name": "Et si p vaut exactement .05 ?", "acceptedAnswer": {"@type": "Answer", "text": "Le seuil de .05 est une convention, pas de la magie. Indiquez le p exact, l’intervalle de confiance et la taille d’effet, et décrivez le résultat honnêtement."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://reviewconsulting.eu/fr/"}, {"@type": "ListItem", "position": 2, "name": "Cours de statistiques gratuit", "item": "https://reviewconsulting.eu/fr/cours-statistiques/"}, {"@type": "ListItem", "position": 3, "name": "Leçon 3: Comparer deux groupes (test t et Mann-Whitney U)", "item": "https://reviewconsulting.eu/fr/cours-statistiques/test-t-mann-whitney/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -296,6 +296,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -306,10 +317,11 @@ pre{border-radius:6px!important}
 <meta property="og:image:alt" content="Review Consulting : revue systématique, méta-analyse et aide au mémoire">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-fr.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Test t de Student et Mann-Whitney dans SPSS : pas à pas">
-<meta name="twitter:description" content="Test t indépendant et apparié, Mann-Whitney et Wilcoxon dans SPSS : Levene, d de Cohen, interprétation, rédaction APA et erreurs fréquentes. Vraies sorties, vidéo gratuite.">
+<meta name="twitter:title" content="Test t et Mann-Whitney U dans SPSS, expliqués simplement">
+<meta name="twitter:description" content="Comparez deux groupes dans SPSS avec des mots simples : quand utiliser le test t ou Mann-Whitney U, les 4 chiffres à lire et comment les rédiger en APA, avec un fichier gratuit et des exercices.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/fr/cours-statistiques/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Cours de statistiques</span></a><a href="/portal/?lang=fr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portail</span></a></div></div>
@@ -317,53 +329,233 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/fr/">Accueil</a> › <a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> › Leçon 2 : test t et Mann-Whitney U</div>
-<h1>Leçon 2 : test t et Mann-Whitney U</h1>
-<p>Comparer deux groupes est l'analyse la plus fréquente dans un mémoire. Cette leçon montre comment choisir entre le test t et ses équivalents non paramétriques, les lancer dans SPSS et R, et les rapporter correctement.</p>
-<div class="meta">Cours de statistiques gratuit · Leçon 2 sur 9</div>
+<div class="crumbs"><a href="/?lang=fr">Accueil</a> › <a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> › Leçon 3 : Comparer deux groupes</div>
+<h1>Leçon 3 : Comparer deux groupes (test t et Mann-Whitney U)</h1>
+<p>Vous avez deux groupes de personnes et un nombre pour chaque personne. Les groupes sont-ils vraiment différents, ou est-ce le hasard ? Cette leçon répond avec des mots simples, un clic à la fois dans SPSS. Aucune base en maths n’est nécessaire.</p>
+<div class="meta">Cours de statistiques gratuit · Leçon 3 sur 13 · Environ 30 minutes · Logiciel : IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Les idées clés</h2>
-<ol><li><strong>Indépendant ou apparié ?</strong> Deux groupes de personnes différentes : test pour échantillons indépendants. Les mêmes personnes mesurées deux fois : test apparié.</li><li><strong>Test t.</strong> Compare des moyennes. Il demande une variable continue à peu près normale dans chaque groupe (ou des groupes assez grands).</li><li><strong>Welch.</strong> Quand les variances diffèrent (Levene p &lt; .05), lisez la ligne « Equal variances not assumed ». Beaucoup de statisticiens utilisent Welch par défaut.</li><li><strong>Mann-Whitney U.</strong> Le choix basé sur les rangs pour des données asymétriques, des échelles ordinales ou de petits échantillons. Rapportez médianes et IQR, pas des moyennes.</li><li><strong>Taille d'effet.</strong> d de Cohen pour le test t et r (Z divisé par la racine carrée de N) pour Mann-Whitney, avec la valeur p.</li></ol>
-<h2>Exemple corrigé dans SPSS</h2>
-<p>Scores de stress de 30 étudiants du programme A et 30 du programme B (groupes indépendants), et le stress des mêmes étudiants avant et après un cours (données appariées).</p>
-<p class="note">Vraies fenêtres et sorties d'IBM SPSS Statistics. Les données sont fictives, créées pour l'enseignement.</p>
-<figure class="sx"><img src="/assets/course/l2-t-test-dialog.jpg" width="1050" height="576" loading="lazy" alt="Analyze › Compare Means and Proportions › Independent-Samples T Test, avec Homogeneity of variance test et Estimate effect sizes cochés."><figcaption>Analyze › Compare Means and Proportions › Independent-Samples T Test, avec Homogeneity of variance test et Estimate effect sizes cochés.</figcaption></figure><figure class="sx"><img src="/assets/course/l2-t-test-output.jpg" width="1100" height="311" loading="lazy" alt="Independent Samples Test : t, ddl et p pour la ligne Equal variances assumed."><figcaption>Independent Samples Test : t, ddl et p pour la ligne Equal variances assumed.</figcaption></figure><figure class="sx"><img src="/assets/course/l2-effect-sizes.jpg" width="1100" height="332" loading="lazy" alt="Tailles d&#x27;effet : d de Cohen avec son intervalle de confiance à 95 %."><figcaption>Tailles d'effet : d de Cohen avec son intervalle de confiance à 95 %.</figcaption></figure>
-<h3>Comment lire la sortie</h3>
-<ul><li><strong>Statistiques descriptives :</strong> programme A M = 53,23 (ET 8,97), programme B M = 47,33 (ET 10,70).</li><li><strong>Levene :</strong> p = .209, variances similaires : lisez la ligne Equal variances assumed.</li><li><strong>Test t :</strong> t(58) = 2,31, p bilatéral = .024, différence de moyennes 5,90, IC 95 % [0,80 ; 11,00].</li><li><strong>Taille d'effet :</strong> d de Cohen = 0,60, IC 95 % [0,08 ; 1,11], effet moyen.</li><li><strong>Données appariées :</strong> le stress passe de 48,47 à 45,22, t(89) = 4,69, p &lt; .001, d = 0,49. Wilcoxon concorde (Z = -4,20, p &lt; .001).</li><li><strong>Variable asymétrique :</strong> pas de différence pour les réseaux sociaux, Mann-Whitney U = 441,5, Z = -0,13, p = .900.</li></ul>
-<h3>Rédiger le résultat (APA)</h3>
-<blockquote class="apa">Le stress était plus élevé dans le programme A (M = 53,23, ET = 8,97) que dans le programme B (M = 47,33, ET = 10,70), t(58) = 2,31, p = .024, différence = 5,90, IC 95 % [0,80 ; 11,00], d = 0,60.</blockquote>
-<h3>Erreurs fréquentes</h3>
-<ul><li>Utiliser le test t indépendant pour des mesures avant/après sur les mêmes personnes.</li><li>Lire la mauvaise ligne du tableau quand Levene est significatif.</li><li>Rapporter seulement « p &lt; .05 » sans moyennes, IC et taille d'effet.</li></ul>
-<h2>Quel test pour deux groupes ?</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Plan</th><th>À peu près normal</th><th>Asymétrique, ordinal ou petit échantillon</th></tr></thead><tbody><tr><th>2 groupes indépendants</th><td>Test t indépendant (ou Welch)</td><td>Mann-Whitney U</td></tr><tr><th>Mêmes personnes, 2 mesures</th><td>Test t apparié</td><td>Wilcoxon signé</td></tr><tr><th>À rapporter</th><td>Moyenne (ET), t(ddl), p, d, IC 95 %</td><td>Médiane (IQR), U ou Z, p, r</td></tr></tbody></table></div>
-<h2>Dans SPSS</h2>
-<ol><li>Analyze › Compare Means and Proportions › <strong>Independent-Samples T Test</strong>.</li><li>Placez la variable dépendante dans <strong>Test Variable(s)</strong> et le groupe dans <strong>Grouping Variable</strong>, puis cliquez sur <strong>Define Groups</strong> (par exemple 1 et 2).</li><li>Gardez <strong>Estimate effect sizes</strong> coché et cliquez sur OK. Lisez le test de Levene, puis la ligne correspondante du tableau.</li><li>Pour Mann-Whitney : Analyze › Nonparametric Tests › Legacy Dialogs › <strong>2 Independent Samples</strong>, cochez Mann-Whitney U.</li><li>Pour des données appariées : Analyze › Compare Means and Proportions › <strong>Paired-Samples T Test</strong>, ou Legacy Dialogs › 2 Related Samples (Wilcoxon).</li></ol>
-<h2>La même chose en R</h2>
-<pre><code># Two independent groups
-t.test(score ~ group, data = df)                   # Welch (default in R)
-t.test(score ~ group, data = df, var.equal = TRUE) # classic t-test
-wilcox.test(score ~ group, data = df)              # Mann-Whitney U
 
-# Same people, two time points
-t.test(df$after, df$before, paired = TRUE)
-wilcox.test(df$after, df$before, paired = TRUE)    # Wilcoxon signed-rank</code></pre>
-<h2>Petit quiz</h2>
-<details class="q"><summary>Le test de Levene donne p = .01. Quelle ligne du tableau du test t lisez-vous dans SPSS ?</summary><p><strong>Voir la réponse:</strong> La ligne « Equal variances not assumed » (test de Welch), car les variances des deux groupes diffèrent.</p></details>
-<details class="q"><summary>Vous comparez des scores de douleur (0 à 10) entre deux groupes de 12 patients et les données sont asymétriques. Quel test ?</summary><p><strong>Voir la réponse:</strong> Mann-Whitney U, avec médianes et IQR, car l'échantillon est petit, l'échelle ordinale et les données asymétriques.</p></details>
-<details class="q"><summary>Vous mesurez l'anxiété des mêmes étudiants avant et après un cours. Quels tests ?</summary><p><strong>Voir la réponse:</strong> Un test t apparié si les différences sont à peu près normales, sinon le test de Wilcoxon signé.</p></details>
-<h2>Questions fréquentes</h2>
-<details class="q"><summary>Que signifie « Equal variances not assumed » ?</summary><p>C'est le test t de Welch, qui ne suppose pas l'égalité des variances. Utilisez-le si Levene est significatif ; beaucoup l'utilisent par défaut.</p></details>
-<details class="q"><summary>Peut-on faire un test t avec de petits groupes ?</summary><p>Oui, si les données de chaque groupe sont à peu près normales. Sinon, Mann-Whitney U ou Wilcoxon.</p></details>
-<details class="q"><summary>p unilatéral ou bilatéral ?</summary><p>Bilatéral, sauf hypothèse directionnelle préenregistrée.</p></details>
-<h2>Pratiquer</h2>
-<p>Planifiez une étude à deux groupes avec le <a href="/tools/sample-size-calculator/">calculateur de taille d'échantillon</a> gratuit, et passez de d à r ou à l'odds ratio avec le <a href="/tools/effect-size-converter/">convertisseur de taille d'effet</a>.</p>
-<p><strong>Leçon précédente:</strong> <a href="/fr/cours-statistiques/exploration-normalite/">Leçon 1 : Exploration des données et normalité : quel test choisir</a></p><p><strong>Leçon suivante:</strong> <a href="/fr/cours-statistiques/anova-kruskal-wallis/">Leçon 3 : ANOVA et Kruskal-Wallis</a></p><p><a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> · <a href="/fr/guide/choisir-test-statistique/">Quel test statistique utiliser ?</a> · <a href="/fr/guide/rapporter-statistiques-apa/">Modèles APA pour chaque test</a></p>
+<div class="lo">
+<h2>Toute la leçon en 30 secondes</h2>
+<ul>
+<li><strong>Deux groupes différents</strong> de personnes (par exemple Programme A et Programme B) et un <strong>nombre</strong> pour chaque personne (par exemple un score de stress) ?</li>
+<li>Si les nombres forment une jolie <strong>cloche</strong> : utilisez le <strong>test t</strong>. Il compare les moyennes.</li>
+<li>Si les nombres sont <strong>asymétriques</strong> (quelques personnes avec des valeurs énormes) ou sont des rangs et des notes d’échelle : utilisez le <strong>test U de Mann-Whitney</strong>. Il regarde quel groupe a tendance à être plus haut.</li>
+<li>Ensuite, rapportez trois choses : <strong>la taille de la différence</strong>, <strong>la valeur p</strong> et <strong>la taille d’effet</strong>.</li>
+</ul>
+</div>
+
+<h2 id="data">Ce dont vous avez besoin</h2>
+<p>IBM SPSS Statistics et notre fichier d’entraînement gratuit. Toutes les leçons utilisent le même fichier : vous cliquez avec nous et obtenez exactement nos chiffres. Il contient 240 étudiants de trois programmes (A, B et C), avec leur stress, leur anxiété, leur sommeil, leur usage des réseaux sociaux et leurs notes.</p>
+<p class="note">Les données sont inventées pour l’enseignement. Ce ne sont pas de vrais étudiants.</p>
+<figure class="sx"><img src="/assets/course/v2/dataset-data-view.jpg" width="823" height="238" loading="lazy" alt="Le fichier d’entraînement ouvert dans le Data View de SPSS : une ligne par étudiant et une colonne par variable."><figcaption>Le fichier d’entraînement dans SPSS. Chaque <strong>ligne</strong> est un étudiant. Chaque <strong>colonne</strong> est une information sur cet étudiant.</figcaption></figure>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Télécharger le fichier d’entraînement (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Le même fichier en CSV</a>
+</div>
+<p>Ouvrez le fichier .sav dans SPSS avec <strong>File › Open › Data</strong>. C’est toute la préparation.</p>
+
+<h2 id="words">Cinq mots à connaître d’abord</h2>
+<p>Les statistiques utilisent des mots effrayants pour des idées simples. Voici les cinq seuls dont vous avez besoin pour cette leçon.</p>
+<div class="tw"><table class="tt"><thead><tr><th>Mot</th><th>Ce que cela veut vraiment dire</th><th>Exemple de la vie courante</th></tr></thead><tbody>
+<tr><th>Moyenne (M)</th><td>On additionne tout et on divise par le nombre.</td><td>Trois examens : 50, 60 et 70. Moyenne = 60.</td></tr>
+<tr><th>Écart-type (SD)</th><td>À quel point les nombres sont dispersés autour de la moyenne.</td><td>SD de 2 : tout le monde a eu à peu près la même note. SD de 20 : les notes partent dans tous les sens.</td></tr>
+<tr><th>Valeur p</th><td>S’il n’y avait en réalité aucune différence entre les groupes, à quelle fréquence le hasard seul donnerait-il une différence aussi grande (ou plus) ?</td><td>p = .012 signifie environ 1 fois sur 80. C’est rare, donc on croit que la différence est réelle. Le seuil habituel est .05 (1 sur 20).</td></tr>
+<tr><th>Intervalle de confiance (IC 95 %)</th><td>L’intervalle où se trouve probablement la vraie différence.</td><td>« Entre 0,8 et 6,2 points. » Si l’intervalle ne contient pas 0, la différence n’est probablement pas due au hasard.</td></tr>
+<tr><th>Taille d’effet (d ou r)</th><td>La taille de la différence, sur une échelle que tout le monde comprend.</td><td>Petite, moyenne ou grande. Une différence minuscule peut être « significative » dans une énorme étude, donnez donc toujours la taille.</td></tr>
+</tbody></table></div>
+
+<h2 id="question">Notre question</h2>
+<p><strong>Les étudiants du Programme A sont-ils plus stressés que ceux du Programme B en début de semestre ?</strong></p>
+<p>Les deux groupes sont des <strong>personnes différentes</strong>. C’est important. Si vous mesuriez les <strong>mêmes</strong> personnes deux fois (avant et après quelque chose), il faudrait un autre test, le test apparié, qui a sa propre leçon (Leçon 4).</p>
+
+<h2 id="decide">Quel test ? Répondez à trois questions</h2>
+<ol class="steps">
+<li><strong>Les deux groupes sont-ils des personnes différentes ?</strong> Oui : continuez. Non, ce sont les mêmes personnes deux fois : utilisez le test apparié.</li>
+<li><strong>Votre résultat est-il un vrai nombre</strong> (un score, des heures, des kilos), pas un oui/non ? Oui : continuez. Si c’est oui/non, utilisez le khi-deux (Leçon 6).</li>
+<li><strong>Les nombres ressemblent-ils à une cloche</strong> dans chaque groupe, sans quelques valeurs folles ? Oui : <strong>test t</strong>. Non : <strong>Mann-Whitney U</strong>.</li>
+</ol>
+<p>Seule la question 3 est délicate, alors vérifions-la dans SPSS.</p>
+
+<h2 id="assumptions">Étape 1. Regardez vos données (ne sautez pas cette étape)</h2>
+<p>Un bon analyste regarde toujours avant de tester. Dans SPSS :</p>
+<ol class="steps">
+<li>Cliquez sur <strong>Analyze › Descriptive Statistics › Explore</strong>.</li>
+<li>Mettez le score (par exemple <em>Stress score, start of semester</em>) dans <strong>Dependent List</strong>.</li>
+<li>Mettez <em>Study programme</em> dans <strong>Factor List</strong>.</li>
+<li>Cliquez sur <strong>Plots</strong> et cochez <strong>Normality plots with tests</strong>. Cliquez sur Continue, puis OK.</li>
+</ol>
+<p>SPSS vous donne beaucoup de choses. Ne regardez que deux éléments : le tableau <strong>Tests of Normality</strong> et le <strong>boxplot</strong>.</p>
+<figure class="sx"><img src="/assets/course/v2/l2-tests-of-normality.jpg" width="1200" height="313" loading="lazy" alt="Tableau Tests of Normality de SPSS pour le stress et les réseaux sociaux dans les Programmes A et B."><figcaption>Tests of Normality. Lisez seulement la dernière colonne, <strong>Sig.</strong> sous Shapiro-Wilk.</figcaption></figure>
+<div class="rule"><p><strong>La règle simple :</strong> Sig. <strong>au-dessus de .05</strong> = les nombres ressemblent à une cloche, vous pouvez utiliser le test t. Sig. <strong>en dessous de .05</strong> = pas une cloche, pensez à Mann-Whitney.</p></div>
+<ul>
+<li><strong>Stress :</strong> .348 et .406. Les deux au-dessus de .05. Une belle cloche. <strong>Utilisez le test t.</strong></li>
+<li><strong>Heures de réseaux sociaux :</strong> &lt;.001 dans les deux groupes. Pas une cloche. <strong>Utilisez Mann-Whitney.</strong></li>
+</ul>
+<figure class="sx"><img src="/assets/course/v2/l2-boxplot-social-media.jpg" width="1200" height="683" loading="lazy" alt="Boxplot SPSS des heures de réseaux sociaux par jour dans les Programmes A et B, avec plusieurs valeurs extrêmes élevées."><figcaption>Boxplot des heures de réseaux sociaux. Les cercles et l’étoile en haut sont des étudiants qui les utilisent bien plus que les autres.</figcaption></figure>
+<p><strong>Comment lire un boxplot :</strong> la boîte bleue contient la moitié centrale des étudiants. Le trait épais à l’intérieur est l’étudiant du milieu (la médiane). Les cercles et les étoiles au-dessus sont des personnes inhabituelles. Ici, quelques étudiants passent 8 à 13 heures par jour sur les réseaux sociaux alors que la plupart y passent environ 2 heures. Cela tire la moyenne vers le haut et rend les données asymétriques. C’est exactement le cas où le test t se fait piéger et où Mann-Whitney est plus sûr.</p>
+<p class="tip"><strong>Bon à savoir.</strong> Avec de grands groupes (des centaines de personnes), le test de normalité se plaint de petites bosses sans gravité. Avec de petits groupes, il rate de gros problèmes. Regardez donc aussi le boxplot, pas seulement le chiffre.</p>
+
+<h2 id="run-t">Étape 2. Lancez le test t (stress)</h2>
+<ol class="steps">
+<li>Cliquez sur <strong>Analyze › Compare Means and Proportions › Independent-Samples T Test</strong>.</li>
+<li>Mettez <em>Stress score, start of semester</em> dans <strong>Test Variable(s)</strong> (sélectionnez-le, cliquez sur la flèche bleue).</li>
+<li>Mettez <em>Study programme</em> dans <strong>Grouping Variable</strong>.</li>
+<li>Cliquez sur <strong>Define Groups</strong>, tapez <strong>1</strong> et <strong>2</strong> (les codes des Programmes A et B), cliquez sur Continue.</li>
+<li>Cochez <strong>Homogeneity of variance test</strong>. Laissez <strong>Estimate effect sizes</strong> coché. Cliquez sur <strong>OK</strong>.</li>
+</ol>
+<figure class="sx"><img src="/assets/course/v2/l2-t-test-dialog.jpg" width="1200" height="660" loading="lazy" alt="Boîte de dialogue Independent-Samples T Test de SPSS remplie : le stress comme variable testée, programme(1 2) comme variable de regroupement, les deux cases cochées."><figcaption>Voici à quoi doit ressembler votre écran avant de cliquer sur OK.</figcaption></figure>
+
+<h2 id="read-t">Étape 3. Lisez le résultat (seuls 4 chiffres comptent)</h2>
+<p>SPSS imprime plusieurs tableaux pleins de chiffres. Pas de panique. Vous en avez besoin de quatre.</p>
+<figure class="sx"><img src="/assets/course/v2/l2-t-test-output.jpg" width="1200" height="318" loading="lazy" alt="Tableaux Group Statistics et Independent Samples Test de SPSS pour le stress par programme."><figcaption>En haut : les moyennes de chaque groupe. En bas : le test lui-même.</figcaption></figure>
+<div class="four">
+<div><span class="n">1</span><h3>Les moyennes</h3><p><strong>Group Statistics</strong>, colonne Mean : Programme A <strong>54,19</strong>, Programme B <strong>50,71</strong>. Le Programme A est environ 3,5 points plus stressé.</p></div>
+<div><span class="n">2</span><h3>La valeur p</h3><p><strong>Two-Sided p = .012</strong>. C’est en dessous de .05, donc la différence est probablement <strong>réelle</strong>, pas due au hasard.</p></div>
+<div><span class="n">3</span><h3>L’intervalle</h3><p><strong>95% Confidence Interval : .760 à 6.190</strong>. La vraie différence se situe probablement entre 0,8 et 6,2 points. L’intervalle ne contient pas 0, il est donc d’accord avec la valeur p.</p></div>
+<div><span class="n">4</span><h3>La taille</h3><p><strong>Cohen's d = .400</strong> (tableau suivant). Une différence petite à moyenne. Réelle, mais pas énorme.</p></div>
+</div>
+<figure class="sx"><img src="/assets/course/v2/l2-levene-effect-sizes.jpg" width="1200" height="618" loading="lazy" alt="Tableau du test de Levene de SPSS (F = .017, Sig. = .896) et tableau Effect Sizes (d de Cohen = .400, IC 95 % .086 à .712)."><figcaption>Le test de Levene (en haut) et la taille d’effet (en bas).</figcaption></figure>
+<h3>Quelle ligne lire ? (test de Levene)</h3>
+<p>Le tableau du test t a deux lignes. Le test de Levene vous dit laquelle lire. Il vérifie une seule chose : les deux groupes sont-ils <strong>aussi dispersés l’un que l’autre</strong> ?</p>
+<div class="rule"><p>Levene <strong>Sig. au-dessus de .05</strong> (ici .896) → lisez la ligne du haut, <strong>Equal variances assumed</strong>.<br>Levene <strong>Sig. en dessous de .05</strong> → lisez la ligne du bas, <strong>Equal variances not assumed</strong> (c’est le test de Welch).</p></div>
+<p>Ici cela ne change rien : les deux lignes donnent la même réponse.</p>
+<h3>Grand, c’est combien ? (d de Cohen)</h3>
+<div class="tw"><table class="tt"><thead><tr><th>d de Cohen</th><th>Signification</th><th>Ce que l’on ressent</th></tr></thead><tbody>
+<tr><th>environ 0,2</th><td>Petite</td><td>Il faut des statistiques pour la remarquer.</td></tr>
+<tr><th>environ 0,5</th><td>Moyenne</td><td>Un observateur attentif la remarquerait.</td></tr>
+<tr><th>0,8 ou plus</th><td>Grande</td><td>Évidente pour tout le monde.</td></tr>
+</tbody></table></div>
+
+<h2 id="write-t">Étape 4. Rédigez-le dans votre mémoire</h2>
+<p>Copiez cette phrase et changez les chiffres. C’est le style APA 7, demandé par la plupart des universités et des revues.</p>
+<blockquote class="apa">Les étudiants du Programme A ont déclaré un stress plus élevé en début de semestre (M = 54,19, SD = 8,59) que ceux du Programme B (M = 50,71, SD = 8,80), t(158) = 2,53, p = .012, différence de moyennes = 3,48, IC 95 % [0,76, 6,19], d = 0,40.</blockquote>
+<p><strong>D’où vient chaque chiffre :</strong> M et SD viennent de Group Statistics. t = 2,528 et df = 158 du tableau du test (df est le nombre entre parenthèses après t). p, la différence de moyennes et l’IC 95 % de la même ligne. d de Effect Sizes. Arrondissez à deux décimales.</p>
+
+<h2 id="run-mw">Étape 5. L’autre test : Mann-Whitney U (réseaux sociaux)</h2>
+<p>Les heures de réseaux sociaux étaient asymétriques (Étape 1), donc le test t pourrait être trompé par les quelques gros utilisateurs. Mann-Whitney n’utilise pas les chiffres eux-mêmes. Il range les 160 étudiants du plus bas au plus haut et vérifie si un groupe a tendance à être plus haut dans le rang. Un étudiant à 13 heures est simplement « le plus haut », donc les valeurs extrêmes ne peuvent pas tirer le résultat.</p>
+<ol class="steps">
+<li>Cliquez sur <strong>Analyze › Nonparametric Tests › Legacy Dialogs › 2 Independent Samples</strong>.</li>
+<li>Mettez <em>Social media per day</em> dans <strong>Test Variable List</strong>.</li>
+<li>Mettez <em>Study programme</em> dans <strong>Grouping Variable</strong>, cliquez sur <strong>Define Groups</strong>, tapez 1 et 2.</li>
+<li>Vérifiez que <strong>Mann-Whitney U</strong> est coché. Cliquez sur <strong>OK</strong>.</li>
+</ol>
+<figure class="sx"><img src="/assets/course/v2/l2-mann-whitney-output.jpg" width="1109" height="648" loading="lazy" alt="Tableaux Ranks et Test Statistics de Mann-Whitney dans SPSS : U = 3065.5, Z = -0.459, p = .646."><figcaption>Résultat de Mann-Whitney. Lisez le Mean Rank, puis la dernière ligne, Asymp. Sig.</figcaption></figure>
+<ul>
+<li><strong>Mean Rank :</strong> 82,18 (A) et 78,82 (B). Presque la même position dans le rang.</li>
+<li><strong>Asymp. Sig. (2-tailed) = .646.</strong> Bien au-dessus de .05. <strong>Aucune vraie différence.</strong></li>
+<li><strong>Taille d’effet r :</strong> SPSS ne la donne pas. Calculez-la vous-même : prenez Z sans le signe moins et divisez par la racine carrée du nombre de personnes. 0,459 ÷ √160 = 0,459 ÷ 12,65 = <strong>0,04</strong>. Pratiquement zéro. (r de 0,1 est petit, 0,3 moyen, 0,5 grand.)</li>
+<li><strong>Indiquez des médianes, pas des moyennes.</strong> La médiane est la personne du milieu. Avec Explore : 2,25 heures (A) et 2,30 heures (B).</li>
+</ul>
+<blockquote class="apa">L’usage quotidien des réseaux sociaux ne différait pas entre le Programme A (Mdn = 2,25 h, IQR = 2,6) et le Programme B (Mdn = 2,30 h, IQR = 2,4), U = 3065,5, Z = -0,46, p = .646, r = .04.</blockquote>
+<p class="tip"><strong>« Non significatif » ne veut pas dire « prouvé identique ».</strong> Cela veut dire que nous n’avons pas trouvé de preuve d’une différence. Dites-le exactement ainsi.</p>
+
+<h2 id="syntax">Raccourci : tout faire par copier-coller</h2>
+<p>Au lieu de cliquer, vous pouvez coller ces commandes dans SPSS. Cliquez sur <strong>File › New › Syntax</strong>, collez, puis <strong>Run › All</strong>. Votre directeur appréciera que vous puissiez tout relancer en quelques secondes. Ou téléchargez le <a href="/assets/course/data/lesson02-t-test-mann-whitney.sps" download>fichier prêt à l’emploi</a>.</p>
+<pre><code>* Keep only Programme A (1) and Programme B (2).
+USE ALL.
+COMPUTE ab = (programme LE 2).
+FILTER BY ab.
+* Step 1: look at the data.
+EXAMINE VARIABLES=stress_pre social_media_hours BY programme
+  /PLOT BOXPLOT NPPLOT
+  /STATISTICS DESCRIPTIVES
+  /NOTOTAL.
+* Steps 2 to 4: t-test with effect size.
+T-TEST GROUPS=programme(1 2)
+  /VARIABLES=stress_pre
+  /ES DISPLAY(TRUE)
+  /CRITERIA=CI(.95).
+* Step 5: Mann-Whitney U.
+NPAR TESTS /M-W=social_media_hours BY programme(1 2)
+  /STATISTICS=QUARTILES.
+* Switch the filter off again.
+FILTER OFF.
+USE ALL.</code></pre>
+
+<h2 id="mistakes">Les 6 erreurs les plus fréquentes</h2>
+<ol>
+<li><strong>Les mêmes personnes deux fois avec un test indépendant.</strong> Avant et après sur les mêmes personnes demande le test apparié.</li>
+<li><strong>Mauvaise ligne.</strong> Levene en dessous de .05 signifie qu’il faut lire la ligne du bas.</li>
+<li><strong>Plusieurs tests t pour trois groupes.</strong> A contre B, A contre C, B contre C multiplie le risque de fausse alerte. Utilisez l’ANOVA (Leçon 5).</li>
+<li><strong>Seulement « p &lt; .05 ».</strong> Donnez toujours aussi les moyennes, l’IC 95 % et la taille d’effet.</li>
+<li><strong>Des moyennes avec Mann-Whitney.</strong> Indiquez des médianes.</li>
+<li><strong>« Presque significatif ».</strong> p = .07 n’est pas « une tendance ». Indiquez le chiffre exact et l’intervalle de confiance.</li>
+</ol>
+
+<h2 id="exercises">Entraînement : 4 exercices corrigés</h2>
+<p>Ouvrez le fichier d’entraînement et essayez chaque exercice avant de regarder la réponse. Toutes les réponses viennent de SPSS (<a href="/assets/course/data/lesson02-exercises.sps" download>syntaxe des réponses</a>).</p>
+
+<div class="ex"><h3>Exercice 1. Les étudiants sportifs ont-ils de meilleures notes ?</h3>
+<p>Comparez <em>gpa</em> entre les étudiants qui font régulièrement du sport et ceux qui n’en font pas (variable <em>exercise</em>, codes 0 et 1).</p>
+<details class="q"><summary>Voir la réponse</summary>
+<p><strong>Quel test ?</strong> Les notes sont un vrai nombre en forme de cloche, deux groupes différents : test t. Define Groups : 0 et 1.</p>
+<p><strong>Levene :</strong> Sig. = .983, au-dessus de .05, lisez la ligne du haut.</p>
+<p><strong>Les 4 chiffres :</strong> moyennes 6,59 (pas de sport) et 6,99 (sport). p = .007, différence réelle. IC 95 % de -0,68 à -0,11 (pas de 0 à l’intérieur). d = -0,35, petite à moyenne.</p>
+<blockquote class="apa">Les étudiants qui faisaient régulièrement du sport avaient une moyenne des notes plus élevée (M = 6,99, SD = 1,09) que ceux qui n’en faisaient pas (M = 6,59, SD = 1,15), t(238) = -2,73, p = .007, différence de moyennes = -0,39, IC 95 % [-0,68, -0,11], d = -0,35.</blockquote>
+<p><strong>Pourquoi le signe moins ?</strong> SPSS calcule le groupe 0 moins le groupe 1. Les non-sportifs sont plus bas, donc le résultat est négatif. Rien d’anormal.</p>
+</details></div>
+
+<div class="ex"><h3>Exercice 2. Quelle ligne ?</h3>
+<p>Lancez un test t de <em>social_media_hours</em> entre les Programmes A et B. Regardez le test de Levene. Quelle ligne lisez-vous ?</p>
+<details class="q"><summary>Voir la réponse</summary>
+<p>Levene Sig. = .006, <strong>en dessous de .05</strong>. Les groupes ne sont pas aussi dispersés (SD 2,47 contre 1,62). Lisez la <strong>ligne du bas</strong>, Equal variances not assumed : t(136,31) = 1,44, p = .151. Remarquez le df bizarre avec des décimales : c’est normal pour la ligne du bas.</p>
+<p><strong>Bonus :</strong> ces données sont de toute façon asymétriques, donc Mann-Whitney est le meilleur choix, et il est d’accord (p = .646).</p>
+</details></div>
+
+<div class="ex"><h3>Exercice 3. L’anxiété dans les Programmes A et C</h3>
+<p>L’anxiété (GAD-7) est un total de questionnaire de 0 à 21. Comparez le Programme A au Programme C avec Mann-Whitney (Define Groups : 1 et 3).</p>
+<details class="q"><summary>Voir la réponse</summary>
+<p>Mean Ranks 86,96 (A) et 74,04 (C). U = 2683,0, Z = -1,77, Asymp. Sig. = .077, au-dessus de .05 : pas de différence nette. r = 1,77 ÷ √160 = 0,14, petit. Médianes 8 (A) et 7 (C).</p>
+<blockquote class="apa">L’anxiété ne différait pas significativement entre le Programme A (Mdn = 8, IQR = 4) et le Programme C (Mdn = 7, IQR = 6), U = 2683,0, Z = -1,77, p = .077, r = .14.</blockquote>
+</details></div>
+
+<div class="ex"><h3>Exercice 4. Réfléchissez</h3>
+<p>Un ami dit : « p = .012, donc le Programme A <em>cause</em> du stress. » A-t-il raison ?</p>
+<details class="q"><summary>Voir la réponse</summary>
+<p>Non. Les étudiants ont choisi leur programme. Peut-être que les étudiants plus anxieux choisissent le Programme A, ou que ceux du Programme A sont plus âgés ou travaillent plus. Le test montre que les groupes <strong>diffèrent</strong>. Il ne peut pas montrer <strong>pourquoi</strong>. Seule une expérience où les personnes sont réparties au hasard peut montrer une cause et un effet.</p>
+</details></div>
+
+<h2 id="maths">Pour les curieux : les maths derrière</h2>
+<p>Vous n’en avez pas besoin pour lancer ou rédiger les tests. Ouvrez cette partie si votre examen ou votre directeur demande les formules.</p>
+<details class="q math"><summary>Voir les formules</summary>
+<p><strong>Hypothèses.</strong> L’hypothèse « ennuyeuse » \(H_0\) dit que les deux moyennes de la population sont égales. L’alternative \(H_1\) dit qu’elles diffèrent.</p>
+<div class="eq">\[ H_0:\ \mu_A = \mu_B \qquad H_1:\ \mu_A \neq \mu_B \]</div>
+<p><strong>Test t.</strong> t est la différence des moyennes divisée par son « tremblement » (l’erreur standard). Voyez-le comme un signal divisé par le bruit.</p>
+<div class="eq">\[ t = \frac{\bar{x}_A - \bar{x}_B}{s_p\sqrt{\dfrac{1}{n_A} + \dfrac{1}{n_B}}} \qquad s_p = \sqrt{\frac{(n_A - 1)s_A^2 + (n_B - 1)s_B^2}{n_A + n_B - 2}} \qquad df = n_A + n_B - 2 \]</div>
+<p>Avec nos chiffres : \(s_p = 8.693\), erreur standard \(= 8.693\sqrt{1/80 + 1/80} = 1.375\), donc \(t = 3.475 / 1.375 = 2.528\) avec \(df = 158\), exactement ce que SPSS a imprimé.</p>
+<p><strong>Test de Welch</strong> (ligne du bas). Il utilise la dispersion propre à chaque groupe et ajuste les df :</p>
+<div class="eq">\[ t_W = \frac{\bar{x}_A - \bar{x}_B}{\sqrt{\dfrac{s_A^2}{n_A} + \dfrac{s_B^2}{n_B}}} \qquad df_W = \frac{\left(\dfrac{s_A^2}{n_A} + \dfrac{s_B^2}{n_B}\right)^2}{\dfrac{(s_A^2/n_A)^2}{n_A - 1} + \dfrac{(s_B^2/n_B)^2}{n_B - 1}} \]</div>
+<p><strong>d de Cohen.</strong> La différence mesurée en écarts-types : \(d = (\bar{x}_A - \bar{x}_B)/s_p = 3.475 / 8.693 = 0.400\).</p>
+<p><strong>IC 95 %.</strong> Différence ± 1,975 × erreur standard = 3,475 ± 2,716 = [0,760, 6,190]. (1,975 est le t critique pour 158 df.)</p>
+<p><strong>Mann-Whitney U.</strong> On classe tout le monde ensemble et on additionne les rangs de chaque groupe (\(R_A\), \(R_B\)) :</p>
+<div class="eq">\[ U_A = n_A n_B + \frac{n_A(n_A + 1)}{2} - R_A \qquad U = \min(U_A,\ U_B) \qquad r = \frac{|Z|}{\sqrt{N}} \]</div>
+<p>Avec nos chiffres : \(U_A = 6400 + 3240 - 6574.5 = 3065.5\), comme dans SPSS.</p>
+</details>
+
+<h2 id="faq">Questions fréquentes</h2>
+<details class="q"><summary>Puis-je toujours utiliser la ligne du bas (Welch) ?</summary><p>Oui. Beaucoup de statisticiens le recommandent, car elle fonctionne quand les dispersions diffèrent et ne perd presque rien quand elles sont égales. Indiquez simplement dans vos méthodes que vous avez utilisé le test t de Welch.</p></details>
+<details class="q"><summary>Mes groupes n’ont que 15 personnes chacun. Le test t est-il permis ?</summary><p>Oui, si le boxplot paraît raisonnablement symétrique sans valeurs folles. Sinon, utilisez Mann-Whitney.</p></details>
+<details class="q"><summary>Valeur p unilatérale ou bilatérale ?</summary><p>Bilatérale, presque toujours. Utilisez l’unilatérale seulement si vous avez écrit avant de collecter les données que la différence ne pouvait aller que dans un sens.</p></details>
+<details class="q"><summary>Et si p vaut exactement .05 ?</summary><p>Le seuil de .05 est une convention, pas de la magie. Indiquez le p exact, l’intervalle de confiance et la taille d’effet, et décrivez le résultat honnêtement.</p></details>
+
+<h2 id="refs">Références</h2>
+<ul class="refs">
+<li>American Psychological Association. (2020). <em>Publication manual of the American Psychological Association</em> (7th ed.). https://doi.org/10.1037/0000165-000</li>
+<li>Cohen, J. (1988). <em>Statistical power analysis for the behavioral sciences</em> (2nd ed.). Lawrence Erlbaum Associates.</li>
+<li>Delacre, M., Lakens, D., &amp; Leys, C. (2017). Why psychologists should by default use Welch's t-test instead of Student's t-test. <em>International Review of Social Psychology, 30</em>(1), 92–101. https://doi.org/10.5334/irsp.82</li>
+<li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li>
+<li>Mann, H. B., &amp; Whitney, D. R. (1947). On a test of whether one of two random variables is stochastically larger than the other. <em>The Annals of Mathematical Statistics, 18</em>(1), 50–60. https://doi.org/10.1214/aoms/1177730491</li>
+<li>Welch, B. L. (1947). The generalization of "Student's" problem when several different population variances are involved. <em>Biometrika, 34</em>(1–2), 28–35. https://doi.org/10.1093/biomet/34.1-2.28</li>
+</ul>
+
+<p><strong>Leçon précédente:</strong> <a href="/fr/cours-statistiques/exploration-normalite/">Leçon 2: Exploration des données et normalité</a></p><p><strong>Leçon suivante:</strong> <a href="/fr/cours-statistiques/tests-apparies-mesures-repetees/">Leçon 4: Les mêmes personnes, mesurées à nouveau</a></p><p><a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> · <a href="/fr/guide/choisir-test-statistique/">Quel test statistique choisir ?</a> · <a href="/fr/guide/rapporter-statistiques-apa/">Modèles APA pour chaque test</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Bloqué dans votre analyse ?</h2>
-<p>Nous offrons uniquement un accompagnement méthodologique : nous vous aidons à choisir le bon test, à le lancer dans SPSS ou R, à lire les résultats et à les rédiger correctement. L'analyse reste la vôtre. Évaluation gratuite et confidentielle sous 48 heures.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Réserver un appel gratuit de 30 min</a><a class="btn ghost" href="/fr/#contact">Demander une évaluation gratuite</a><a class="btn ghost" href="/fr/analyse-statistique/">Aide à l'analyse statistique</a></div>
+<p>Nous offrons uniquement un accompagnement méthodologique : nous vous aidons à choisir le bon test, nous pouvons vous aider avec l’analyse statistique dans SPSS, nous vérifions les résultats et la façon de les rédiger. L’analyse reste la vôtre. Recevez une évaluation gratuite et confidentielle sous 48 heures.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Réserver un appel gratuit de 30 min</a><a class="btn ghost" href="/?lang=fr#contact">Demander une évaluation gratuite</a><a class="btn ghost" href="/fr/analyse-statistique/">Aide en analyse statistique</a></div>
 </div>
 </div></section>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corrélation de Pearson et Spearman dans SPSS : interpréter</title>
-<meta name="description" content="Corrélation de Pearson et de Spearman dans SPSS : nuage de points, boîte Bivariée, lecture de r et p, rédaction APA. Vraies sorties SPSS, leçon vidéo gratuite.">
+<title>Corrélation de Pearson et de Spearman dans SPSS, expliquée simplement</title>
+<meta name="description" content="La corrélation dans SPSS avec des mots simples : nuages de points, r de Pearson, rho de Spearman, quand une corrélation est forte et pourquoi corrélation n’est pas causalité. Rédaction APA, fichier et exercices.">
 <link rel="canonical" href="https://reviewconsulting.eu/fr/cours-statistiques/correlation-pearson-spearman/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/correlation-pearson-spearman/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/sysxetisi-pearson-spearman/">
@@ -13,14 +13,14 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/correlation-pearson-spearman/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/fr/cours-statistiques/correlation-pearson-spearman/">
-<meta property="og:title" content="Corrélation de Pearson et Spearman dans SPSS : interpréter">
-<meta property="og:description" content="Corrélation de Pearson et de Spearman dans SPSS : nuage de points, boîte Bivariée, lecture de r et p, rédaction APA. Vraies sorties SPSS, leçon vidéo gratuite.">
+<meta property="og:title" content="Corrélation de Pearson et de Spearman dans SPSS, expliquée simplement">
+<meta property="og:description" content="La corrélation dans SPSS avec des mots simples : nuages de points, r de Pearson, rho de Spearman, quand une corrélation est forte et pourquoi corrélation n’est pas causalité. Rédaction APA, fichier et exercices.">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="el_GR">
 <meta property="og:locale:alternate" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/fr/cours-statistiques/correlation-pearson-spearman/#lesson", "name": "Leçon 5 : corrélation de Pearson et de Spearman", "description": "Corrélation de Pearson et de Spearman dans SPSS : nuage de points, boîte Bivariée, lecture de r et p, rédaction APA. Vraies sorties SPSS, leçon vidéo gratuite.", "inLanguage": "fr", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/fr/cours-statistiques/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vous trouvez r = -.45. Comment le décrire ?", "acceptedAnswer": {"@type": "Answer", "text": "Une corrélation négative moyenne : les valeurs élevées d'une variable vont avec des valeurs plus basses de l'autre."}}, {"@type": "Question", "name": "Les deux variables sont des items Likert en 5 points. Quel coefficient ?", "acceptedAnswer": {"@type": "Answer", "text": "Le rho de Spearman, car les données sont ordinales."}}, {"@type": "Question", "name": "Avec N = 900 vous trouvez r = .10, p = .003. Est-ce important ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est significatif mais faible : les variables partagent environ 1 % de leur variance."}}, {"@type": "Question", "name": "Degrés de liberté de r ?", "acceptedAnswer": {"@type": "Answer", "text": "N - 2. Avec 90 étudiants, r(88)."}}, {"@type": "Question", "name": "Pearson ou Spearman pour des items Likert ?", "acceptedAnswer": {"@type": "Answer", "text": "Spearman, car un item Likert est ordinal. Les scores totaux d'échelle sont souvent traités comme continus."}}, {"@type": "Question", "name": "Comment contrôler une troisième variable ?", "acceptedAnswer": {"@type": "Answer", "text": "Analyze › Correlate › Partial, ou la régression."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://reviewconsulting.eu/fr/"}, {"@type": "ListItem", "position": 2, "name": "Cours de statistiques gratuit", "item": "https://reviewconsulting.eu/fr/cours-statistiques/"}, {"@type": "ListItem", "position": 3, "name": "Leçon 5 : corrélation de Pearson et de Spearman", "item": "https://reviewconsulting.eu/fr/cours-statistiques/correlation-pearson-spearman/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/fr/cours-statistiques/correlation-pearson-spearman/#lesson", "name": "Leçon 7: Corrélation", "description": "La corrélation dans SPSS avec des mots simples : nuages de points, r de Pearson, rho de Spearman, quand une corrélation est forte et pourquoi corrélation n’est pas causalité. Rédaction APA, fichier et exercices.", "inLanguage": "fr", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/fr/cours-statistiques/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT25M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Puis-je corréler une variable oui/non avec un nombre ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, le r de Pearson est alors la corrélation point-bisériale. Mais un test t raconte souvent l’histoire plus clairement."}}, {"@type": "Question", "name": "Qu’est-ce que r² ?", "acceptedAnswer": {"@type": "Answer", "text": "La part de variation que les deux variables ont en commun. r = .5 signifie 25 % partagés."}}, {"@type": "Question", "name": "Comment contrôler une troisième variable ?", "acceptedAnswer": {"@type": "Answer", "text": "Utilisez une corrélation partielle (Analyze › Correlate › Partial) ou une régression (Leçon 8)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://reviewconsulting.eu/fr/"}, {"@type": "ListItem", "position": 2, "name": "Cours de statistiques gratuit", "item": "https://reviewconsulting.eu/fr/cours-statistiques/"}, {"@type": "ListItem", "position": 3, "name": "Leçon 7: Corrélation", "item": "https://reviewconsulting.eu/fr/cours-statistiques/correlation-pearson-spearman/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -296,6 +296,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -306,10 +317,11 @@ pre{border-radius:6px!important}
 <meta property="og:image:alt" content="Review Consulting : revue systématique, méta-analyse et aide au mémoire">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-fr.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Corrélation de Pearson et Spearman dans SPSS : interpréter">
-<meta name="twitter:description" content="Corrélation de Pearson et de Spearman dans SPSS : nuage de points, boîte Bivariée, lecture de r et p, rédaction APA. Vraies sorties SPSS, leçon vidéo gratuite.">
+<meta name="twitter:title" content="Corrélation de Pearson et de Spearman dans SPSS, expliquée simplement">
+<meta name="twitter:description" content="La corrélation dans SPSS avec des mots simples : nuages de points, r de Pearson, rho de Spearman, quand une corrélation est forte et pourquoi corrélation n’est pas causalité. Rédaction APA, fichier et exercices.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Aller au contenu</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/fr/cours-statistiques/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Cours de statistiques</span></a><a href="/portal/?lang=fr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portail</span></a></div></div>
@@ -317,48 +329,79 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/fr/">Accueil</a> › <a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> › Leçon 5 : corrélation de Pearson et de Spearman</div>
-<h1>Leçon 5 : corrélation de Pearson et de Spearman</h1>
-<p>La corrélation indique si deux variables évoluent ensemble et avec quelle force. Cette leçon montre quand utiliser Pearson ou Spearman, pourquoi le nuage de points vient en premier et comment rapporter r sans surinterpréter.</p>
-<div class="meta">Cours de statistiques gratuit · Leçon 5 sur 9</div>
+<div class="crumbs"><a href="/?lang=fr">Accueil</a> › <a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> › Leçon 7 : Corrélation</div>
+<h1>Leçon 7 : Deux nombres évoluent-ils ensemble ? (corrélation de Pearson et de Spearman)</h1>
+<p>Les étudiants qui dorment plus sont-ils moins stressés ? Quand vous voulez savoir si deux nombres évoluent ensemble, vous utilisez une corrélation. Cette leçon montre Pearson et Spearman dans SPSS, avec des mots simples.</p>
+<div class="meta">Cours de statistiques gratuit · Leçon 7 sur 13 · Environ 25 minutes · Logiciel : IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Les idées clés</h2>
-<ol><li><strong>D'abord le nuage de points.</strong> Cherchez une tendance linéaire, des courbes et des valeurs extrêmes avant tout calcul.</li><li><strong>r de Pearson.</strong> Pour une relation linéaire entre deux variables continues sans valeurs extrêmes marquées.</li><li><strong>rho de Spearman.</strong> Pour des données ordinales (par exemple Likert), asymétriques, ou une relation monotone mais pas droite.</li><li><strong>Force.</strong> À titre indicatif (Cohen, 1988), r autour de .10 est faible, .30 moyen et .50 fort. r² est la part de variance commune.</li><li><strong>Corrélation n'est pas causalité.</strong> Une troisième variable peut agir sur les deux. Rapportez r, l'IC à 95 %, p et N.</li></ol>
-<h2>Exemple corrigé dans SPSS</h2>
-<p>Heures d'étude par semaine, note d'examen, stress et heures sur les réseaux sociaux de 90 étudiants.</p>
-<p class="note">Vraies fenêtres et sorties d'IBM SPSS Statistics. Les données sont fictives, créées pour l'enseignement.</p>
-<figure class="sx"><img src="/assets/course/l5-scatterplot.jpg" width="1100" height="626" loading="lazy" alt="Nuage de points heures d&#x27;étude / note (Graphs › Chart Builder › Scatter/Dot)."><figcaption>Nuage de points heures d'étude / note (Graphs › Chart Builder › Scatter/Dot).</figcaption></figure><figure class="sx"><img src="/assets/course/l5-bivariate-dialog.jpg" width="1100" height="577" loading="lazy" alt="Analyze › Correlate › Bivariate avec Pearson (et Spearman si besoin)."><figcaption>Analyze › Correlate › Bivariate avec Pearson (et Spearman si besoin).</figcaption></figure><figure class="sx"><img src="/assets/course/l5-correlation-matrix.jpg" width="1100" height="572" loading="lazy" alt="Matrice de corrélations : r, p bilatéral et N pour chaque paire."><figcaption>Matrice de corrélations : r, p bilatéral et N pour chaque paire.</figcaption></figure>
-<h3>Comment lire la sortie</h3>
-<ul><li><strong>Nuage de points :</strong> tendance linéaire nette, sans valeur extrême.</li><li><strong>Heures d'étude et note :</strong> r = .76, p &lt; .001, N = 90, corrélation positive forte.</li><li><strong>Stress et note :</strong> r = -.22, p = .040, faible et négative.</li><li><strong>Variable asymétrique :</strong> réseaux sociaux et stress, rho de Spearman = .16, p = .139.</li></ul>
-<h3>Rédiger le résultat (APA)</h3>
-<blockquote class="apa">Les heures d&#x27;étude étaient fortement corrélées à la note, r(88) = .76, p &lt; .001, tandis que le stress présentait une faible corrélation négative avec la note, r(88) = -.22, p = .040.</blockquote>
-<h3>Erreurs fréquentes</h3>
-<ul><li>Oublier le nuage de points.</li><li>Prendre une corrélation pour une preuve de causalité.</li><li>Juger la force d'après p au lieu de r.</li></ul>
-<h2>Pearson ou Spearman ?</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Vos données</th><th>Utilisez</th><th>À rapporter</th></tr></thead><tbody><tr><th>Deux continues, linéaires, sans valeurs extrêmes</th><td>r de Pearson</td><td>r(ddl), IC 95 %, p</td></tr><tr><th>Ordinales ou Likert</th><td>rho de Spearman</td><td>rs, p, N</td></tr><tr><th>Asymétriques ou avec valeurs extrêmes</th><td>rho de Spearman</td><td>rs, p, N</td></tr><tr><th>Contrôler une troisième variable</th><td>Corrélation partielle</td><td>r, p, variable contrôlée</td></tr></tbody></table></div>
-<h2>Dans SPSS</h2>
-<ol><li>Graphs › Chart Builder › <strong>Scatter/Dot</strong> : une variable par axe, regardez la forme.</li><li>Analyze › Correlate › <strong>Bivariate</strong>.</li><li>Placez les deux variables dans <strong>Variables</strong>.</li><li>Cochez <strong>Pearson</strong>, <strong>Spearman</strong> ou les deux, et gardez Two-tailed.</li><li>Pour une troisième variable : Analyze › Correlate › <strong>Partial</strong>.</li></ol>
-<h2>La même chose en R</h2>
-<pre><code>plot(df$sleep, df$stress)                       # scatterplot first
-cor.test(df$sleep, df$stress)                   # Pearson, with 95% CI
-cor.test(df$sleep, df$stress, method = &quot;spearman&quot;)</code></pre>
-<h2>Petit quiz</h2>
-<details class="q"><summary>Vous trouvez r = -.45. Comment le décrire ?</summary><p><strong>Voir la réponse:</strong> Une corrélation négative moyenne : les valeurs élevées d'une variable vont avec des valeurs plus basses de l'autre.</p></details>
-<details class="q"><summary>Les deux variables sont des items Likert en 5 points. Quel coefficient ?</summary><p><strong>Voir la réponse:</strong> Le rho de Spearman, car les données sont ordinales.</p></details>
-<details class="q"><summary>Avec N = 900 vous trouvez r = .10, p = .003. Est-ce important ?</summary><p><strong>Voir la réponse:</strong> C'est significatif mais faible : les variables partagent environ 1 % de leur variance.</p></details>
-<h2>Questions fréquentes</h2>
-<details class="q"><summary>Degrés de liberté de r ?</summary><p>N - 2. Avec 90 étudiants, r(88).</p></details>
-<details class="q"><summary>Pearson ou Spearman pour des items Likert ?</summary><p>Spearman, car un item Likert est ordinal. Les scores totaux d'échelle sont souvent traités comme continus.</p></details>
-<details class="q"><summary>Comment contrôler une troisième variable ?</summary><p>Analyze › Correlate › Partial, ou la régression.</p></details>
-<h2>Pratiquer</h2>
-<p>Vérifiez la fiabilité de vos échelles avec le <a href="/tools/cronbach-alpha-calculator/">calculateur d'alpha de Cronbach</a> gratuit avant de les corréler, et planifiez l'échantillon avec le <a href="/tools/sample-size-calculator/">calculateur de taille d'échantillon</a>.</p>
-<p><strong>Leçon précédente:</strong> <a href="/fr/cours-statistiques/khi-deux-fisher/">Leçon 4 : Khi-deux et test exact de Fisher</a></p><p><strong>Leçon suivante:</strong> <a href="/fr/cours-statistiques/regression-lineaire/">Leçon 6 : Régression linéaire</a></p><p><a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> · <a href="/fr/guide/choisir-test-statistique/">Quel test statistique utiliser ?</a> · <a href="/fr/guide/rapporter-statistiques-apa/">Modèles APA pour chaque test</a></p>
+
+<div class="lo"><h2>Toute la leçon en 30 secondes</h2><ul><li>Une corrélation (r) va de <strong>−1 à +1</strong> : à quel point deux nombres évoluent ensemble.</li><li>Nombres en cloche et lien en ligne droite : <strong>Pearson</strong>. Asymétriques ou notes d’échelle : <strong>Spearman</strong>.</li><li>Dessinez toujours d’abord le <strong>nuage de points</strong>.</li><li><strong>Corrélation n’est pas causalité.</strong></li></ul></div>
+
+<h2 id="data">Ce dont vous avez besoin</h2>
+<p>IBM SPSS Statistics et notre fichier d’entraînement gratuit. Toutes les leçons du cours utilisent le même fichier : vous cliquez en même temps que nous et vous obtenez exactement nos chiffres. Il contient 240 étudiants de trois programmes (A, B et C), avec leur stress, leur anxiété, leur sommeil, leur usage des réseaux sociaux, leurs réponses à un questionnaire et leurs notes.</p>
+<p class="note">Les données sont inventées pour l’enseignement. Ce ne sont pas de vrais étudiants.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Télécharger le fichier d’entraînement (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Le même fichier en CSV</a>
+</div>
+<p>Ouvrez-le dans SPSS avec <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Quatre mots à connaître d’abord</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Mot</th><th>Ce que cela veut vraiment dire</th><th>Exemple de la vie courante</th></tr></thead><tbody><tr><th>Corrélation (r)</th><td>Un nombre de −1 à +1 qui dit à quel point deux nombres évoluent ensemble.</td><td>Taille et poids : les personnes plus grandes ont tendance à peser plus.</td></tr><tr><th>Positive / négative</th><td>Positive : les deux montent ensemble. Négative : l’un monte, l’autre descend.</td><td>Plus de sommeil, moins de stress : négative.</td></tr><tr><th>r de Pearson</th><td>Corrélation pour des nombres en cloche avec un lien en ligne droite.</td><td>Sommeil et stress.</td></tr><tr><th>rho de Spearman (ρ)</th><td>Corrélation calculée sur les rangs. Pour des nombres asymétriques, des notes d’échelle ou des liens courbes mais réguliers.</td><td>Heures de réseaux sociaux et anxiété.</td></tr></tbody></table></div>
+<h2 id="size">Fort, c’est combien ?</h2>
+<div class="tw"><table class="tt"><thead><tr><th>|r|</th><th>Force</th></tr></thead><tbody>
+<tr><th>moins de 0,1</th><td>Pratiquement nulle</td></tr><tr><th>0,1 à 0,3</th><td>Faible</td></tr><tr><th>0,3 à 0,5</th><td>Modérée</td></tr><tr><th>0,5 ou plus</th><td>Forte</td></tr>
+</tbody></table></div>
+<div class="rule"><p><strong>Corrélation n’est pas causalité.</strong> Les ventes de glaces et les noyades augmentent ensemble, parce que les deux ont lieu en été. Une corrélation montre un lien, jamais une cause.</p></div>
+<h2 id="plot">Étape 1. Dessinez toujours d’abord le nuage de points</h2>
+<ol class="steps"><li>Cliquez sur <strong>Graphs › Legacy Dialogs › Scatter/Dot › Simple Scatter</strong>.</li><li>Mettez <em>Sleep per night</em> sur X Axis et <em>Stress score, start of semester</em> sur Y Axis. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l7-scatter.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l7-scatter.jpg" width="760" height="508" loading="lazy" alt="Nuage de points SPSS des heures de sommeil et du stress, légèrement descendant."></a><figcaption>Chaque point est un étudiant. Le nuage descend doucement : plus de sommeil, un peu moins de stress.</figcaption></figure>
+<p>Le nuage de points vous dit deux choses que le chiffre ne dit pas : si le lien est une <strong>ligne droite</strong> (utilisez Pearson) ou une courbe, et si quelques <strong>valeurs extrêmes</strong> le provoquent.</p>
+<h2 id="pearson">Étape 2. Corrélation de Pearson</h2>
+<ol class="steps"><li>Cliquez sur <strong>Analyze › Correlate › Bivariate</strong>.</li><li>Mettez <em>Sleep</em>, <em>Stress</em>, <em>Anxiety</em> et <em>Grade point average</em> dans Variables.</li><li>Gardez <strong>Pearson</strong> et Two-tailed cochés. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l7-pearson.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l7-pearson.jpg" width="760" height="410" loading="lazy" alt="Matrice de corrélations de Pearson SPSS pour le sommeil, le stress, l’anxiété et la moyenne des notes."></a><figcaption>La matrice de corrélations. Chaque case : r (Pearson Correlation), Sig. et N.</figcaption></figure>
+<p><strong>Comment la lire :</strong> trouvez la ligne d’une variable et la colonne de l’autre. La matrice est un miroir : la moitié du haut répète celle du bas.</p>
+<ul>
+<li><strong>Sommeil et stress :</strong> r = <strong>−.295</strong>, p &lt; .001. Faible à modérée, négative : plus de sommeil, moins de stress.</li>
+<li><strong>Stress et anxiété :</strong> r = <strong>.471</strong>, p &lt; .001. Modérée, positive.</li>
+<li><strong>Stress et notes :</strong> r = <strong>−.424</strong>, p &lt; .001. Modérée, négative : plus de stress, des notes plus basses.</li>
+<li><strong>Sommeil et notes :</strong> r = <strong>.350</strong>, p &lt; .001. Modérée, positive.</li>
+<li><strong>Anxiété et notes :</strong> r = −.123, p = .057. Pas significative.</li>
+</ul>
+<blockquote class="apa">Un sommeil plus long était associé à un stress plus faible, r(238) = −.30, p &lt; .001, et à une moyenne des notes plus élevée, r(238) = .35, p &lt; .001.</blockquote>
+<p>Le nombre entre parenthèses est le nombre de degrés de liberté : N − 2 = 238.</p>
+<h2 id="spearman">Étape 3. Spearman pour les données asymétriques</h2>
+<p>L’usage des réseaux sociaux est asymétrique (Leçon 2), on utilise donc Spearman. Même boîte de dialogue, mais cochez <strong>Spearman</strong> au lieu de Pearson.</p>
+<figure class="sx"><a href="/assets/course/v2/l7-spearman.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l7-spearman.jpg" width="760" height="329" loading="lazy" alt="Corrélations de Spearman dans SPSS : réseaux sociaux et anxiété rho .164, p = .011."></a><figcaption>Le rho de Spearman pour les réseaux sociaux, l’anxiété et le sommeil.</figcaption></figure>
+<p>Réseaux sociaux et anxiété : ρ = <strong>.164</strong>, p = .011. Faible mais significative : les étudiants qui passent plus de temps sur les réseaux sociaux ont tendance à être un peu plus anxieux. Réseaux sociaux et sommeil : ρ = .071, p = .271, pas de lien.</p>
+<blockquote class="apa">L’usage quotidien des réseaux sociaux montrait une faible corrélation positive avec l’anxiété, ρ de Spearman(238) = .16, p = .011.</blockquote>
+<h2 id="syntax">Raccourci : copier-coller</h2>
+<pre><code>GRAPH /SCATTERPLOT(BIVAR)=sleep_hours WITH stress_pre.
+CORRELATIONS /VARIABLES=sleep_hours stress_pre anxiety gpa
+  /PRINT=TWOTAIL NOSIG /MISSING=PAIRWISE.
+NONPAR CORR /VARIABLES=social_media_hours anxiety sleep_hours
+  /PRINT=SPEARMAN TWOTAIL NOSIG /MISSING=PAIRWISE.</code></pre>
+<h2 id="mistakes">Les 5 erreurs les plus fréquentes</h2>
+<ol>
+<li><strong>Dire « cause ».</strong> Dites « était associé à ».</li>
+<li><strong>Pas de nuage de points.</strong> Un lien courbe ou une seule valeur extrême peut tromper r.</li>
+<li><strong>Pearson pour des données asymétriques.</strong> Utilisez Spearman.</li>
+<li><strong>Appeler « forte » une corrélation faible mais significative.</strong> Avec beaucoup de personnes, même r = .15 est significatif. Jugez la taille.</li>
+<li><strong>Beaucoup de corrélations sans précaution.</strong> Avec 20 corrélations, environ une sera significative par hasard.</li>
+</ol>
+<h2 id="exercises">Entraînement : 3 exercices corrigés</h2>
+<div class="ex"><h3>Exercice 1. Âge et notes</h3><p>Lancez une corrélation de Pearson entre <em>age</em> et <em>gpa</em>.</p><details class="q"><summary>Voir la réponse</summary><p>r = −.038, <strong>p = .560</strong>. Pratiquement aucun lien : les étudiants plus âgés n’ont pas des notes différentes.</p></details></div><div class="ex"><h3>Exercice 2. Quelle force ?</h3><p>Le stress et l’anxiété ont r = .471. Comment la décririez-vous, et quelle part de variation partagent-ils ?</p><details class="q"><summary>Voir la réponse</summary><p>Modérée et positive. r² = .471² = .22, ils partagent donc environ 22 % de leur variation.</p></details></div><div class="ex"><h3>Exercice 3. Quelle corrélation ?</h3><p>Vous voulez corréler le revenu (très asymétrique) avec le nombre d’années d’études. Pearson ou Spearman ?</p><details class="q"><summary>Voir la réponse</summary><p><strong>Spearman</strong>, car le revenu est asymétrique.</p></details></div>
+<h2 id="maths">Pour les curieux : la formule</h2>
+<details class="q math"><summary>Voir la formule</summary>
+<div class="eq">\[ r = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum (x_i - \bar{x})^2 \sum (y_i - \bar{y})^2}} \]</div>
+<p>Le ρ de Spearman est la même formule appliquée aux rangs au lieu des valeurs brutes. Le test de r utilise \(t = r\sqrt{(n-2)/(1-r^2)}\) avec n − 2 degrés de liberté.</p>
+</details>
+<h2 id="faq">Questions fréquentes</h2><details class="q"><summary>Puis-je corréler une variable oui/non avec un nombre ?</summary><p>Oui, le r de Pearson est alors la corrélation point-bisériale. Mais un test t raconte souvent l’histoire plus clairement.</p></details><details class="q"><summary>Qu’est-ce que r² ?</summary><p>La part de variation que les deux variables ont en commun. r = .5 signifie 25 % partagés.</p></details><details class="q"><summary>Comment contrôler une troisième variable ?</summary><p>Utilisez une corrélation partielle (Analyze › Correlate › Partial) ou une régression (Leçon 8).</p></details><h2 id="refs">Références</h2><ul class="refs"><li>Mukaka, M. M. (2012). A guide to appropriate use of correlation coefficient in medical research. <em>Malawi Medical Journal, 24</em>(3), 69–71.</li><li>Schober, P., Boer, C., &amp; Schwarte, L. A. (2018). Correlation coefficients: Appropriate use and interpretation. <em>Anesthesia &amp; Analgesia, 126</em>(5), 1763–1768. https://doi.org/10.1213/ANE.0000000000002864</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Leçon précédente:</strong> <a href="/fr/cours-statistiques/khi-deux-fisher/">Leçon 6: Comparer des pourcentages</a></p><p><strong>Leçon suivante:</strong> <a href="/fr/cours-statistiques/regression-lineaire/">Leçon 8: Régression linéaire</a></p><p><a href="/fr/cours-statistiques/">Cours de statistiques gratuit</a> · <a href="/fr/guide/choisir-test-statistique/">Quel test statistique choisir ?</a> · <a href="/fr/guide/rapporter-statistiques-apa/">Modèles APA pour chaque test</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Bloqué dans votre analyse ?</h2>
-<p>Nous offrons uniquement un accompagnement méthodologique : nous vous aidons à choisir le bon test, à le lancer dans SPSS ou R, à lire les résultats et à les rédiger correctement. L'analyse reste la vôtre. Évaluation gratuite et confidentielle sous 48 heures.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Réserver un appel gratuit de 30 min</a><a class="btn ghost" href="/fr/#contact">Demander une évaluation gratuite</a><a class="btn ghost" href="/fr/analyse-statistique/">Aide à l'analyse statistique</a></div>
+<p>Nous offrons uniquement un accompagnement méthodologique : nous vous aidons à choisir le bon test, nous pouvons vous aider avec l’analyse statistique dans SPSS, nous vérifions les résultats et la façon de les rédiger. L’analyse reste la vôtre. Recevez une évaluation gratuite et confidentielle sous 48 heures.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Réserver un appel gratuit de 30 min</a><a class="btn ghost" href="/?lang=fr#contact">Demander une évaluation gratuite</a><a class="btn ghost" href="/fr/analyse-statistique/">Aide en analyse statistique</a></div>
 </div>
 </div></section>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Λογιστική παλινδρόμηση στο SPSS: odds ratio και ερμηνεία</title>
-<meta name="description" content="Δυαδική λογιστική παλινδρόμηση στο SPSS: omnibus, Nagelkerke R², Hosmer-Lemeshow, Exp(B) (odds ratio) με 95% ΔΕ και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<title>Λογιστική Παλινδρόμηση στο SPSS, Απλά Εξηγημένη</title>
+<meta name="description" content="Λογιστική παλινδρόμηση στο SPSS με απλά λόγια: odds ratio, Exp(B), Nagelkerke R τετράγωνο, Hosmer-Lemeshow και ταξινόμηση, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.">
 <link rel="canonical" href="https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/">
-<meta property="og:title" content="Λογιστική παλινδρόμηση στο SPSS: odds ratio και ερμηνεία">
-<meta property="og:description" content="Δυαδική λογιστική παλινδρόμηση στο SPSS: omnibus, Nagelkerke R², Hosmer-Lemeshow, Exp(B) (odds ratio) με 95% ΔΕ και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta property="og:title" content="Λογιστική Παλινδρόμηση στο SPSS, Απλά Εξηγημένη">
+<meta property="og:description" content="Λογιστική παλινδρόμηση στο SPSS με απλά λόγια: odds ratio, Exp(B), Nagelkerke R τετράγωνο, Hosmer-Lemeshow και ταξινόμηση, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/#lesson", "name": "Μάθημα 7: λογιστική παλινδρόμηση", "description": "Δυαδική λογιστική παλινδρόμηση στο SPSS: omnibus, Nagelkerke R², Hosmer-Lemeshow, Exp(B) (odds ratio) με 95% ΔΕ και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "B = 0.22 για την ηλικία. Ποιο είναι το odds ratio;", "acceptedAnswer": {"@type": "Answer", "text": "exp(0.22) ≈ 1.25: κάθε επιπλέον έτος αυξάνει τις πιθανότητες (odds) του γεγονότος κατά περίπου 25%."}}, {"@type": "Question", "name": "Ένα odds ratio είναι 1.15 με 95% ΔΕ 0.80 έως 1.65. Είναι σημαντικό;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Το διάστημα περιλαμβάνει το 1, άρα τα δεδομένα είναι συμβατά με μηδενική επίδραση."}}, {"@type": "Question", "name": "Έχουμε 40 γεγονότα και θέλουμε 10 μεταβλητές. Ποιο είναι το πρόβλημα;", "acceptedAnswer": {"@type": "Answer", "text": "Μόνο περίπου 4 γεγονότα ανά μεταβλητή, άρα πιθανή υπερπροσαρμογή. Μειώνουμε τις μεταβλητές."}}, {"@type": "Question", "name": "Ποιο Nagelkerke R² είναι καλό;", "acceptedAnswer": {"@type": "Answer", "text": "Δεν υπάρχει σταθερό όριο. Είναι χονδρικό ψευδο-R²· το αναφέρουμε μαζί με τον πίνακα ταξινόμησης και το Hosmer-Lemeshow."}}, {"@type": "Question", "name": "Πώς ορίζω την κατηγορία αναφοράς;", "acceptedAnswer": {"@type": "Answer", "text": "Στο Categorical διαλέγουμε First ή Last και πατάμε Change."}}, {"@type": "Question", "name": "Μπορεί η εξαρτημένη να έχει περισσότερες από δύο κατηγορίες;", "acceptedAnswer": {"@type": "Answer", "text": "Πολυωνυμική λογιστική (χωρίς σειρά) ή διατακτική παλινδρόμηση (με σειρά)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 7: λογιστική παλινδρόμηση", "item": "https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/#lesson", "name": "Μάθημα 9: Λογιστική παλινδρόμηση", "description": "Λογιστική παλινδρόμηση στο SPSS με απλά λόγια: odds ratio, Exp(B), Nagelkerke R τετράγωνο, Hosmer-Lemeshow και ταξινόμηση, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ποιο R² γράφω;", "acceptedAnswer": {"@type": "Answer", "text": "Το Nagelkerke R² είναι το πιο συνηθισμένο. Γράψτε ότι είναι pseudo-R² και μην το συγκρίνετε ευθέως με το R² της γραμμικής παλινδρόμησης."}}, {"@type": "Question", "name": "Τι γίνεται αν το Hosmer-Lemeshow βγει σημαντικό;", "acceptedAnswer": {"@type": "Answer", "text": "Το μοντέλο ταιριάζει άσχημα. Ελέγξτε για παράγοντες που λείπουν, καμπύλες επιδράσεις ή ακραίες τιμές. Σε πολύ μεγάλα δείγματα βγαίνει συχνά σημαντικό ούτως ή άλλως."}}, {"@type": "Question", "name": "Μπορώ να προβλέψω τρεις ή περισσότερες κατηγορίες;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, με πολυωνυμική (multinomial) ή διατακτική (ordinal) λογιστική παλινδρόμηση."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 9: Λογιστική παλινδρόμηση", "item": "https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,10 +569,11 @@ pre{border-radius:6px!important}
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-el.jpg">
 <meta property="og:site_name" content="Review Consulting">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Λογιστική παλινδρόμηση στο SPSS: odds ratio και ερμηνεία">
-<meta name="twitter:description" content="Δυαδική λογιστική παλινδρόμηση στο SPSS: omnibus, Nagelkerke R², Hosmer-Lemeshow, Exp(B) (odds ratio) με 95% ΔΕ και γραφή κατά APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta name="twitter:title" content="Λογιστική Παλινδρόμηση στο SPSS, Απλά Εξηγημένη">
+<meta name="twitter:description" content="Λογιστική παλινδρόμηση στο SPSS με απλά λόγια: odds ratio, Exp(B), Nagelkerke R τετράγωνο, Hosmer-Lemeshow και ταξινόμηση, με γραφή σε APA, δωρεάν αρχείο και ασκήσεις.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/el/mathima-statistikis/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Μαθήματα Στατιστικής</span></a><a href="/portal/?lang=el"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,48 +581,70 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 7: λογιστική παλινδρόμηση</div>
-<h1>Μάθημα 7: λογιστική παλινδρόμηση</h1>
-<p>Όταν η εξαρτημένη μεταβλητή είναι ναι ή όχι (νόσος, επιτυχία, επανεισαγωγή), η γραμμική παλινδρόμηση δεν ταιριάζει. Η δυαδική λογιστική παλινδρόμηση μοντελοποιεί τις πιθανότητες (odds) και δίνει odds ratio για κάθε μεταβλητή.</p>
-<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 7 από 9</div>
+<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 9: Λογιστική παλινδρόμηση</div>
+<h1>Μάθημα 9: Προβλέψτε ένα αποτέλεσμα ναι/όχι (λογιστική παλινδρόμηση)</h1>
+<p>Πέρασε ή κόπηκε, άρρωστος ή υγιής, έγκυος ή όχι: όταν το αποτέλεσμα είναι ναι/όχι και έχετε πολλούς προβλεπτικούς παράγοντες, χρησιμοποιείτε λογιστική παλινδρόμηση. Αυτό το μάθημα τη δείχνει στο SPSS, με απλά λόγια.</p>
+<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 9 από 13 · Περίπου 35 λεπτά · Λογισμικό: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Τα βασικά σημεία</h2>
-<ol><li><strong>Εξαρτημένη 0 ή 1.</strong> Το 1 είναι το γεγονός που μας ενδιαφέρει. Ελέγχουμε την κωδικοποίηση στον πίνακα Dependent Variable Encoding.</li><li><strong>Odds ratio.</strong> Το Exp(B) είναι το odds ratio. Πάνω από 1 σημαίνει μεγαλύτερες πιθανότητες για το γεγονός, κάτω από 1 μικρότερες, ανά μονάδα αύξησης ή σε σχέση με την κατηγορία αναφοράς.</li><li><strong>95% ΔΕ.</strong> Αν το διάστημα εμπιστοσύνης του odds ratio περιλαμβάνει το 1, η μεταβλητή δεν είναι στατιστικά σημαντική.</li><li><strong>Αρκετά γεγονότα.</strong> Ένας συνηθισμένος εμπειρικός κανόνας είναι τουλάχιστον περίπου 10 γεγονότα ανά μεταβλητή. Λιγότερα δίνουν ασταθείς εκτιμήσεις.</li><li><strong>Προσαρμογή.</strong> Αναφέρουμε το omnibus test, το Nagelkerke R² (ψευδο-R²) και το Hosmer-Lemeshow, και για ποιες μεταβλητές έγινε προσαρμογή.</li></ol>
-<h2>Λυμένο παράδειγμα στο SPSS</h2>
-<p>Αν 90 φοιτητές πέρασαν την εξέταση (0 = όχι, 1 = ναι), με προβλεπτικές μεταβλητές τις ώρες μελέτης και το στρες.</p>
-<p class="note">Πραγματικά παράθυρα και output του IBM SPSS Statistics. Τα δεδομένα είναι ενδεικτικά, για εκπαιδευτικούς σκοπούς.</p>
-<figure class="sx"><img src="/assets/course/l7-logistic-dialog.jpg" width="1026" height="624" loading="lazy" alt="Analyze › Regression › Binary Logistic: η επιτυχία στο Dependent, οι μεταβλητές στο Covariates."><figcaption>Analyze › Regression › Binary Logistic: η επιτυχία στο Dependent, οι μεταβλητές στο Covariates.</figcaption></figure><figure class="sx"><img src="/assets/course/l7-model-summary.jpg" width="756" height="271" loading="lazy" alt="Model Summary: -2 Log likelihood, Cox &amp; Snell και Nagelkerke R²."><figcaption>Model Summary: -2 Log likelihood, Cox & Snell και Nagelkerke R².</figcaption></figure><figure class="sx"><img src="/assets/course/l7-odds-ratios.jpg" width="1004" height="305" loading="lazy" alt="Variables in the Equation: Exp(B), το odds ratio, με 95% ΔΕ."><figcaption>Variables in the Equation: Exp(B), το odds ratio, με 95% ΔΕ.</figcaption></figure>
-<h3>Πώς διαβάζουμε το output</h3>
-<ul><li><strong>Omnibus test:</strong> χ²(2) = 35.96, p &lt; .001: το μοντέλο προβλέπει καλύτερα από την τύχη.</li><li><strong>Nagelkerke R²</strong> = .45· Hosmer-Lemeshow p = .568 (καμία ένδειξη κακής προσαρμογής)· 78.9% σωστή ταξινόμηση.</li><li><strong>Ώρες μελέτης:</strong> OR = 1.51, 95% ΔΕ [1.27, 1.80], p &lt; .001: περίπου 51% μεγαλύτερες πιθανότητες (odds) επιτυχίας ανά επιπλέον ώρα.</li><li><strong>Στρες:</strong> OR = 0.99, 95% ΔΕ [0.94, 1.05], p = .738: καμία σαφής επίδραση.</li><li><strong>Γεγονότα ανά μεταβλητή:</strong> 36 φοιτητές απέτυχαν και υπάρχουν 2 μεταβλητές, πολύ πάνω από τον χονδρικό κανόνα των 10.</li></ul>
-<h3>Πώς το γράφουμε σε APA</h3>
-<blockquote class="apa">Κάθε επιπλέον εβδομαδιαία ώρα μελέτης αύξησε τις πιθανότητες (odds) επιτυχίας, OR = 1.51, 95% ΔΕ [1.27, 1.80], p &lt; .001· το στρες δεν συσχετίστηκε, OR = 0.99, 95% ΔΕ [0.94, 1.05], p = .738 (Nagelkerke R² = .45).</blockquote>
-<h3>Συχνά λάθη</h3>
-<ul><li>Αναφέρουμε B αντί για Exp(B).</li><li>Περιγράφουμε το odds ratio ως κίνδυνο ή πιθανότητα.</li><li>Πολλές μεταβλητές για λίγα γεγονότα.</li></ul>
-<h2>Τι διαβάζουμε στο output του SPSS</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Πίνακας</th><th>Κοιτάμε</th><th>Σημασία</th></tr></thead><tbody><tr><th>Omnibus Tests</th><td>Chi-square, Sig.</td><td>Αν το μοντέλο είναι καλύτερο από το κενό</td></tr><tr><th>Model Summary</th><td>Nagelkerke R²</td><td>Ψευδο-R², χονδρικό μέτρο προσαρμογής</td></tr><tr><th>Hosmer and Lemeshow</th><td>Sig.</td><td>p πάνω από .05: καμία ένδειξη κακής προσαρμογής</td></tr><tr><th>Variables in the Equation</th><td>Exp(B), 95% CI, Sig.</td><td>Odds ratio για κάθε μεταβλητή</td></tr></tbody></table></div>
-<h2>Στο SPSS</h2>
-<ol><li>Analyze › Regression › <strong>Binary Logistic</strong>.</li><li>Βάζουμε την εξαρτημένη 0 ή 1 στο <strong>Dependent</strong> και τις ανεξάρτητες στο <strong>Covariates</strong>.</li><li><strong>Categorical</strong>: δηλώνουμε τις κατηγορικές και διαλέγουμε κατηγορία αναφοράς (First ή Last).</li><li><strong>Options</strong>: τσεκάρουμε CI for exp(B) και Hosmer-Lemeshow goodness-of-fit.</li><li>Διαβάζουμε το Exp(B) και το 95% CI στον πίνακα Variables in the Equation (Block 1).</li></ol>
-<h2>Το ίδιο σε R</h2>
-<pre><code>m &lt;- glm(outcome ~ age + group, data = df, family = binomial)
-summary(m)                                   # B (log-odds) and p
-exp(cbind(OR = coef(m), confint.default(m))) # odds ratios with Wald 95% CI</code></pre>
-<h2>Μικρό quiz</h2>
-<details class="q"><summary>B = 0.22 για την ηλικία. Ποιο είναι το odds ratio;</summary><p><strong>Δείτε την απάντηση:</strong> exp(0.22) ≈ 1.25: κάθε επιπλέον έτος αυξάνει τις πιθανότητες (odds) του γεγονότος κατά περίπου 25%.</p></details>
-<details class="q"><summary>Ένα odds ratio είναι 1.15 με 95% ΔΕ 0.80 έως 1.65. Είναι σημαντικό;</summary><p><strong>Δείτε την απάντηση:</strong> Όχι. Το διάστημα περιλαμβάνει το 1, άρα τα δεδομένα είναι συμβατά με μηδενική επίδραση.</p></details>
-<details class="q"><summary>Έχουμε 40 γεγονότα και θέλουμε 10 μεταβλητές. Ποιο είναι το πρόβλημα;</summary><p><strong>Δείτε την απάντηση:</strong> Μόνο περίπου 4 γεγονότα ανά μεταβλητή, άρα πιθανή υπερπροσαρμογή. Μειώνουμε τις μεταβλητές.</p></details>
-<h2>Συχνές ερωτήσεις</h2>
-<details class="q"><summary>Ποιο Nagelkerke R² είναι καλό;</summary><p>Δεν υπάρχει σταθερό όριο. Είναι χονδρικό ψευδο-R²· το αναφέρουμε μαζί με τον πίνακα ταξινόμησης και το Hosmer-Lemeshow.</p></details>
-<details class="q"><summary>Πώς ορίζω την κατηγορία αναφοράς;</summary><p>Στο Categorical διαλέγουμε First ή Last και πατάμε Change.</p></details>
-<details class="q"><summary>Μπορεί η εξαρτημένη να έχει περισσότερες από δύο κατηγορίες;</summary><p>Πολυωνυμική λογιστική (χωρίς σειρά) ή διατακτική παλινδρόμηση (με σειρά).</p></details>
-<h2>Εξάσκηση</h2>
-<p>Μετατρέψτε odds ratio σε άλλα μεγέθη επίδρασης με τον δωρεάν <a href="/tools/effect-size-converter/">μετατροπέα μεγέθους επίδρασης</a> και δείτε τον οδηγό <a href="/el/odigos/apotelesmata-diplomatikis/">αποτελέσματα διπλωματικής</a>.</p>
-<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/grammiki-palindromisi/">Μάθημα 6: Γραμμική παλινδρόμηση</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/analysi-epiviosis/">Μάθημα 8: Ανάλυση επιβίωσης: Kaplan-Meier και Cox</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
+
+<div class="lo"><h2>Όλο το μάθημα σε 30 δευτερόλεπτα</h2><ul><li>Το αποτέλεσμα είναι <strong>ναι/όχι</strong> και έχετε πολλούς παράγοντες: λογιστική παλινδρόμηση.</li><li>Διαβάζετε το <strong>Exp(B)</strong>, το odds ratio: πάνω από 1 ανεβάζει τα odds, κάτω από 1 τα κατεβάζει.</li><li>Αν το 95% CI του Exp(B) <strong>περιέχει το 1</strong>, δεν είναι σημαντικό.</li><li>Γράφετε το omnibus test, το Nagelkerke R² και κάθε odds ratio με το 95% CI του.</li></ul></div>
+
+<h2 id="data">Τι χρειάζεστε</h2>
+<p>Το IBM SPSS Statistics και το δωρεάν αρχείο εξάσκησης. Όλα τα μαθήματα χρησιμοποιούν το ίδιο αρχείο, ώστε να κάνετε τα ίδια κλικ και να βγάλετε ακριβώς τους δικούς μας αριθμούς. Έχει 240 φοιτητές σε τρία προγράμματα (A, B και C), με το άγχος (stress), την ανησυχία (anxiety), τον ύπνο, τη χρήση social media, τις απαντήσεις σε ερωτηματολόγιο και τους βαθμούς τους.</p>
+<p class="note">Τα δεδομένα είναι φτιαγμένα για διδασκαλία. Δεν είναι πραγματικοί φοιτητές.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Κατεβάστε το αρχείο εξάσκησης (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Το ίδιο αρχείο σε CSV</a>
+</div>
+<p>Ανοίξτε το στο SPSS με <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Τέσσερις λέξεις που χρειάζεστε πρώτα</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Λέξη</th><th>Τι σημαίνει στην πράξη</th><th>Παράδειγμα από την καθημερινότητα</th></tr></thead><tbody><tr><th>Δίτιμο αποτέλεσμα</th><td>Ένα αποτέλεσμα με δύο απαντήσεις.</td><td>Πέρασε ναι/όχι, έγκυος ναι/όχι, πέθανε ναι/όχι.</td></tr><tr><th>Odds</th><td>Πιθανότητα του «ναι» διά πιθανότητα του «όχι».</td><td>75% πιθανότητα να περάσει: odds 75/25 = 3.</td></tr><tr><th>Odds ratio, Exp(B)</th><td>Πόσες φορές αλλάζουν τα odds όταν ο παράγοντας ανεβαίνει κατά 1.</td><td>Exp(B) = 2: τα odds διπλασιάζονται. 0,5: υποδιπλασιάζονται. 1: καμία αλλαγή.</td></tr><tr><th>Nagelkerke R²</th><td>Ένα πρόχειρο «πόσο εξηγεί το μοντέλο» για τη λογιστική παλινδρόμηση.</td><td>.25 σημαίνει ότι το μοντέλο είναι αρκετά χρήσιμο.</td></tr></tbody></table></div>
+<h2 id="why">Πότε τη χρησιμοποιείτε</h2>
+<p>Η γραμμική παλινδρόμηση προβλέπει έναν αριθμό. <strong>Η λογιστική παλινδρόμηση προβλέπει ένα αποτέλεσμα ναι/όχι</strong>, για παράδειγμα αν ένας φοιτητής περνά την εξέταση στατιστικής, από πολλούς παράγοντες μαζί.</p>
+<div class="rule"><p>Exp(B) <strong>πάνω από 1</strong>: μεγαλύτερα odds για «ναι». <strong>Κάτω από 1</strong>: μικρότερα odds. Αν το 95% CI <strong>περιέχει το 1</strong>: όχι σημαντικό.</p></div>
+<h2 id="run">Βήμα 1. Τρέξτε τη λογιστική παλινδρόμηση</h2>
+<ol class="steps"><li>Πατήστε <strong>Analyze › Regression › Binary Logistic</strong>.</li><li>Μεταφέρετε το <em>Passed the statistics exam</em> στο <strong>Dependent</strong> (κωδικοί 0 = No, 1 = Yes).</li><li>Μεταφέρετε τα <em>Stress</em>, <em>Sleep</em> και <em>Regular exercise</em> στο <strong>Covariates</strong>.</li><li>Πατήστε <strong>Options</strong>: τσεκάρετε <strong>Hosmer-Lemeshow goodness-of-fit</strong> και <strong>CI for exp(B)</strong>. Continue και μετά OK.</li></ol>
+<p>Το SPSS τυπώνει «Block 0» (μοντέλο χωρίς παράγοντες) και «Block 1» (το μοντέλο σας). <strong>Προσπεράστε το Block 0</strong> και διαβάστε το Block 1.</p>
+<h2 id="read">Βήμα 2. Διαβάστε το αποτέλεσμα</h2>
+<figure class="sx"><a href="/assets/course/v2/l9-omnibus.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-omnibus.jpg" width="411" height="133" loading="lazy" alt="Omnibus test στο SPSS: chi-square 50,591, df 3, p < .001."></a><figcaption>Omnibus test: είναι το μοντέλο καλύτερο από κανένα μοντέλο;</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l9-model-summary.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-model-summary.jpg" width="760" height="110" loading="lazy" alt="Model summary της λογιστικής στο SPSS: Nagelkerke R square .255."></a><figcaption>Model Summary: Nagelkerke R Square.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l9-hosmer-lemeshow.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-hosmer-lemeshow.jpg" width="341" height="82" loading="lazy" alt="Τεστ Hosmer-Lemeshow στο SPSS: chi-square 2,197, df 8, p = .974."></a><figcaption>Hosmer και Lemeshow: ταιριάζει το μοντέλο; Εδώ ΘΕΛΕΤΕ Sig. πάνω από .05.</figcaption></figure>
+<ul>
+<li><strong>Omnibus:</strong> χ²(3) = 50,59, p &lt; .001. Το μοντέλο δουλεύει.</li>
+<li><strong>Nagelkerke R²:</strong> .255. Χρήσιμο μοντέλο.</li>
+<li><strong>Hosmer-Lemeshow:</strong> p = .974. Καλή προσαρμογή (σε αυτό το τεστ, <em>υψηλό</em> p είναι καλό).</li>
+</ul>
+<figure class="sx"><a href="/assets/course/v2/l9-classification.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-classification.jpg" width="729" height="196" loading="lazy" alt="Πίνακας ταξινόμησης του SPSS: 71,3% σωστά συνολικά."></a><figcaption>Πίνακας ταξινόμησης: πόσο συχνά μαντεύει σωστά το μοντέλο.</figcaption></figure>
+<p>Το μοντέλο μαντεύει σωστά για το <strong>71,3%</strong> των φοιτητών (έναντι 57,1% αν απλώς λέγατε «κόπηκε» για όλους).</p>
+<figure class="sx"><a href="/assets/course/v2/l9-variables-in-equation.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-variables-in-equation.jpg" width="760" height="188" loading="lazy" alt="Variables in the equation στο SPSS με odds ratio για άγχος, ύπνο και γυμναστική."></a><figcaption>Variables in the Equation: ο πιο σημαντικός πίνακας. Διαβάστε Sig., Exp(B) και το 95% CI του.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Άγχος</h3><p>Exp(B) = <strong>0,94</strong> [0,91, 0,97], p &lt; .001. Κάθε μονάδα άγχους παραπάνω μειώνει τα odds επιτυχίας περίπου 6%.</p></div><div><span class="n">2</span><h3>Ύπνος</h3><p>Exp(B) = <strong>1,69</strong> [1,27, 2,25], p &lt; .001. Κάθε ώρα ύπνου παραπάνω ανεβάζει τα odds κατά 69%.</p></div><div><span class="n">3</span><h3>Γυμναστική</h3><p>Exp(B) = <strong>2,22</strong> [1,25, 3,95], p = .007. Όσοι γυμνάζονται έχουν πάνω από διπλάσια odds να περάσουν.</p></div><div><span class="n">4</span><h3>Σταθερά (Constant)</h3><p>Αγνοήστε την. Είναι μόνο το σημείο εκκίνησης του μοντέλου.</p></div></div><p class="tip"><strong>Πώς κάνετε το Exp(B) πρόταση:</strong> (Exp(B) − 1) × 100 = % αλλαγή στα odds. 1,69 → +69%. 0,94 → −6%.</p><blockquote class="apa">Μια δυαδική λογιστική παλινδρόμηση έδειξε ότι το μοντέλο με άγχος, ύπνο και γυμναστική προέβλεπε την επιτυχία στην εξέταση στατιστικής, χ²(3) = 50,59, p &lt; .001, Nagelkerke R² = .26, και ταξινόμησε σωστά το 71,3% των φοιτητών. Το υψηλότερο άγχος συσχετίστηκε με μικρότερα odds επιτυχίας (OR = 0,94, 95% CI [0,91, 0,97], p &lt; .001), ενώ ο περισσότερος ύπνος (OR = 1,69, 95% CI [1,27, 2,25], p &lt; .001) και η τακτική γυμναστική (OR = 2,22, 95% CI [1,25, 3,95], p = .007) συσχετίστηκαν με μεγαλύτερα odds.</blockquote>
+<h2 id="syntax">Συντόμευση: αντιγραφή και επικόλληση</h2>
+<pre><code>LOGISTIC REGRESSION VARIABLES exam_pass
+  /METHOD=ENTER stress_pre sleep_hours exercise
+  /PRINT=GOODFIT CI(95)
+  /CRITERIA=PIN(0.05) POUT(0.10) ITERATE(20) CUT(0.5).</code></pre>
+<h2 id="mistakes">Τα 5 πιο συχνά λάθη</h2>
+<ol>
+<li><strong>Διαβάζετε το B αντί για το Exp(B).</strong> Το B είναι σε κλίμακα log-odds. Γράψτε το Exp(B), το odds ratio.</li>
+<li><strong>Πολύ λίγα γεγονότα.</strong> Πρακτικός κανόνας: τουλάχιστον 10 άτομα με το πιο σπάνιο αποτέλεσμα ανά παράγοντα. Εδώ: 103 επιτυχίες, 3 παράγοντες, εντάξει.</li>
+<li><strong>Κατηγορίες ως αριθμοί.</strong> Βάλτε τους κατηγορικούς παράγοντες στο <strong>Categorical</strong> ώστε το SPSS να φτιάξει ψευδομεταβλητές.</li>
+<li><strong>Λέτε το odds ratio κίνδυνο.</strong> «2,2 φορές τα odds», όχι «2,2 φορές πιο πιθανό».</li>
+<li><strong>Διαβάζετε το Block 0.</strong> Τα αποτελέσματά σας είναι στο Block 1.</li>
+</ol>
+<h2 id="exercises">Εξάσκηση: 2 ασκήσεις με λύσεις</h2>
+<div class="ex"><h3>Άσκηση 1. Ανησυχία και φύλο</h3><p>Προβλέψτε το <em>exam_pass</em> από την <em>anxiety</em> και το <em>sex</em> (βάλτε το φύλο στο Categorical, κατηγορία αναφοράς η πρώτη = Female).</p><details class="q"><summary>Δείτε τη λύση</summary><p>Omnibus χ²(2) = 3,44, <strong>p = .179</strong>: το μοντέλο δεν δουλεύει. Nagelkerke R² = .019. Ανησυχία OR = 0,95 [0,89, 1,02], p = .129. Άνδρες έναντι γυναικών OR = 1,33 [0,79, 2,24], p = .283. Κανένα δεν είναι σημαντικό.</p></details></div><div class="ex"><h3>Άσκηση 2. Μεταφράστε ένα odds ratio</h3><p>Ένα odds ratio είναι 0,60 με 95% CI 0,42 έως 0,85. Τι σημαίνει;</p><details class="q"><summary>Δείτε τη λύση</summary><p>Τα odds είναι 40% μικρότερα ((0,60 − 1) × 100 = −40%). Το CI δεν περιέχει το 1, άρα είναι σημαντικό.</p></details></div>
+<h2 id="maths">Για τους περίεργους: ο τύπος</h2>
+<details class="q math"><summary>Δείτε τον τύπο</summary>
+<p>Η λογιστική παλινδρόμηση μοντελοποιεί τον λογάριθμο των odds:</p>
+<div class="eq">\[ \ln\left(\frac{p}{1-p}\right) = b_0 + b_1 x_1 + b_2 x_2 + b_3 x_3 \qquad OR = e^{b} \]</div>
+<p>Για τον ύπνο: b = 0,525, άρα OR = e<sup>0,525</sup> = 1,69.</p>
+</details>
+<h2 id="faq">Συχνές ερωτήσεις</h2><details class="q"><summary>Ποιο R² γράφω;</summary><p>Το Nagelkerke R² είναι το πιο συνηθισμένο. Γράψτε ότι είναι pseudo-R² και μην το συγκρίνετε ευθέως με το R² της γραμμικής παλινδρόμησης.</p></details><details class="q"><summary>Τι γίνεται αν το Hosmer-Lemeshow βγει σημαντικό;</summary><p>Το μοντέλο ταιριάζει άσχημα. Ελέγξτε για παράγοντες που λείπουν, καμπύλες επιδράσεις ή ακραίες τιμές. Σε πολύ μεγάλα δείγματα βγαίνει συχνά σημαντικό ούτως ή άλλως.</p></details><details class="q"><summary>Μπορώ να προβλέψω τρεις ή περισσότερες κατηγορίες;</summary><p>Ναι, με πολυωνυμική (multinomial) ή διατακτική (ordinal) λογιστική παλινδρόμηση.</p></details><h2 id="refs">Βιβλιογραφία</h2><ul class="refs"><li>Hosmer, D. W., Lemeshow, S., &amp; Sturdivant, R. X. (2013). <em>Applied logistic regression</em> (3rd ed.). Wiley.</li><li>Sperandei, S. (2014). Understanding logistic regression analysis. <em>Biochemia Medica, 24</em>(1), 12–18. https://doi.org/10.11613/BM.2014.003</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/grammiki-palindromisi/">Μάθημα 8: Γραμμική παλινδρόμηση</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/analysi-epiviosis/">Μάθημα 10: Ανάλυση επιβίωσης</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Κολλήσατε στην ανάλυση;</h2>
-<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, να το τρέξετε σε SPSS ή R, να ελέγξετε το output και να το γράψετε σωστά. Η ανάλυση μένει δική σας. Δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Στατιστική ανάλυση</a></div>
+<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, μπορούμε να σας βοηθήσουμε με τη στατιστική ανάλυση στο SPSS, ελέγχουμε τα αποτελέσματα και πώς τα γράφετε σωστά. Η ανάλυση παραμένει δική σας. Λάβετε δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Βοήθεια στη στατιστική ανάλυση</a></div>
 </div>
 </div></section>
 

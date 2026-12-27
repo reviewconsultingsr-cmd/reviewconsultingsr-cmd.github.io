@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Πολλαπλή γραμμική παλινδρόμηση στο SPSS: βήμα βήμα</title>
-<meta name="description" content="Γραμμική παλινδρόμηση στο SPSS: R², συντελεστές B, διαστήματα εμπιστοσύνης, VIF, διαγράμματα καταλοίπων, ερμηνεία και APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<title>Πολλαπλή Γραμμική Παλινδρόμηση στο SPSS, Απλά Εξηγημένη</title>
+<meta name="description" content="Γραμμική παλινδρόμηση στο SPSS με απλά λόγια: R τετράγωνο, B και Beta, διαστήματα εμπιστοσύνης, VIF, έλεγχος υπολοίπων και γραφή σε APA, με δωρεάν αρχείο και ασκήσεις.">
 <link rel="canonical" href="https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/">
@@ -13,13 +13,13 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/linear-regression/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/">
-<meta property="og:title" content="Πολλαπλή γραμμική παλινδρόμηση στο SPSS: βήμα βήμα">
-<meta property="og:description" content="Γραμμική παλινδρόμηση στο SPSS: R², συντελεστές B, διαστήματα εμπιστοσύνης, VIF, διαγράμματα καταλοίπων, ερμηνεία και APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta property="og:title" content="Πολλαπλή Γραμμική Παλινδρόμηση στο SPSS, Απλά Εξηγημένη">
+<meta property="og:description" content="Γραμμική παλινδρόμηση στο SPSS με απλά λόγια: R τετράγωνο, B και Beta, διαστήματα εμπιστοσύνης, VIF, έλεγχος υπολοίπων και γραφή σε APA, με δωρεάν αρχείο και ασκήσεις.">
 <meta property="og:locale" content="el_GR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/#lesson", "name": "Μάθημα 6: γραμμική παλινδρόμηση", "description": "Γραμμική παλινδρόμηση στο SPSS: R², συντελεστές B, διαστήματα εμπιστοσύνης, VIF, διαγράμματα καταλοίπων, ερμηνεία και APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ο συντελεστής για τις ώρες μελέτης είναι b = 2.5. Τι σημαίνει;", "acceptedAnswer": {"@type": "Answer", "text": "Για κάθε επιπλέον ώρα μελέτης το σκορ αυξάνεται κατά 2.5 μονάδες κατά μέσο όρο, με τις άλλες μεταβλητές σταθερές."}}, {"@type": "Question", "name": "Μια μεταβλητή έχει VIF = 12. Ποιο είναι το πρόβλημα;", "acceptedAnswer": {"@type": "Answer", "text": "Έντονη πολυσυγγραμμικότητα: επικαλύπτεται πολύ με άλλες μεταβλητές και ο συντελεστής της γίνεται ασταθής."}}, {"@type": "Question", "name": "Το διάγραμμα καταλοίπων ανοίγει σαν χωνί. Ποια προϋπόθεση παραβιάζεται;", "acceptedAnswer": {"@type": "Answer", "text": "Η ομοσκεδαστικότητα (σταθερή διακύμανση των καταλοίπων)."}}, {"@type": "Question", "name": "B ή Beta;", "acceptedAnswer": {"@type": "Answer", "text": "Το B είναι στις αρχικές μονάδες (μονάδες ανά ώρα). Το Beta είναι τυποποιημένο και βοηθά να συγκρίνουμε μεταβλητές με διαφορετικές κλίμακες."}}, {"@type": "Question", "name": "Πόσους συμμετέχοντες χρειάζομαι;", "acceptedAnswer": {"@type": "Answer", "text": "Ένας χονδρικός κανόνας είναι 10 έως 20 ανά ανεξάρτητη μεταβλητή· καλύτερα ανάλυση ισχύος."}}, {"@type": "Question", "name": "Μπορώ να βάλω κατηγορική μεταβλητή;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, ως dummy (0 ή 1) έναντι κατηγορίας αναφοράς."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 6: γραμμική παλινδρόμηση", "item": "https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/#lesson", "name": "Μάθημα 8: Γραμμική παλινδρόμηση", "description": "Γραμμική παλινδρόμηση στο SPSS με απλά λόγια: R τετράγωνο, B και Beta, διαστήματα εμπιστοσύνης, VIF, έλεγχος υπολοίπων και γραφή σε APA, με δωρεάν αρχείο και ασκήσεις.", "inLanguage": "el", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/el/mathima-statistikis/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "R² ή adjusted R²;", "acceptedAnswer": {"@type": "Answer", "text": "Το adjusted R² (εδώ .233) διορθώνει για τον αριθμό των παραγόντων. Γράψτε το R², και το adjusted R² αν συγκρίνετε μοντέλα."}}, {"@type": "Question", "name": "Τι γίνεται με τη stepwise παλινδρόμηση;", "acceptedAnswer": {"@type": "Answer", "text": "Αποφύγετέ τη για έλεγχο θεωρίας: εκμεταλλεύεται την τύχη. Διαλέξτε τους παράγοντες από τη θεωρία και βάλτε τους όλους μαζί."}}, {"@type": "Question", "name": "Πώς προσθέτω μια ομάδα με τρεις κατηγορίες;", "acceptedAnswer": {"@type": "Answer", "text": "Φτιάξτε δύο ψευδομεταβλητές (για παράδειγμα B έναντι A, C έναντι A) με Transform › Create Dummy Variables και βάλτε και τις δύο."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://reviewconsulting.eu/?lang=el"}, {"@type": "ListItem", "position": 2, "name": "Δωρεάν μάθημα στατιστικής", "item": "https://reviewconsulting.eu/el/mathima-statistikis/"}, {"@type": "ListItem", "position": 3, "name": "Μάθημα 8: Γραμμική παλινδρόμηση", "item": "https://reviewconsulting.eu/el/mathima-statistikis/grammiki-palindromisi/"}]}]}</script>
 <style>/* Review Consulting v3 */
 :root{--ink:#0E2038;--ink2:#2B3D55;--slate:#4E5D71;--mist:#F1F4F7;--rule:#D6DDE6;--teal:#1C7A70;--teal-l:#40C4B4;--white:#fff;
 --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -292,6 +292,17 @@ pre{border-radius:6px!important}
 .nlpop input[type=email]{padding:12px 14px;border:1px solid #BFC9D5;border-radius:4px;font:inherit}
 .nlpop .btn{width:100%;text-align:center}
 @media(max-width:760px){.wrap{padding:0 20px}.hero{padding:44px 0 40px}.grid2,.vid{grid-template-columns:1fr}.vid iframe{width:100%;max-width:300px}.box{padding:30px 24px}}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,10 +569,11 @@ pre{border-radius:6px!important}
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-el.jpg">
 <meta property="og:site_name" content="Review Consulting">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Πολλαπλή γραμμική παλινδρόμηση στο SPSS: βήμα βήμα">
-<meta name="twitter:description" content="Γραμμική παλινδρόμηση στο SPSS: R², συντελεστές B, διαστήματα εμπιστοσύνης, VIF, διαγράμματα καταλοίπων, ερμηνεία και APA. Πραγματικά αποτελέσματα, δωρεάν βίντεο.">
+<meta name="twitter:title" content="Πολλαπλή Γραμμική Παλινδρόμηση στο SPSS, Απλά Εξηγημένη">
+<meta name="twitter:description" content="Γραμμική παλινδρόμηση στο SPSS με απλά λόγια: R τετράγωνο, B και Beta, διαστήματα εμπιστοσύνης, VIF, έλεγχος υπολοίπων και γραφή σε APA, με δωρεάν αρχείο και ασκήσεις.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/el/mathima-statistikis/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Μαθήματα Στατιστικής</span></a><a href="/portal/?lang=el"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Portal</span></a></div></div>
@@ -569,52 +581,79 @@ pre{border-radius:6px!important}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 6: γραμμική παλινδρόμηση</div>
-<h1>Μάθημα 6: γραμμική παλινδρόμηση</h1>
-<p>Η γραμμική παλινδρόμηση προβλέπει μια συνεχή μεταβλητή από μία ή περισσότερες ανεξάρτητες και δείχνει πόσο αλλάζει το αποτέλεσμα με κάθε μία. Εδώ βλέπουμε το μοντέλο, τις προϋποθέσεις και πώς διαβάζουμε το output του SPSS.</p>
-<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 6 από 9</div>
+<div class="crumbs"><a href="/?lang=el">Αρχική</a> › <a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> › Μάθημα 8: Γραμμική παλινδρόμηση</div>
+<h1>Μάθημα 8: Προβλέψτε έναν αριθμό από πολλά πράγματα (γραμμική παλινδρόμηση)</h1>
+<p>Τι μετράει περισσότερο για τους βαθμούς, το άγχος ή ο ύπνος; Όταν θέλετε να εξηγήσετε έναν αριθμό με πολλούς προβλεπτικούς παράγοντες μαζί, χρησιμοποιείτε γραμμική παλινδρόμηση. Αυτό το μάθημα τη δείχνει στο SPSS, με απλά λόγια.</p>
+<div class="meta">Δωρεάν μάθημα στατιστικής · Μάθημα 8 από 13 · Περίπου 35 λεπτά · Λογισμικό: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>Τα βασικά σημεία</h2>
-<ol><li><strong>Το μοντέλο.</strong> Εξαρτημένη = σταθερά + b1 × ανεξάρτητη 1 + b2 × ανεξάρτητη 2 + σφάλμα. Κάθε b είναι η μεταβολή της εξαρτημένης για μία μονάδα της ανεξάρτητης, με τις υπόλοιπες σταθερές.</li><li><strong>Προσαρμογή.</strong> Το R² είναι το ποσοστό διακύμανσης που εξηγείται. Με πολλές ανεξάρτητες αναφέρουμε το adjusted R².</li><li><strong>Προϋποθέσεις.</strong> Γραμμικότητα, ανεξάρτητες παρατηρήσεις, σταθερή διακύμανση καταλοίπων (ομοσκεδαστικότητα) και περίπου κανονικά κατάλοιπα.</li><li><strong>Πολυσυγγραμμικότητα και ακραίες τιμές.</strong> Ελέγχουμε το VIF (πάνω από περίπου 5 έως 10 είναι προειδοποίηση) και τις περιπτώσεις με μεγάλη επιρροή (Cook's distance).</li><li><strong>Κατηγορικές ανεξάρτητες.</strong> Τις βάζουμε ως dummy (0 ή 1) έναντι κατηγορίας αναφοράς. Αναφέρουμε b, 95% ΔΕ και p για κάθε μεταβλητή.</li></ol>
-<h2>Λυμένο παράδειγμα στο SPSS</h2>
-<p>Πρόβλεψη του βαθμού 90 φοιτητών από τις ώρες μελέτης την εβδομάδα, το στρες και τις ώρες ύπνου.</p>
-<p class="note">Πραγματικά παράθυρα και output του IBM SPSS Statistics. Τα δεδομένα είναι ενδεικτικά, για εκπαιδευτικούς σκοπούς.</p>
-<figure class="sx"><img src="/assets/course/l6-linear-regression-dialog.jpg" width="964" height="706" loading="lazy" alt="Analyze › Regression › Linear: ο βαθμός στο Dependent, τρεις ανεξάρτητες στο Independents, μέθοδος Enter."><figcaption>Analyze › Regression › Linear: ο βαθμός στο Dependent, τρεις ανεξάρτητες στο Independents, μέθοδος Enter.</figcaption></figure><figure class="sx"><img src="/assets/course/l6-coefficients.jpg" width="1100" height="612" loading="lazy" alt="Coefficients: B, 95% ΔΕ, p και VIF για κάθε μεταβλητή."><figcaption>Coefficients: B, 95% ΔΕ, p και VIF για κάθε μεταβλητή.</figcaption></figure><figure class="sx"><img src="/assets/course/l6-residual-plot.jpg" width="1100" height="636" loading="lazy" alt="Κατάλοιπα έναντι προβλεπόμενων τιμών: σύννεφο χωρίς χωνί ή καμπύλη."><figcaption>Κατάλοιπα έναντι προβλεπόμενων τιμών: σύννεφο χωρίς χωνί ή καμπύλη.</figcaption></figure>
-<h3>Πώς διαβάζουμε το output</h3>
-<ul><li><strong>Model Summary:</strong> R² = .63, adjusted R² = .61.</li><li><strong>ANOVA:</strong> F(3, 86) = 48.12, p &lt; .001.</li><li><strong>Ώρες μελέτης:</strong> B = 2.20, 95% ΔΕ [1.82, 2.58], p &lt; .001: κάθε επιπλέον ώρα συνδέεται με 2.2 μονάδες περισσότερες, με σταθερά το στρες και τον ύπνο.</li><li><strong>Στρες:</strong> B = -0.22, 95% ΔΕ [-0.37, -0.06], p = .007. <strong>Ύπνος:</strong> B = 1.65, p = .099, όχι σημαντικό.</li><li><strong>Έλεγχοι:</strong> VIF περίπου 1.0 (καμία πολυσυγγραμμικότητα)· ιστόγραμμα καταλοίπων περίπου κανονικό· κανένα χωνί στο διάγραμμα καταλοίπων.</li></ul>
-<h3>Πώς το γράφουμε σε APA</h3>
-<blockquote class="apa">Η πολλαπλή γραμμική παλινδρόμηση εξήγησε το 61% της διακύμανσης του βαθμού, F(3, 86) = 48.12, p &lt; .001, adjusted R² = .61. Οι ώρες μελέτης (B = 2.20, 95% ΔΕ [1.82, 2.58], p &lt; .001) και το στρες (B = -0.22, 95% ΔΕ [-0.37, -0.06], p = .007) προέβλεψαν τον βαθμό· ο ύπνος όχι (p = .099).</blockquote>
-<h3>Συχνά λάθη</h3>
-<ul><li>Συγχέουμε το τυποποιημένο Beta με το B.</li><li>Παραλείπουμε τα διαγράμματα καταλοίπων.</li><li>Πολλές ανεξάρτητες μεταβλητές για μικρό δείγμα.</li></ul>
-<h2>Τι διαβάζουμε στο output του SPSS</h2>
-<div class="tw"><table class="tt"><thead><tr><th>Πίνακας</th><th>Κοιτάμε</th><th>Σημασία</th></tr></thead><tbody><tr><th>Model Summary</th><td>R², adjusted R²</td><td>Πόση διακύμανση εξηγεί το μοντέλο</td></tr><tr><th>ANOVA</th><td>F, Sig.</td><td>Αν το μοντέλο συνολικά προβλέπει</td></tr><tr><th>Coefficients</th><td>B, 95% CI, Sig.</td><td>Η επίδραση κάθε ανεξάρτητης</td></tr><tr><th>Coefficients</th><td>VIF</td><td>Έλεγχος πολυσυγγραμμικότητας</td></tr></tbody></table></div>
-<h2>Στο SPSS</h2>
-<ol><li>Analyze › Regression › <strong>Linear</strong>.</li><li>Βάζουμε την εξαρτημένη στο <strong>Dependent</strong> και τις ανεξάρτητες στο <strong>Independent(s)</strong>.</li><li><strong>Statistics</strong>: τσεκάρουμε Estimates, Confidence intervals, Model fit και Collinearity diagnostics.</li><li><strong>Plots</strong>: *ZRESID στον Y και *ZPRED στον X, και τσεκάρουμε Histogram και Normal probability plot.</li><li><strong>Save</strong>: τσεκάρουμε Cook's distance. Πατάμε OK και ελέγχουμε τα διαγράμματα πριν διαβάσουμε τους συντελεστές.</li></ol>
-<h2>Το ίδιο σε R</h2>
-<pre><code>m &lt;- lm(score ~ age + hours + group, data = df)
-summary(m)          # b, p, R², adjusted R²
-confint(m)          # 95% CI for each b
-par(mfrow = c(2, 2)); plot(m)   # residual diagnostics
 
-# install.packages(&quot;car&quot;)
-car::vif(m)         # multicollinearity</code></pre>
-<h2>Μικρό quiz</h2>
-<details class="q"><summary>Ο συντελεστής για τις ώρες μελέτης είναι b = 2.5. Τι σημαίνει;</summary><p><strong>Δείτε την απάντηση:</strong> Για κάθε επιπλέον ώρα μελέτης το σκορ αυξάνεται κατά 2.5 μονάδες κατά μέσο όρο, με τις άλλες μεταβλητές σταθερές.</p></details>
-<details class="q"><summary>Μια μεταβλητή έχει VIF = 12. Ποιο είναι το πρόβλημα;</summary><p><strong>Δείτε την απάντηση:</strong> Έντονη πολυσυγγραμμικότητα: επικαλύπτεται πολύ με άλλες μεταβλητές και ο συντελεστής της γίνεται ασταθής.</p></details>
-<details class="q"><summary>Το διάγραμμα καταλοίπων ανοίγει σαν χωνί. Ποια προϋπόθεση παραβιάζεται;</summary><p><strong>Δείτε την απάντηση:</strong> Η ομοσκεδαστικότητα (σταθερή διακύμανση των καταλοίπων).</p></details>
-<h2>Συχνές ερωτήσεις</h2>
-<details class="q"><summary>B ή Beta;</summary><p>Το B είναι στις αρχικές μονάδες (μονάδες ανά ώρα). Το Beta είναι τυποποιημένο και βοηθά να συγκρίνουμε μεταβλητές με διαφορετικές κλίμακες.</p></details>
-<details class="q"><summary>Πόσους συμμετέχοντες χρειάζομαι;</summary><p>Ένας χονδρικός κανόνας είναι 10 έως 20 ανά ανεξάρτητη μεταβλητή· καλύτερα ανάλυση ισχύος.</p></details>
-<details class="q"><summary>Μπορώ να βάλω κατηγορική μεταβλητή;</summary><p>Ναι, ως dummy (0 ή 1) έναντι κατηγορίας αναφοράς.</p></details>
-<h2>Εξάσκηση</h2>
-<p>Σχεδιάστε το πλήθος των συμμετεχόντων με τον δωρεάν <a href="/tools/sample-size-calculator/">υπολογιστή μεγέθους δείγματος</a> και δείτε πώς γράφονται στον οδηγό <a href="/el/odigos/apotelesmata-diplomatikis/">αποτελέσματα διπλωματικής</a>.</p>
-<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/sysxetisi-pearson-spearman/">Μάθημα 5: Συσχέτιση: Pearson και Spearman</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/logistiki-palindromisi/">Μάθημα 7: Λογιστική παλινδρόμηση</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
+<div class="lo"><h2>Όλο το μάθημα σε 30 δευτερόλεπτα</h2><ul><li>Το αποτέλεσμα είναι <strong>αριθμός</strong> και έχετε <strong>πολλούς προβλεπτικούς παράγοντες</strong>: γραμμική παλινδρόμηση.</li><li><strong>R²</strong>: πόσο εξηγεί το μοντέλο. <strong>B</strong>: τι κάνει κάθε παράγοντας, κρατώντας τους άλλους σταθερούς.</li><li>Συγκρίνετε τη σημασία με το <strong>Beta</strong>, ελέγχετε τη συγγραμμικότητα με το <strong>VIF</strong>.</li><li>Ελέγχετε τα <strong>υπόλοιπα</strong>, όχι τις αρχικές μεταβλητές.</li></ul></div>
+
+<h2 id="data">Τι χρειάζεστε</h2>
+<p>Το IBM SPSS Statistics και το δωρεάν αρχείο εξάσκησης. Όλα τα μαθήματα χρησιμοποιούν το ίδιο αρχείο, ώστε να κάνετε τα ίδια κλικ και να βγάλετε ακριβώς τους δικούς μας αριθμούς. Έχει 240 φοιτητές σε τρία προγράμματα (A, B και C), με το άγχος (stress), την ανησυχία (anxiety), τον ύπνο, τη χρήση social media, τις απαντήσεις σε ερωτηματολόγιο και τους βαθμούς τους.</p>
+<p class="note">Τα δεδομένα είναι φτιαγμένα για διδασκαλία. Δεν είναι πραγματικοί φοιτητές.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>Κατεβάστε το αρχείο εξάσκησης (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>Το ίδιο αρχείο σε CSV</a>
+</div>
+<p>Ανοίξτε το στο SPSS με <strong>File › Open › Data</strong>.</p>
+<h2 id="words">Πέντε λέξεις που χρειάζεστε πρώτα</h2>
+<div class="tw"><table class="tt"><thead><tr><th>Λέξη</th><th>Τι σημαίνει στην πράξη</th><th>Παράδειγμα από την καθημερινότητα</th></tr></thead><tbody><tr><th>Αποτέλεσμα</th><td>Ο αριθμός που θέλετε να εξηγήσετε ή να προβλέψετε (λέγεται και εξαρτημένη μεταβλητή).</td><td>Μέσος όρος βαθμολογίας.</td></tr><tr><th>Προβλεπτικοί παράγοντες</th><td>Αυτά που χρησιμοποιείτε για να το εξηγήσετε (ανεξάρτητες μεταβλητές).</td><td>Άγχος, ύπνος, γυμναστική.</td></tr><tr><th>B (συντελεστής)</th><td>Πόσο αλλάζει το αποτέλεσμα όταν ο παράγοντας ανεβαίνει κατά 1, με τους άλλους ίδιους.</td><td>B = 0,23 για τον ύπνο: μία ώρα ύπνου παραπάνω, 0,23 υψηλότερος βαθμός.</td></tr><tr><th>R²</th><td>Το ποσοστό των διαφορών στο αποτέλεσμα που εξηγεί το μοντέλο.</td><td>R² = .24: το μοντέλο εξηγεί το 24%.</td></tr><tr><th>Υπόλοιπο (residual)</th><td>Το λάθος του μοντέλου για κάθε άτομο: πραγματική τιμή μείον προβλεπόμενη.</td><td>Πρόβλεψη 7,0, πραγματικό 7,5: υπόλοιπο +0,5.</td></tr></tbody></table></div>
+<h2 id="why">Γιατί παλινδρόμηση;</h2>
+<p>Η συσχέτιση κοιτάζει δύο μεταβλητές τη φορά. Η παλινδρόμηση κοιτάζει <strong>πολλούς παράγοντες μαζί</strong> και σας λέει την επίδραση του καθενός <strong>κρατώντας τους άλλους σταθερούς</strong>. Παράδειγμα: μετράει ακόμα ο ύπνος για τους βαθμούς όταν λάβουμε υπόψη το άγχος και τη γυμναστική;</p>
+<div class="rule"><p><strong>Χρησιμοποιήστε γραμμική παλινδρόμηση όταν το αποτέλεσμα είναι αριθμός</strong> (βαθμολογία, βάρος, μέσος όρος). Αν το αποτέλεσμα είναι ναι/όχι, χρησιμοποιήστε λογιστική παλινδρόμηση (Μάθημα 9).</p></div>
+<h2 id="run">Βήμα 1. Τρέξτε την παλινδρόμηση</h2>
+<ol class="steps"><li>Πατήστε <strong>Analyze › Regression › Linear</strong>.</li><li>Μεταφέρετε το <em>Grade point average</em> στο <strong>Dependent</strong>.</li><li>Μεταφέρετε τα <em>Stress score, start of semester</em>, <em>Sleep per night</em> και <em>Regular exercise</em> στο <strong>Independent(s)</strong>. Κρατήστε Method: Enter.</li><li>Πατήστε <strong>Statistics</strong>: τσεκάρετε Estimates, <strong>Confidence intervals</strong>, Model fit και <strong>Collinearity diagnostics</strong>. Continue.</li><li>Πατήστε <strong>Plots</strong>: βάλτε το *ZRESID στο Y και το *ZPRED στο X, και τσεκάρετε <strong>Histogram</strong>. Continue και μετά OK.</li></ol>
+<h2 id="read">Βήμα 2. Διαβάστε το αποτέλεσμα σε τρεις πίνακες</h2>
+<h3>Πίνακας 1: Model Summary (πόσο καλό είναι το μοντέλο;)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-model-summary.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-model-summary.jpg" width="760" height="132" loading="lazy" alt="Model summary του SPSS: R = .492, R square .242, adjusted .233."></a><figcaption>Model Summary: R Square.</figcaption></figure>
+<p>R² = <strong>.242</strong>. Άγχος, ύπνος και γυμναστική μαζί εξηγούν περίπου το <strong>24%</strong> των διαφορών στους βαθμούς. Το υπόλοιπο 76% εξαρτάται από πράγματα που δεν μετρήσαμε (ταλέντο, χρόνος διαβάσματος, τύχη).</p>
+<h3>Πίνακας 2: ANOVA (είναι το μοντέλο καλύτερο από το τίποτα;)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-anova.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-anova.jpg" width="760" height="181" loading="lazy" alt="ANOVA της παλινδρόμησης στο SPSS: F = 25,135, p < .001."></a><figcaption>ANOVA: προβλέπει το μοντέλο καλύτερα από τον απλό μέσο όρο;</figcaption></figure>
+<p>F(3, 236) = 25,14, p &lt; .001. Ναι, το μοντέλο δουλεύει.</p>
+<h3>Πίνακας 3: Coefficients (τι κάνει κάθε παράγοντας;)</h3>
+<figure class="sx"><a href="/assets/course/v2/l8-coefficients.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-coefficients.jpg" width="760" height="156" loading="lazy" alt="Πίνακας coefficients του SPSS: άγχος, ύπνος και γυμναστική προβλέπουν τη βαθμολογία."></a><figcaption>Coefficients: ο πιο σημαντικός πίνακας. Διαβάστε B, Sig., το 95% CI και το VIF.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>Άγχος</h3><p>B = <strong>−0,043</strong>, p &lt; .001. Κάθε μονάδα άγχους παραπάνω, 0,043 χαμηλότερος βαθμός. 10 μονάδες: περίπου 0,43 χαμηλότερος.</p></div><div><span class="n">2</span><h3>Ύπνος</h3><p>B = <strong>0,229</strong>, p &lt; .001. Κάθε ώρα ύπνου παραπάνω, 0,23 υψηλότερος βαθμός.</p></div><div><span class="n">3</span><h3>Γυμναστική</h3><p>B = 0,195, p = <strong>.143</strong>. Όχι σημαντική όταν άγχος και ύπνος είναι στο μοντέλο.</p></div><div><span class="n">4</span><h3>Ποιος μετράει περισσότερο;</h3><p>Κοιτάξτε το <strong>Beta</strong> (τυποποιημένο): άγχος −.350, ύπνος .226, γυμναστική .086. Το άγχος μετράει περισσότερο.</p></div></div><p class="tip"><strong>Ενδιαφέρον:</strong> στην άσκηση του Μαθήματος 3, όσοι γυμνάζονταν είχαν υψηλότερους βαθμούς. Εδώ η γυμναστική δεν είναι πια σημαντική. Γιατί; Όσοι γυμνάζονται κοιμούνται και περισσότερο και έχουν λιγότερο άγχος, και όταν αυτά μετρηθούν, η γυμναστική από μόνη της προσθέτει λίγα. Ακριβώς γι' αυτό υπάρχει η παλινδρόμηση.</p>
+<h2 id="checks">Βήμα 3. Ελέγξτε τις προϋποθέσεις (5 λεπτά)</h2>
+<figure class="sx"><a href="/assets/course/v2/l8-residual-histogram.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-residual-histogram.jpg" width="760" height="506" loading="lazy" alt="Ιστόγραμμα των τυποποιημένων υπολοίπων στο SPSS, σε σχήμα καμπάνας."></a><figcaption>Ιστόγραμμα των υπολοίπων: πρέπει να μοιάζει με καμπάνα. Μοιάζει.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l8-residual-scatter.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l8-residual-scatter.jpg" width="760" height="459" loading="lazy" alt="Διάγραμμα των τυποποιημένων υπολοίπων με τις προβλεπόμενες τιμές στο SPSS, άμορφο σύννεφο."></a><figcaption>Υπόλοιπα με προβλεπόμενες τιμές: πρέπει να είναι άμορφο σύννεφο, χωρίς χωνί ή καμπύλη. Είναι.</figcaption></figure>
+<ul>
+<li><strong>Υπόλοιπα σε σχήμα καμπάνας:</strong> ναι (ιστόγραμμα).</li>
+<li><strong>Ίδιο άπλωμα παντού:</strong> ναι, χωρίς σχήμα χωνιού στο διάγραμμα.</li>
+<li><strong>Οι παράγοντες δεν μοιάζουν πολύ μεταξύ τους (συγγραμμικότητα):</strong> VIF 1,07 έως 1,16, πολύ κάτω από το όριο προειδοποίησης 5 (κάποιοι χρησιμοποιούν 10).</li>
+<li><strong>Χωρίς ακραία υπόλοιπα:</strong> τυποποιημένα υπόλοιπα από −2,46 έως 2,95, κανένα πέρα από ±3.</li>
+</ul>
+<blockquote class="apa">Μια πολλαπλή γραμμική παλινδρόμηση έδειξε ότι το άγχος, ο ύπνος και η γυμναστική μαζί εξηγούσαν το 24% της διακύμανσης του μέσου όρου βαθμολογίας, F(3, 236) = 25,14, p &lt; .001, R² = .24. Το υψηλότερο άγχος συσχετίστηκε με χαμηλότερους βαθμούς (B = −0,043, 95% CI [−0,057, −0,029], β = −.35, p &lt; .001) και ο περισσότερος ύπνος με υψηλότερους βαθμούς (B = 0,229, 95% CI [0,107, 0,351], β = .23, p &lt; .001), ενώ η τακτική γυμναστική δεν ήταν σημαντικός προβλεπτικός παράγοντας (B = 0,195, 95% CI [−0,067, 0,457], p = .143).</blockquote>
+<h2 id="syntax">Συντόμευση: αντιγραφή και επικόλληση</h2>
+<pre><code>REGRESSION
+  /STATISTICS COEFF OUTS CI(95) R ANOVA COLLIN TOL
+  /DEPENDENT gpa
+  /METHOD=ENTER stress_pre sleep_hours exercise
+  /SCATTERPLOT=(*ZRESID ,*ZPRED)
+  /RESIDUALS HISTOGRAM(ZRESID) NORMPROB(ZRESID).</code></pre>
+<h2 id="mistakes">Τα 5 πιο συχνά λάθη</h2>
+<ol>
+<li><strong>Ελέγχετε την κανονικότητα των αρχικών μεταβλητών.</strong> Ελέγξτε τα υπόλοιπα.</li>
+<li><strong>Πάρα πολλοί παράγοντες για το δείγμα.</strong> Πρακτικός κανόνας: τουλάχιστον 10 έως 20 άτομα ανά παράγοντα.</li>
+<li><strong>Κατηγορίες με πάνω από δύο ομάδες ως αριθμοί.</strong> Πρόγραμμα 1, 2, 3 δεν είναι αριθμός: φτιάξτε ψευδομεταβλητές (dummy).</li>
+<li><strong>Συγκρίνετε τιμές B με διαφορετικές μονάδες.</strong> Χρησιμοποιήστε το Beta για να συγκρίνετε τη σημασία.</li>
+<li><strong>«Ο ύπνος προκαλεί καλύτερους βαθμούς».</strong> Γράψτε «συσχετίστηκε με». Η παλινδρόμηση σε δεδομένα ερωτηματολογίου δεν αποδεικνύει αιτία.</li>
+</ol>
+<h2 id="exercises">Εξάσκηση: 2 ασκήσεις με λύσεις</h2>
+<div class="ex"><h3>Άσκηση 1. Τι προβλέπει την ανησυχία;</h3><p>Τρέξτε γραμμική παλινδρόμηση με αποτέλεσμα το <em>anxiety</em> και παράγοντες τα <em>stress_pre</em> και <em>sleep_hours</em>.</p><details class="q"><summary>Δείτε τη λύση</summary><p>R² = .227, F(2, 237) = 34,71, p &lt; .001. Άγχος: B = 0,206, 95% CI [0,157, 0,255], β = .49, p &lt; .001. Ύπνος: B = 0,252, p = .224, όχι σημαντικός. VIF 1,10, εντάξει.</p><blockquote class="apa">Το άγχος και ο ύπνος εξηγούσαν το 23% της διακύμανσης της ανησυχίας, F(2, 237) = 34,71, p &lt; .001, R² = .23. Το υψηλότερο άγχος προέβλεπε υψηλότερη ανησυχία (B = 0,21, 95% CI [0,16, 0,26], β = .49, p &lt; .001), ενώ ο ύπνος όχι (B = 0,25, p = .224).</blockquote></details></div><div class="ex"><h3>Άσκηση 2. Προβλέψτε έναν φοιτητή</h3><p>Με το μοντέλο της βαθμολογίας, προβλέψτε τον μέσο όρο ενός φοιτητή με άγχος 50, 7 ώρες ύπνο, που γυμνάζεται (exercise = 1).</p><details class="q"><summary>Δείτε τη λύση</summary><p>Βαθμός = 7,309 − 0,043 × 50 + 0,229 × 7 + 0,195 × 1 = 7,309 − 2,15 + 1,603 + 0,195 = <strong>περίπου 6,96</strong>.</p></details></div>
+<h2 id="maths">Για τους περίεργους: ο τύπος</h2>
+<details class="q math"><summary>Δείτε τον τύπο</summary>
+<div class="eq">\[ \hat{y} = b_0 + b_1 x_1 + b_2 x_2 + b_3 x_3 \]</div>
+<p>Εδώ: \(\widehat{GPA} = 7.309 - 0.043 \times \text{stress} + 0.229 \times \text{sleep} + 0.195 \times \text{exercise}\). Το SPSS διαλέγει τις τιμές b που κάνουν τα τετράγωνα των υπολοίπων όσο πιο μικρά γίνεται (μέθοδος ελαχίστων τετραγώνων).</p>
+<div class="eq">\[ R^2 = \frac{SS_{regression}}{SS_{total}} = \frac{74.56}{307.92} = 0.242 \]</div>
+</details>
+<h2 id="faq">Συχνές ερωτήσεις</h2><details class="q"><summary>R² ή adjusted R²;</summary><p>Το adjusted R² (εδώ .233) διορθώνει για τον αριθμό των παραγόντων. Γράψτε το R², και το adjusted R² αν συγκρίνετε μοντέλα.</p></details><details class="q"><summary>Τι γίνεται με τη stepwise παλινδρόμηση;</summary><p>Αποφύγετέ τη για έλεγχο θεωρίας: εκμεταλλεύεται την τύχη. Διαλέξτε τους παράγοντες από τη θεωρία και βάλτε τους όλους μαζί.</p></details><details class="q"><summary>Πώς προσθέτω μια ομάδα με τρεις κατηγορίες;</summary><p>Φτιάξτε δύο ψευδομεταβλητές (για παράδειγμα B έναντι A, C έναντι A) με Transform › Create Dummy Variables και βάλτε και τις δύο.</p></details><h2 id="refs">Βιβλιογραφία</h2><ul class="refs"><li>Schneider, A., Hommel, G., &amp; Blettner, M. (2010). Linear regression analysis: Part 14 of a series on evaluation of scientific publications. <em>Deutsches Ärzteblatt International, 107</em>(44), 776–782. https://doi.org/10.3238/arztebl.2010.0776</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>Προηγούμενο μάθημα:</strong> <a href="/el/mathima-statistikis/sysxetisi-pearson-spearman/">Μάθημα 7: Συσχέτιση</a></p><p><strong>Επόμενο μάθημα:</strong> <a href="/el/mathima-statistikis/logistiki-palindromisi/">Μάθημα 9: Λογιστική παλινδρόμηση</a></p><p><a href="/el/mathima-statistikis/">Δωρεάν μάθημα στατιστικής</a> · <a href="/el/odigos/poio-statistiko-test-spss/">Ποιο στατιστικό τεστ να χρησιμοποιήσω;</a> · <a href="/el/odigos/anafora-statistikon-apa/">Πρότυπα APA για κάθε τεστ</a></p>
 <div class="box" style="margin-top:44px">
 <h2>Κολλήσατε στην ανάλυση;</h2>
-<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, να το τρέξετε σε SPSS ή R, να ελέγξετε το output και να το γράψετε σωστά. Η ανάλυση μένει δική σας. Δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Στατιστική ανάλυση</a></div>
+<p>Δίνουμε μόνο μεθοδολογική υποστήριξη: σας βοηθάμε να επιλέξετε το σωστό τεστ, μπορούμε να σας βοηθήσουμε με τη στατιστική ανάλυση στο SPSS, ελέγχουμε τα αποτελέσματα και πώς τα γράφετε σωστά. Η ανάλυση παραμένει δική σας. Λάβετε δωρεάν, εμπιστευτική αξιολόγηση μέσα σε 48 ώρες.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">Κλείστε δωρεάν κλήση 30 λεπτών</a><a class="btn ghost" href="/?lang=el#contact">Ζητήστε δωρεάν αξιολόγηση</a><a class="btn ghost" href="/el/statistiki-analysi/">Βοήθεια στη στατιστική ανάλυση</a></div>
 </div>
 </div></section>
 

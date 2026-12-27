@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الانحدار اللوجستي الثنائي في SPSS: شرح نسبة الأرجحية</title>
-<meta name="description" content="الانحدار اللوجستي في SPSS: اختبار Omnibus، R² لناغلكيرك، هوسمر-ليمشو، Exp(B) مع فترة ثقة 95% وكتابة APA. مخرجات حقيقية، فيديو مجاني.">
+<title>الانحدار اللوجستي الثنائي في SPSS بشرح مبسّط</title>
+<meta name="description" content="الانحدار اللوجستي في SPSS بكلمات بسيطة: نسبة الأرجحية، Exp(B)، R تربيع لـ Nagelkerke، Hosmer-Lemeshow والتصنيف، مع الكتابة بأسلوب APA وملف مجاني وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-lojisti/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/logistiki-palindromisi/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/logistic-regression/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-lojisti/">
-<meta property="og:title" content="الانحدار اللوجستي الثنائي في SPSS: شرح نسبة الأرجحية">
-<meta property="og:description" content="الانحدار اللوجستي في SPSS: اختبار Omnibus، R² لناغلكيرك، هوسمر-ليمشو، Exp(B) مع فترة ثقة 95% وكتابة APA. مخرجات حقيقية، فيديو مجاني.">
+<meta property="og:title" content="الانحدار اللوجستي الثنائي في SPSS بشرح مبسّط">
+<meta property="og:description" content="الانحدار اللوجستي في SPSS بكلمات بسيطة: نسبة الأرجحية، Exp(B)، R تربيع لـ Nagelkerke، Hosmer-Lemeshow والتصنيف، مع الكتابة بأسلوب APA وملف مجاني وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-lojisti/#lesson", "name": "الدرس 7: الانحدار اللوجستي", "description": "الانحدار اللوجستي في SPSS: اختبار Omnibus، R² لناغلكيرك، هوسمر-ليمشو، Exp(B) مع فترة ثقة 95% وكتابة APA. مخرجات حقيقية، فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "B = 0.22 للعمر. ما نسبة الأرجحية؟", "acceptedAnswer": {"@type": "Answer", "text": "exp(0.22) ≈ 1.25: كل سنة إضافية ترفع أرجحية الحدث بنحو 25%."}}, {"@type": "Question", "name": "نسبة أرجحية 1.15 بفترة ثقة 95% من 0.80 إلى 1.65. هل هي دالة؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. فترة الثقة تتضمن 1، فالبيانات متوافقة مع عدم وجود أثر."}}, {"@type": "Question", "name": "لدينا 40 حدثًا ونريد 10 متغيرات. ما المشكلة؟", "acceptedAnswer": {"@type": "Answer", "text": "نحو 4 أحداث فقط لكل متغير، فالنموذج معرض للإفراط في المطابقة. نقلل عدد المتغيرات."}}, {"@type": "Question", "name": "ما قيمة R² لناغلكيرك الجيدة؟", "acceptedAnswer": {"@type": "Answer", "text": "لا يوجد حد ثابت؛ إنها R² تقريبية. نذكرها مع جدول التصنيف واختبار هوسمر-ليمشو."}}, {"@type": "Question", "name": "كيف أحدد الفئة المرجعية؟", "acceptedAnswer": {"@type": "Answer", "text": "في Categorical نختار First أو Last ثم Change."}}, {"@type": "Question", "name": "أكثر من فئتين للنتيجة؟", "acceptedAnswer": {"@type": "Answer", "text": "الانحدار اللوجستي متعدد الحدود (دون ترتيب) أو الانحدار الترتيبي."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 7: الانحدار اللوجستي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-lojisti/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-lojisti/#lesson", "name": "الدرس 9: الانحدار اللوجستي", "description": "الانحدار اللوجستي في SPSS بكلمات بسيطة: نسبة الأرجحية، Exp(B)، R تربيع لـ Nagelkerke، Hosmer-Lemeshow والتصنيف، مع الكتابة بأسلوب APA وملف مجاني وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أي R² أكتب؟", "acceptedAnswer": {"@type": "Answer", "text": "R² لـ Nagelkerke هو الأكثر شيوعًا. اذكر أنه pseudo-R² ولا تقارنه مباشرة بـ R² في الانحدار الخطي."}}, {"@type": "Question", "name": "ماذا لو كان Hosmer-Lemeshow دالًا؟", "acceptedAnswer": {"@type": "Answer", "text": "النموذج غير ملائم. ابحث عن متنبئات ناقصة أو آثار منحنية أو قيم متطرفة. مع العينات الكبيرة جدًا يكون دالًا في الغالب على أي حال."}}, {"@type": "Question", "name": "هل يمكنني التنبؤ بثلاث فئات أو أكثر؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، بالانحدار اللوجستي متعدد الحدود (multinomial) أو الترتيبي (ordinal)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 9: الانحدار اللوجستي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/inhidar-lojisti/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="الانحدار اللوجستي الثنائي في SPSS: شرح نسبة الأرجحية">
-<meta name="twitter:description" content="الانحدار اللوجستي في SPSS: اختبار Omnibus، R² لناغلكيرك، هوسمر-ليمشو، Exp(B) مع فترة ثقة 95% وكتابة APA. مخرجات حقيقية، فيديو مجاني.">
+<meta name="twitter:title" content="الانحدار اللوجستي الثنائي في SPSS بشرح مبسّط">
+<meta name="twitter:description" content="الانحدار اللوجستي في SPSS بكلمات بسيطة: نسبة الأرجحية، Exp(B)، R تربيع لـ Nagelkerke، Hosmer-Lemeshow والتصنيف، مع الكتابة بأسلوب APA وملف مجاني وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,48 +351,70 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 7: الانحدار اللوجستي</div>
-<h1>الدرس 7: الانحدار اللوجستي</h1>
-<p>عندما تكون النتيجة نعم أو لا (مرض، نجاح، إعادة دخول المستشفى) لا يناسبها الانحدار الخطي. ينمذج الانحدار اللوجستي الثنائي أرجحية الحدث ويعطي نسبة أرجحية لكل متغير.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 7 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 9: الانحدار اللوجستي</div>
+<h1>الدرس 9: تنبّأ بنتيجة نعم/لا (الانحدار اللوجستي)</h1>
+<p>نجح أو رسب، مريض أو سليم، حامل أو لا: عندما تكون النتيجة نعم/لا ولديك عدة متنبئات، تستخدم الانحدار اللوجستي. يشرحه هذا الدرس في SPSS بكلمات بسيطة.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 9 من 13 · نحو 35 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>النتيجة مرمزة 0 أو 1.</strong> القيمة 1 هي الحدث محل الاهتمام. نتحقق من الترميز في جدول Dependent Variable Encoding.</li><li><strong>نسبة الأرجحية.</strong> قيمة Exp(B) هي نسبة الأرجحية. فوق 1 تعني أرجحية أعلى للحدث، وتحت 1 أرجحية أقل، لكل وحدة زيادة أو مقارنة بالفئة المرجعية.</li><li><strong>فترة الثقة 95%.</strong> إذا تضمنت فترة الثقة القيمة 1 فالمتغير غير دال إحصائيًا.</li><li><strong>أحداث كافية.</strong> قاعدة تقريبية شائعة: نحو 10 أحداث على الأقل لكل متغير. الأحداث الأقل تعطي تقديرات غير مستقرة.</li><li><strong>جودة النموذج.</strong> نكتب اختبار Omnibus و R² لناغلكيرك (R² تقريبي) واختبار هوسمر-ليمشو، ونذكر المتغيرات المضبوطة.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>نجاح 90 طالبًا في الامتحان (0 = لا، 1 = نعم) متنبأً به من ساعات الدراسة والتوتر.</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l7-logistic-dialog.jpg" width="1026" height="624" loading="lazy" alt="Analyze › Regression › Binary Logistic: النجاح في Dependent والمتغيرات في Covariates."><figcaption>Analyze › Regression › Binary Logistic: النجاح في Dependent والمتغيرات في Covariates.</figcaption></figure><figure class="sx"><img src="/assets/course/l7-model-summary.jpg" width="756" height="271" loading="lazy" alt="Model Summary: ‎-2 Log likelihood و R² لكوكس وسنيل وناغلكيرك."><figcaption>Model Summary: ‎-2 Log likelihood و R² لكوكس وسنيل وناغلكيرك.</figcaption></figure><figure class="sx"><img src="/assets/course/l7-odds-ratios.jpg" width="1004" height="305" loading="lazy" alt="Variables in the Equation: قيمة Exp(B) أي نسبة الأرجحية، مع فترة ثقة 95%."><figcaption>Variables in the Equation: قيمة Exp(B) أي نسبة الأرجحية، مع فترة ثقة 95%.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>اختبار Omnibus:</strong> χ²(2) = 35.96، p &lt; .001.</li><li><strong>R² لناغلكيرك</strong> = .45؛ هوسمر-ليمشو p = .568؛ 78.9% تصنيف صحيح.</li><li><strong>ساعات الدراسة:</strong> OR = 1.51، فترة ثقة [1.27، 1.80]، p &lt; .001: أرجحية نجاح أعلى بنحو 51% لكل ساعة إضافية.</li><li><strong>التوتر:</strong> OR = 0.99، فترة ثقة [0.94، 1.05]، p = .738: لا أثر واضح.</li><li><strong>الأحداث لكل متغير:</strong> 36 راسبًا لمتغيرين، أعلى بكثير من قاعدة العشرة.</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">زادت كل ساعة دراسة أسبوعية إضافية أرجحية النجاح، OR = 1.51، فترة ثقة 95% [1.27، 1.80]، p &lt; .001؛ ولم يرتبط التوتر بالنجاح، OR = 0.99، فترة ثقة 95% [0.94، 1.05]، p = .738 (R² لناغلكيرك = .45).</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>ذكر B بدل Exp(B).</li><li>وصف نسبة الأرجحية بأنها خطر أو احتمال.</li><li>متغيرات كثيرة لعدد قليل من الأحداث.</li></ul>
-<h2>ماذا نقرأ في مخرجات SPSS</h2>
-<div class="tw"><table class="tt"><thead><tr><th>الجدول</th><th>ننظر إلى</th><th>المعنى</th></tr></thead><tbody><tr><th>Omnibus Tests</th><td>Chi-square، Sig.</td><td>هل النموذج أفضل من النموذج الفارغ</td></tr><tr><th>Model Summary</th><td>R² لناغلكيرك</td><td>R² تقريبي لجودة المطابقة</td></tr><tr><th>Hosmer and Lemeshow</th><td>Sig.</td><td>p أكبر من .05: لا دليل على سوء المطابقة</td></tr><tr><th>Variables in the Equation</th><td>Exp(B)، فترة الثقة 95%، Sig.</td><td>نسبة الأرجحية لكل متغير</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › Regression › <strong>Binary Logistic</strong>.</li><li>ننقل النتيجة 0 أو 1 إلى <strong>Dependent</strong> والمتغيرات إلى <strong>Covariates</strong>.</li><li><strong>Categorical</strong>: نحدد المتغيرات الفئوية ونختار الفئة المرجعية (First أو Last).</li><li><strong>Options</strong>: نحدد CI for exp(B) و Hosmer-Lemeshow goodness-of-fit.</li><li>نقرأ Exp(B) وفترة الثقة 95% في جدول Variables in the Equation (Block 1).</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code>m &lt;- glm(outcome ~ age + group, data = df, family = binomial)
-summary(m)                                   # B (log-odds) and p
-exp(cbind(OR = coef(m), confint.default(m))) # odds ratios with Wald 95% CI</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>B = 0.22 للعمر. ما نسبة الأرجحية؟</summary><p><strong>اعرض الإجابة:</strong> exp(0.22) ≈ 1.25: كل سنة إضافية ترفع أرجحية الحدث بنحو 25%.</p></details>
-<details class="q"><summary>نسبة أرجحية 1.15 بفترة ثقة 95% من 0.80 إلى 1.65. هل هي دالة؟</summary><p><strong>اعرض الإجابة:</strong> لا. فترة الثقة تتضمن 1، فالبيانات متوافقة مع عدم وجود أثر.</p></details>
-<details class="q"><summary>لدينا 40 حدثًا ونريد 10 متغيرات. ما المشكلة؟</summary><p><strong>اعرض الإجابة:</strong> نحو 4 أحداث فقط لكل متغير، فالنموذج معرض للإفراط في المطابقة. نقلل عدد المتغيرات.</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>ما قيمة R² لناغلكيرك الجيدة؟</summary><p>لا يوجد حد ثابت؛ إنها R² تقريبية. نذكرها مع جدول التصنيف واختبار هوسمر-ليمشو.</p></details>
-<details class="q"><summary>كيف أحدد الفئة المرجعية؟</summary><p>في Categorical نختار First أو Last ثم Change.</p></details>
-<details class="q"><summary>أكثر من فئتين للنتيجة؟</summary><p>الانحدار اللوجستي متعدد الحدود (دون ترتيب) أو الانحدار الترتيبي.</p></details>
-<h2>تدرّب</h2>
-<p>حوّل نسب الأرجحية باستخدام <a href="/tools/effect-size-converter/">محوّل حجم الأثر</a> المجاني، واقرأ دليل <a href="/ar/dalil/fasl-al-nataij/">فصل النتائج</a>.</p>
-<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/inhidar-khatti/">الدرس 6: الانحدار الخطي</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/tahlil-al-baqa/">الدرس 8: تحليل البقاء: كابلان-ماير وكوكس</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+
+<div class="lo"><h2>الدرس كله في 30 ثانية</h2><ul><li>النتيجة <strong>نعم/لا</strong> ولديك عدة متنبئات: الانحدار اللوجستي.</li><li>اقرأ <strong>Exp(B)</strong>، أي نسبة الأرجحية: أكبر من 1 ترفع الأرجحية، وأقل من 1 تخفضها.</li><li>إذا <strong>تضمنت</strong> 95% CI لـ Exp(B) <strong>الرقم 1</strong>، فهي غير دالة.</li><li>اكتب اختبار omnibus و R² لـ Nagelkerke وكل نسبة أرجحية مع 95% CI.</li></ul></div>
+
+<h2 id="data">ما الذي تحتاجه</h2>
+<p>برنامج IBM SPSS Statistics وملف التدريب المجاني. كل دروس الدورة تستخدم الملف نفسه، فتنقر معنا وتحصل على أرقامنا نفسها تمامًا. يضم الملف 240 طالبًا في ثلاثة برامج (A وB وC)، مع درجات التوتر والقلق والنوم واستخدام وسائل التواصل الاجتماعي وإجابات استبيان والمعدل الدراسي.</p>
+<p class="note">البيانات مصنوعة لأغراض التعليم. ليسوا طلابًا حقيقيين.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>حمّل ملف التدريب (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<p>افتحه في SPSS من <strong>File › Open › Data</strong>.</p>
+<h2 id="words">أربع كلمات تحتاجها أولًا</h2>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody><tr><th>نتيجة ثنائية</th><td>نتيجة لها إجابتان.</td><td>نجح نعم/لا، حامل نعم/لا، توفي نعم/لا.</td></tr><tr><th>الأرجحية (odds)</th><td>احتمال «نعم» مقسومًا على احتمال «لا».</td><td>فرصة نجاح 75%: الأرجحية 75/25 = 3.</td></tr><tr><th>نسبة الأرجحية، Exp(B)</th><td>كم مرة تتغير الأرجحية عندما يزيد المتنبئ بمقدار 1.</td><td>Exp(B) = 2: تتضاعف الأرجحية. 0.5: تنخفض إلى النصف. 1: لا تغيير.</td></tr><tr><th>R² لـ Nagelkerke</th><td>مقياس تقريبي لـ«مقدار ما يفسره النموذج» في الانحدار اللوجستي.</td><td>.25 تعني أن النموذج مفيد إلى حد ما.</td></tr></tbody></table></div>
+<h2 id="why">متى تستخدمه</h2>
+<p>الانحدار الخطي يتنبأ برقم. <strong>أما الانحدار اللوجستي فيتنبأ بنتيجة نعم/لا</strong>، مثل هل سينجح الطالب في امتحان الإحصاء، اعتمادًا على عدة متنبئات في وقت واحد.</p>
+<div class="rule"><p>Exp(B) <strong>أكبر من 1</strong>: أرجحية أعلى لـ«نعم». <strong>أقل من 1</strong>: أرجحية أقل. إذا <strong>تضمنت</strong> 95% CI <strong>الرقم 1</strong>: غير دال.</p></div>
+<h2 id="run">الخطوة 1. شغّل الانحدار اللوجستي</h2>
+<ol class="steps"><li>انقر <strong>Analyze › Regression › Binary Logistic</strong>.</li><li>انقل <em>Passed the statistics exam</em> إلى <strong>Dependent</strong> (الترميز 0 = No، 1 = Yes).</li><li>انقل <em>Stress</em> و<em>Sleep</em> و<em>Regular exercise</em> إلى <strong>Covariates</strong>.</li><li>انقر <strong>Options</strong>: حدد <strong>Hosmer-Lemeshow goodness-of-fit</strong> و<strong>CI for exp(B)</strong>. Continue ثم OK.</li></ol>
+<p>يطبع SPSS «Block 0» (نموذج بلا متنبئات) و«Block 1» (نموذجك). <strong>تخطَّ Block 0</strong> واقرأ Block 1.</p>
+<h2 id="read">الخطوة 2. اقرأ النتيجة</h2>
+<figure class="sx"><a href="/assets/course/v2/l9-omnibus.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-omnibus.jpg" width="411" height="133" loading="lazy" alt="اختبار omnibus في SPSS: كاي تربيع 50.591، df 3، p < .001."></a><figcaption>اختبار omnibus: هل النموذج أفضل من عدم وجود نموذج؟</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l9-model-summary.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-model-summary.jpg" width="760" height="110" loading="lazy" alt="ملخص النموذج اللوجستي في SPSS: Nagelkerke R square .255."></a><figcaption>Model Summary: Nagelkerke R Square.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l9-hosmer-lemeshow.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-hosmer-lemeshow.jpg" width="341" height="82" loading="lazy" alt="اختبار Hosmer-Lemeshow في SPSS: كاي تربيع 2.197، df 8، p = .974."></a><figcaption>Hosmer و Lemeshow: هل النموذج ملائم؟ هنا تريد أن تكون Sig. أكبر من .05.</figcaption></figure>
+<ul>
+<li><strong>Omnibus:</strong> χ²(3) = 50.59، p &lt; .001. النموذج يعمل.</li>
+<li><strong>R² لـ Nagelkerke:</strong> .255. نموذج مفيد.</li>
+<li><strong>Hosmer-Lemeshow:</strong> p = .974. ملاءمة جيدة (في هذا الاختبار، قيمة p <em>العالية</em> جيدة).</li>
+</ul>
+<figure class="sx"><a href="/assets/course/v2/l9-classification.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-classification.jpg" width="729" height="196" loading="lazy" alt="جدول التصنيف في SPSS: 71.3% صحيح إجمالًا."></a><figcaption>جدول التصنيف: كم مرة يخمّن النموذج بشكل صحيح.</figcaption></figure>
+<p>يخمّن النموذج بشكل صحيح لـ <strong>71.3%</strong> من الطلاب (مقارنة بـ 57.1% لو قلت ببساطة «رسب» للجميع).</p>
+<figure class="sx"><a href="/assets/course/v2/l9-variables-in-equation.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l9-variables-in-equation.jpg" width="760" height="188" loading="lazy" alt="جدول Variables in the equation في SPSS مع نسب الأرجحية للتوتر والنوم والرياضة."></a><figcaption>Variables in the Equation: أهم جدول. اقرأ Sig. و Exp(B) و 95% CI.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>التوتر</h3><p>Exp(B) = <strong>0.94</strong> [0.91، 0.97]، p &lt; .001. كل نقطة توتر إضافية تخفض أرجحية النجاح بنحو 6%.</p></div><div><span class="n">2</span><h3>النوم</h3><p>Exp(B) = <strong>1.69</strong> [1.27، 2.25]، p &lt; .001. كل ساعة نوم إضافية ترفع الأرجحية بنسبة 69%.</p></div><div><span class="n">3</span><h3>الرياضة</h3><p>Exp(B) = <strong>2.22</strong> [1.25، 3.95]، p = .007. ممارسو الرياضة لديهم أكثر من ضعف أرجحية النجاح.</p></div><div><span class="n">4</span><h3>الثابت (Constant)</h3><p>تجاهله. إنه مجرد نقطة بداية النموذج.</p></div></div><p class="tip"><strong>كيف تحوّل Exp(B) إلى جملة:</strong> (Exp(B) − 1) × 100 = نسبة التغير في الأرجحية. 1.69 ← +69%. 0.94 ← −6%.</p><blockquote class="apa">أظهر الانحدار اللوجستي الثنائي أن النموذج الذي يضم التوتر والنوم والرياضة تنبأ بالنجاح في امتحان الإحصاء، χ²(3) = 50.59، p &lt; .001، Nagelkerke R² = .26، وصنّف 71.3% من الطلاب تصنيفًا صحيحًا. ارتبط التوتر الأعلى بأرجحية نجاح أقل (OR = 0.94، 95% CI [0.91، 0.97]، p &lt; .001)، بينما ارتبط النوم الأطول (OR = 1.69، 95% CI [1.27، 2.25]، p &lt; .001) وممارسة الرياضة بانتظام (OR = 2.22، 95% CI [1.25، 3.95]، p = .007) بأرجحية أعلى.</blockquote>
+<h2 id="syntax">اختصار: انسخ والصق</h2>
+<pre dir="ltr"><code>LOGISTIC REGRESSION VARIABLES exam_pass
+  /METHOD=ENTER stress_pre sleep_hours exercise
+  /PRINT=GOODFIT CI(95)
+  /CRITERIA=PIN(0.05) POUT(0.10) ITERATE(20) CUT(0.5).</code></pre>
+<h2 id="mistakes">الأخطاء الخمسة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>قراءة B بدل Exp(B).</strong> B على مقياس لوغاريتم الأرجحية. اكتب Exp(B)، أي نسبة الأرجحية.</li>
+<li><strong>عدد أحداث قليل جدًا.</strong> قاعدة تقريبية: 10 أشخاص على الأقل لديهم النتيجة الأندر لكل متنبئ. هنا: 103 ناجحين و3 متنبئات، مناسب.</li>
+<li><strong>معاملة الفئات كأرقام.</strong> ضع المتنبئات الفئوية في <strong>Categorical</strong> ليُنشئ SPSS متغيرات وهمية.</li>
+<li><strong>تسمية نسبة الأرجحية خطرًا.</strong> قل «2.2 ضعف الأرجحية»، لا «أكثر احتمالًا بـ 2.2 مرة».</li>
+<li><strong>قراءة Block 0.</strong> نتائجك في Block 1.</li>
+</ol>
+<h2 id="exercises">تدرّب: تمرينان مع الحلول</h2>
+<div class="ex"><h3>التمرين 1. القلق والجنس</h3><p>تنبّأ بـ <em>exam_pass</em> من <em>anxiety</em> و<em>sex</em> (ضع الجنس في Categorical، والفئة المرجعية الأولى = Female).</p><details class="q"><summary>اعرض الحل</summary><p>Omnibus χ²(2) = 3.44، <strong>p = .179</strong>: النموذج لا يعمل. Nagelkerke R² = .019. القلق OR = 0.95 [0.89، 1.02]، p = .129. الذكور مقابل الإناث OR = 1.33 [0.79، 2.24]، p = .283. لا شيء منهما دال.</p></details></div><div class="ex"><h3>التمرين 2. ترجم نسبة أرجحية</h3><p>نسبة أرجحية تساوي 0.60 مع 95% CI من 0.42 إلى 0.85. ماذا تعني؟</p><details class="q"><summary>اعرض الحل</summary><p>الأرجحية أقل بنسبة 40% ((0.60 − 1) × 100 = −40%). لا تتضمن CI الرقم 1، إذن هي دالة.</p></details></div>
+<h2 id="maths">للفضوليين: المعادلة</h2>
+<details class="q math"><summary>اعرض المعادلة</summary>
+<p>يُنمذج الانحدار اللوجستي لوغاريتم الأرجحية:</p>
+<div class="eq" dir="ltr">\[ \ln\left(\frac{p}{1-p}\right) = b_0 + b_1 x_1 + b_2 x_2 + b_3 x_3 \qquad OR = e^{b} \]</div>
+<p>للنوم: b = 0.525، إذن OR = e<sup>0.525</sup> = 1.69.</p>
+</details>
+<h2 id="faq">أسئلة شائعة</h2><details class="q"><summary>أي R² أكتب؟</summary><p>R² لـ Nagelkerke هو الأكثر شيوعًا. اذكر أنه pseudo-R² ولا تقارنه مباشرة بـ R² في الانحدار الخطي.</p></details><details class="q"><summary>ماذا لو كان Hosmer-Lemeshow دالًا؟</summary><p>النموذج غير ملائم. ابحث عن متنبئات ناقصة أو آثار منحنية أو قيم متطرفة. مع العينات الكبيرة جدًا يكون دالًا في الغالب على أي حال.</p></details><details class="q"><summary>هل يمكنني التنبؤ بثلاث فئات أو أكثر؟</summary><p>نعم، بالانحدار اللوجستي متعدد الحدود (multinomial) أو الترتيبي (ordinal).</p></details><h2 id="refs">المراجع</h2><ul class="refs" dir="ltr"><li>Hosmer, D. W., Lemeshow, S., &amp; Sturdivant, R. X. (2013). <em>Applied logistic regression</em> (3rd ed.). Wiley.</li><li>Sperandei, S. (2014). Understanding logistic regression analysis. <em>Biochemia Medica, 24</em>(1), 12–18. https://doi.org/10.11613/BM.2014.003</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/inhidar-khatti/">الدرس 8: الانحدار الخطي</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/tahlil-al-baqa/">الدرس 10: تحليل البقاء</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 

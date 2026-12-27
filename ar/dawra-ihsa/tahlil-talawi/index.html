@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>التحليل التلوي في SPSS: مخطط الغابة وHedges&#x27; g وI²</title>
-<meta name="description" content="التحليل التلوي في SPSS 28 وما بعده: g لهيدجز، الآثار العشوائية، مخطط الغابة، التباين I²، مخطط القمع واختبار إيغر، بمخرجات حقيقية. درس فيديو مجاني.">
+<title>التحليل التلوي في SPSS بشرح مبسّط: Forest Plot و I² و Egger</title>
+<meta name="description" content="التحليل التلوي في SPSS بكلمات بسيطة: Hedges&#x27; g، نموذج التأثيرات العشوائية، forest plot، عدم التجانس (I²)، funnel plot واختبار Egger، مع الكتابة بأسلوب APA وملف 12 دراسة وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-talawi/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/meta-analysis/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/meta-analysi/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/meta-analysis/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-talawi/">
-<meta property="og:title" content="التحليل التلوي في SPSS: مخطط الغابة وHedges&#x27; g وI²">
-<meta property="og:description" content="التحليل التلوي في SPSS 28 وما بعده: g لهيدجز، الآثار العشوائية، مخطط الغابة، التباين I²، مخطط القمع واختبار إيغر، بمخرجات حقيقية. درس فيديو مجاني.">
+<meta property="og:title" content="التحليل التلوي في SPSS بشرح مبسّط: Forest Plot و I² و Egger">
+<meta property="og:description" content="التحليل التلوي في SPSS بكلمات بسيطة: Hedges&#x27; g، نموذج التأثيرات العشوائية، forest plot، عدم التجانس (I²)، funnel plot واختبار Egger، مع الكتابة بأسلوب APA وملف 12 دراسة وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-talawi/#lesson", "name": "الدرس 9: التحليل التلوي", "description": "التحليل التلوي في SPSS 28 وما بعده: g لهيدجز، الآثار العشوائية، مخطط الغابة، التباين I²، مخطط القمع واختبار إيغر، بمخرجات حقيقية. درس فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "يعطي التحليل التلوي I² = 78%. ماذا نفعل؟", "acceptedAnswer": {"@type": "Answer", "text": "نذكر تباينًا كبيرًا، ونستخدم النموذج العشوائي، ونستكشف مصادره بالمجموعات الفرعية أو تحليلات الحساسية."}}, {"@type": "Question", "name": "لدينا 6 دراسات. هل نجري اختبار إيغر؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. مع أقل من نحو 10 دراسات تكون قوة الاختبار ضعيفة جدًا وقد يضلل."}}, {"@type": "Question", "name": "يعبر معين مخطط الغابة لنسبة الأرجحية القيمة 1. ماذا يعني؟", "acceptedAnswer": {"@type": "Answer", "text": "النتيجة المجمعة غير دالة إحصائيًا: البيانات متوافقة مع عدم وجود أثر."}}, {"@type": "Question", "name": "أي إصدار من SPSS يتضمن Meta Analysis؟", "acceptedAnswer": {"@type": "Answer", "text": "IBM SPSS Statistics 28 وما بعده، في Analyze › Meta Analysis."}}, {"@type": "Question", "name": "آثار ثابتة أم عشوائية؟", "acceptedAnswer": {"@type": "Answer", "text": "الآثار العشوائية هي الخيار المعتاد عندما تختلف الدراسات في المجتمعات والطرق."}}, {"@type": "Question", "name": "ماذا لو ذكرت الدراسات الوسيط؟", "acceptedAnswer": {"@type": "Answer", "text": "حوّل الوسيط والمدى الربيعي إلى متوسط وانحراف بطريقة معتمدة واذكر ذلك في المنهجية."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 9: التحليل التلوي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-talawi/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-talawi/#lesson", "name": "الدرس 13: التحليل التلوي", "description": "التحليل التلوي في SPSS بكلمات بسيطة: Hedges' g، نموذج التأثيرات العشوائية، forest plot، عدم التجانس (I²)، funnel plot واختبار Egger، مع الكتابة بأسلوب APA وملف 12 دراسة وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل يمكنني إجراء تحليل تلوي بدراستين؟", "acceptedAnswer": {"@type": "Answer", "text": "تقنيًا نعم، لكن مع عدد قليل جدًا من الدراسات لا يكون تقدير التأثيرات العشوائية والتغاير موثوقين. صِفهما سرديًا إذا اختلفتا كثيرًا."}}, {"@type": "Question", "name": "SPSS أم R أم RevMan؟", "acceptedAnswer": {"@type": "Answer", "text": "كلها تعطي النتائج الأساسية نفسها. أصبح لدى SPSS 28 وما بعده قائمة كاملة للتحليل التلوي؛ و R (metafor) هو الأكثر مرونة."}}, {"@type": "Question", "name": "ما الذي يسبق التحليل التلوي؟", "acceptedAnswer": {"@type": "Answer", "text": "مراجعة منهجية: بروتوكول مسجّل، وبحث شامل، وفرز، واستخراج بيانات، وتقييم خطر التحيز. التحليل التلوي هو الخطوة الأخيرة."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 13: التحليل التلوي", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-talawi/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="التحليل التلوي في SPSS: مخطط الغابة وHedges&#x27; g وI²">
-<meta name="twitter:description" content="التحليل التلوي في SPSS 28 وما بعده: g لهيدجز، الآثار العشوائية، مخطط الغابة، التباين I²، مخطط القمع واختبار إيغر، بمخرجات حقيقية. درس فيديو مجاني.">
+<meta name="twitter:title" content="التحليل التلوي في SPSS بشرح مبسّط: Forest Plot و I² و Egger">
+<meta name="twitter:description" content="التحليل التلوي في SPSS بكلمات بسيطة: Hedges&#x27; g، نموذج التأثيرات العشوائية، forest plot، عدم التجانس (I²)، funnel plot واختبار Egger، مع الكتابة بأسلوب APA وملف 12 دراسة وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,52 +351,76 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 9: التحليل التلوي</div>
-<h1>الدرس 9: التحليل التلوي</h1>
-<p>يجمع التحليل التلوي نتائج عدة دراسات في تقدير مجمّع واحد. يتناول هذا الدرس الخيارات التي نتخذها، وقراءة التباين بين الدراسات ومخطط الغابة، وطريقة إجرائه في SPSS و R.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 9 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 13: التحليل التلوي</div>
+<h1>الدرس 13: اجمع دراسات كثيرة في إجابة واحدة (التحليل التلوي)</h1>
+<p>اثنتا عشرة دراسة صغيرة، كل منها غير حاسمة وحدها. يجمعها التحليل التلوي في إجابة أوضح. يشرح هذا الدرس كيف تفعل ذلك في SPSS خطوة بخطوة، بكلمات بسيطة، من البيانات حتى مخطط forest plot.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 13 من 13 · نحو 35 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>حجم الأثر.</strong> واحد لكل نتيجة: فرق المتوسطات أو فرق المتوسطات المعياري (SMD) للنتائج المتصلة، ونسبة الأرجحية أو نسبة الخطر النسبي للنتائج الثنائية، ونسبة الخطر (HR) للزمن حتى الحدث.</li><li><strong>النموذج.</strong> النموذج الثابت يفترض أثرًا حقيقيًا واحدًا. النموذج العشوائي يفترض أن الأثر الحقيقي يختلف بين الدراسات، وهو الخيار المعتاد في العلوم الصحية والاجتماعية.</li><li><strong>التباين بين الدراسات.</strong> نكتب Q و τ² و I². كدليل تقريبي: I² نحو 25% منخفض، و50% متوسط، و75% مرتفع. ونستكشفه بالمجموعات الفرعية أو الانحدار التلوي.</li><li><strong>مخطط الغابة.</strong> كل مربع دراسة، والمعين هو النتيجة المجمعة. إذا عبر المعين خط انعدام الأثر فالنتيجة المجمعة غير دالة.</li><li><strong>أثر الدراسات الصغيرة.</strong> ننظر إلى مخطط القمع ولا نجري اختبار إيغر إلا مع نحو 10 دراسات أو أكثر. ونقيّم يقين الأدلة بمنهج GRADE.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>اثنتا عشرة دراسة تقارن تدخلًا بمجموعة ضابطة في نتيجة متصلة؛ لكل دراسة n والمتوسط والانحراف المعياري لكل مجموعة.</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l9-meta-analysis-dialog.jpg" width="1100" height="708" loading="lazy" alt="Analyze › Meta Analysis › Continuous Outcomes › Raw Data: قيم n والمتوسط والانحراف لكل مجموعة، g لهيدجز، نموذج الآثار العشوائية."><figcaption>Analyze › Meta Analysis › Continuous Outcomes › Raw Data: قيم n والمتوسط والانحراف لكل مجموعة، g لهيدجز، نموذج الآثار العشوائية.</figcaption></figure><figure class="sx"><img src="/assets/course/l9-forest-plot.jpg" width="1100" height="627" loading="lazy" alt="مخطط الغابة: كل مربع دراسة والمعين هو الأثر المجمع."><figcaption>مخطط الغابة: كل مربع دراسة والمعين هو الأثر المجمع.</figcaption></figure><figure class="sx"><img src="/assets/course/l9-funnel-plot.jpg" width="1100" height="671" loading="lazy" alt="مخطط القمع لأثر الدراسات الصغيرة."><figcaption>مخطط القمع لأثر الدراسات الصغيرة.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>الأثر المجمع:</strong> g لهيدجز = -0.41، فترة ثقة [-0.58، -0.25]، p &lt; .001.</li><li><strong>التباين بين الدراسات:</strong> I² = 46%، τ² = 0.04: متوسط.</li><li><strong>مخطط الغابة:</strong> المعين لا يعبر الصفر؛ أوزان الدراسات من نحو 6% إلى 11%.</li><li><strong>الدراسات الصغيرة:</strong> مخطط القمع متماثل تقريبًا واختبار إيغر غير دال (p = .268).</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">أظهر تحليل تلوي بنموذج الآثار العشوائية لـ 12 دراسة درجات أقل مع التدخل، g لهيدجز = -0.41، فترة ثقة 95% [-0.58، -0.25]، p &lt; .001، مع تباين متوسط بين الدراسات (I² = 46%، τ² = 0.04).</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>تجميع دراسات تختلف في المجتمعات أو النتائج.</li><li>إجراء اختبار إيغر مع أقل من نحو 10 دراسات.</li><li>اختيار النموذج بعد رؤية النتائج.</li></ul>
-<h2>مقاييس الأثر وخط انعدام الأثر</h2>
-<div class="tw"><table class="tt"><thead><tr><th>النتيجة</th><th>مقياس الأثر</th><th>انعدام الأثر عند</th></tr></thead><tbody><tr><th>متصلة، المقياس نفسه</th><td>فرق المتوسطات (MD)</td><td>0</td></tr><tr><th>متصلة، مقاييس مختلفة</th><td>فرق المتوسطات المعياري (SMD)</td><td>0</td></tr><tr><th>ثنائية</th><td>نسبة الأرجحية أو الخطر النسبي</td><td>1</td></tr><tr><th>الزمن حتى الحدث</th><td>نسبة الخطر</td><td>1</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › <strong>Meta Analysis</strong> › Continuous Outcomes › Raw Data (أو Pre-Calculated Effect Size أو Binary Outcomes).</li><li>نحدد متغيرات كل مجموعة (n والمتوسط والانحراف المعياري) واسم الدراسة.</li><li>نختار حجم الأثر (مثل g لهيدجز) والنموذج <strong>Random-effects</strong>.</li><li><strong>Plot</strong>: نحدد Forest plot. <strong>Bias</strong>: مخطط القمع واختبار إيغر إذا كان عدد الدراسات كافيًا.</li><li>نقرأ الأثر المجمع وفترة الثقة 95% وجدول التباين (I² و τ² و Q).</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code>library(meta)
-m &lt;- metacont(n.e, mean.e, sd.e, n.c, mean.c, sd.c,
-              studlab = study, data = dat, sm = &quot;SMD&quot;)
-summary(m)                       # pooled SMD, I², tau²
-forest(m)                        # forest plot
-funnel(m)                        # funnel plot
-metabias(m, method.bias = &quot;Egger&quot;)  # needs about 10+ studies</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>يعطي التحليل التلوي I² = 78%. ماذا نفعل؟</summary><p><strong>اعرض الإجابة:</strong> نذكر تباينًا كبيرًا، ونستخدم النموذج العشوائي، ونستكشف مصادره بالمجموعات الفرعية أو تحليلات الحساسية.</p></details>
-<details class="q"><summary>لدينا 6 دراسات. هل نجري اختبار إيغر؟</summary><p><strong>اعرض الإجابة:</strong> لا. مع أقل من نحو 10 دراسات تكون قوة الاختبار ضعيفة جدًا وقد يضلل.</p></details>
-<details class="q"><summary>يعبر معين مخطط الغابة لنسبة الأرجحية القيمة 1. ماذا يعني؟</summary><p><strong>اعرض الإجابة:</strong> النتيجة المجمعة غير دالة إحصائيًا: البيانات متوافقة مع عدم وجود أثر.</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>أي إصدار من SPSS يتضمن Meta Analysis؟</summary><p>IBM SPSS Statistics 28 وما بعده، في Analyze › Meta Analysis.</p></details>
-<details class="q"><summary>آثار ثابتة أم عشوائية؟</summary><p>الآثار العشوائية هي الخيار المعتاد عندما تختلف الدراسات في المجتمعات والطرق.</p></details>
-<details class="q"><summary>ماذا لو ذكرت الدراسات الوسيط؟</summary><p>حوّل الوسيط والمدى الربيعي إلى متوسط وانحراف بطريقة معتمدة واذكر ذلك في المنهجية.</p></details>
-<h2>تدرّب</h2>
-<p>أنشئ كود R جاهزًا باستخدام <a href="/tools/meta-analysis-r-script-generator/">مولد كود R للتحليل التلوي</a> المجاني، وحوّل الوسيط إلى متوسط باستخدام <a href="/tools/median-to-mean-sd-converter/">المحوّل</a>، واقرأ <a href="/ar/dalil/qiraat-forest-plot/">كيف تقرأ مخطط الغابة</a>.</p>
-<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/tahlil-al-baqa/">الدرس 8: تحليل البقاء: كابلان-ماير وكوكس</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+
+<div class="lo"><h2>الدرس كله في 30 ثانية</h2><ul><li>يجمع التحليل التلوي <strong>عدة دراسات</strong> في أثر كلي واحد مع فترة ثقة.</li><li>للمتوسطات والانحرافات المعيارية استخدم <strong>Hedges' g</strong> ونموذج <strong>التأثيرات العشوائية</strong>.</li><li>اقرأ <strong>forest plot</strong>: المربعات هي الدراسات، والمعيّن هو الإجابة الكلية.</li><li>افحص <strong>التغاير (I²)</strong> و<strong>تحيز النشر</strong> (funnel plot، واختبار Egger).</li></ul></div>
+
+
+<h2 id="data">ما تحتاجه</h2>
+<p>IBM SPSS Statistics (الإصدار 28 وما بعده فيه قائمة Meta Analysis) وملف التدريب الثاني: 12 دراسة مختلَقة قارنت مجموعة علاج بمجموعة ضابطة في درجة التوتر.</p>
+<p class="note">الدراسات مختلَقة لأغراض التعليم. وليست منشورات حقيقية.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/meta-analysis-studies.sav" download>نزّل الدراسات الـ 12 (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/meta-analysis-studies.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<figure class="sx"><a href="/assets/course/v2/l13-data-view.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-data-view.jpg" width="760" height="190" loading="lazy" alt="Data View في SPSS مع 12 دراسة."></a><figcaption>صف واحد لكل دراسة: حجم العينة والمتوسط والانحراف المعياري في كل مجموعة، إضافة إلى البيئة وخطر التحيز.</figcaption></figure>
+<h2 id="words">خمس كلمات تحتاجها أولًا</h2>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody><tr><th>التحليل التلوي</th><td>جمع نتائج عدة دراسات في إجابة كلية واحدة.</td><td>اثنتا عشرة دراسة صغيرة تصبح إجابة واحدة كبيرة وأدق.</td></tr><tr><th>حجم الأثر (Hedges' g)</th><td>الفرق بين العلاج والضابطة بوحدات الانحراف المعياري، مصححًا للعينات الصغيرة.</td><td>g = −0.38: توتر مجموعات العلاج أقل بمقدار 0.38 انحراف معياري.</td></tr><tr><th>الوزن</th><td>مقدار ما تحسبه كل دراسة. الدراسات الأكبر والأدق تُحسب أكثر.</td><td>دراسة فيها 170 شخصًا تُحسب أكثر من دراسة فيها 78.</td></tr><tr><th>التغاير (I²)</th><td>مدى اختلاف الدراسات أبعد مما تفسره الصدفة.</td><td>I² = 30%: بعض الاختلاف، لكنه منخفض إلى متوسط.</td></tr><tr><th>نموذج التأثيرات العشوائية</th><td>يفترض أن الأثر الحقيقي قد يختلف قليلًا من دراسة إلى أخرى. الاختيار المعتاد.</td><td>بلدان مختلفة، ونتائج مختلفة قليلًا.</td></tr></tbody></table></div>
+<h2 id="why">الفكرة في صورة واحدة</h2>
+<p>كل دراسة وحدها أصغر من أن تكون حاسمة. يرتّبها التحليل التلوي، ويعطي كلًا منها وزنًا، ويحسب أثرًا كليًا واحدًا مع فترة ثقة. والصورة التي تعرض كل ذلك هي <strong>forest plot</strong>.</p>
+<div class="rule"><p><strong>اختر حجم الأثر:</strong> مجموعتان بمتوسطات وانحرافات معيارية ← <strong>Hedges' g</strong> (أو فرق المتوسطات إذا استخدمت كل الدراسات المقياس نفسه). نتائج نعم/لا ← <strong>نسبة الأرجحية</strong> أو نسبة الخطر.</p></div>
+<h2 id="run">الخطوة 1. شغّل التحليل التلوي</h2>
+<ol class="steps"><li>افتح ملف الدراسات الـ 12. انقر <strong>Analyze › Meta Analysis › Continuous Outcomes › Raw Data</strong>.</li><li>Treatment Group: Study Size <em>n_treat</em>، Mean <em>mean_treat</em>، Standard deviation <em>sd_treat</em>.</li><li>Control Group: <em>n_ctrl</em> و<em>mean_ctrl</em> و<em>sd_ctrl</em>. Study Label: <em>study</em>.</li><li>Effect Size: <strong>Hedges' g</strong>. Model: <strong>Random-effects</strong>.</li><li><strong>Plot</strong>: حدد Forest plot (مع أعمدة Effect size و CI و Weight، وخطوط مرجعية وتعليقات)، وفي تبويب Funnel Plot حدد Funnel plot.</li><li><strong>Bias</strong>: حدد <strong>Egger's regression-based test</strong>. انقر OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l13-dialog.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-dialog.jpg" width="760" height="488" loading="lazy" alt="نافذة Meta-Analysis Continuous في SPSS مع Hedges g والتأثيرات العشوائية."></a><figcaption>نافذة Meta-Analysis، معبأة.</figcaption></figure>
+<h2 id="read">الخطوة 2. اقرأ النتيجة الكلية</h2>
+<figure class="sx"><a href="/assets/course/v2/l13-effect-size-estimates.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-effect-size-estimates.jpg" width="726" height="99" loading="lazy" alt="تقديرات حجم الأثر في SPSS: Hedges g الكلي -0.377، 95% CI من -0.505 إلى -0.250، p < .001."></a><figcaption>Effect Size Estimates: الأثر الكلي مع 95% CI وقيمة p.</figcaption></figure><div class="four"><div><span class="n">1</span><h3>الأثر الكلي</h3><p>Hedges' g = <strong>−0.38</strong>: توتر أقل بنحو 0.38 انحراف معياري مع العلاج.</p></div><div><span class="n">2</span><h3>95% CI</h3><p><strong>−0.51 إلى −0.25</strong>. لا تتضمن الصفر.</p></div><div><span class="n">3</span><h3>قيمة p</h3><p>Z = −5.79، p <strong>&lt; .001</strong>.</p></div><div><span class="n">4</span><h3>الحجم</h3><p>صغير إلى متوسط (0.2 صغير، 0.5 متوسط).</p></div></div>
+<h2 id="forest">الخطوة 3. اقرأ forest plot</h2>
+<figure class="sx"><a href="/assets/course/v2/l13-forest.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-forest.jpg" width="760" height="421" loading="lazy" alt="Forest plot في SPSS لـ 12 دراسة مع معيّن كلي عند -0.38."></a><figcaption>Forest plot. كل مربع دراسة (مربع أكبر = وزن أكبر)، وكل خط هو 95% CI لها. المعيّن هو النتيجة الكلية.</figcaption></figure>
+<ul>
+<li><strong>يسار الصفر:</strong> خفّض العلاج التوتر. معظم المربعات على اليسار.</li>
+<li><strong>خطوط تعبر الصفر:</strong> تلك الدراسة وحدها لم تكن دالة (مثل Chen 2017 و Jensen 2022).</li>
+<li><strong>Andersen 2015</strong> هي الدراسة الوحيدة التي تشير إلى الاتجاه الآخر (g = 0.11)، بخط عريض: دراسة صغيرة غير مؤكدة.</li>
+<li><strong>المعيّن</strong> يقع بوضوح يسار الصفر: معًا، تعطي الدراسات إجابة واضحة لم تستطع معظمها تقديمها وحدها.</li>
+</ul>
+<h2 id="het">الخطوة 4. هل تتفق الدراسات؟ (التغاير)</h2>
+<p>اقرأ الأسطر تحت forest plot: Q = 15.76، df = 11، p = .15، و<strong>I² = 30%</strong> (يكتبها SPSS هكذا 0.30).</p>
+<div class="tw"><table class="tt"><thead><tr><th>I²</th><th>المعنى (دليل تقريبي)</th></tr></thead><tbody>
+<tr><th>0% إلى 40%</th><td>قد لا يكون مهمًا</td></tr><tr><th>30% إلى 60%</th><td>متوسط</td></tr><tr><th>50% إلى 90%</th><td>جوهري</td></tr><tr><th>75% إلى 100%</th><td>كبير</td></tr>
+</tbody></table></div>
+<p>هنا I² = 30% واختبار Q غير دال: الدراسات متفقة بشكل معقول.</p>
+<h2 id="bias">الخطوة 5. هل ينقص شيء؟ (تحيز النشر)</h2>
+<figure class="sx"><a href="/assets/course/v2/l13-funnel.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-funnel.jpg" width="760" height="483" loading="lazy" alt="Funnel plot في SPSS لـ 12 دراسة."></a><figcaption>Funnel plot: الدراسات الكبيرة في الأعلى، والصغيرة في الأسفل. بدون تحيز تشكّل النقاط قمعًا متماثلًا.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l13-egger.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l13-egger.jpg" width="748" height="180" loading="lazy" alt="اختبار Egger في SPSS: intercept -0.890، p = .075."></a><figcaption>اختبار Egger: اقرأ Sig. في صف (Intercept).</figcaption></figure>
+<p>يبدو القمع متماثلًا إلى حد كبير، ويعطي اختبار Egger قيمة p = .075، أكبر من .05: <strong>لا علامة واضحة</strong> على تحيز النشر. ومع 12 دراسة فقط، قوة هذه الفحوص ضعيفة، فاذكر ذلك.</p>
+<blockquote class="apa">أظهر تحليل تلوي بنموذج التأثيرات العشوائية (REML) لـ 12 دراسة أن التدخل خفّض التوتر مقارنة بالمجموعة الضابطة، Hedges' g = −0.38، 95% CI [−0.51، −0.25]، z = −5.79، p &lt; .001. كان التغاير منخفضًا إلى متوسط (Q(11) = 15.76، p = .15، I² = 30%، τ² = 0.02). وكان funnel plot متماثلًا تقريبًا، ولم يشر اختبار Egger إلى آثار الدراسات الصغيرة (p = .075).</blockquote>
+<h2 id="mistakes">الأخطاء الخمسة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>خلط التفاح بالبرتقال.</strong> اجمع فقط الدراسات التي تطرح السؤال نفسه بنتائج متشابهة.</li>
+<li><strong>التأثير الثابت افتراضيًا.</strong> استخدم التأثيرات العشوائية ما لم تكن الدراسات متطابقة عمليًا.</li>
+<li><strong>تجاهل التغاير.</strong> مع I² مرتفع، ابحث عن السبب (مجموعات فرعية، انحدار تلوي) قبل الوثوق بالمتوسط.</li>
+<li><strong>اختبار Egger مع أقل من 10 دراسات.</strong> قوته ضعيفة جدًا. صِف القمع بدلًا منه.</li>
+<li><strong>عدم تقييم خطر التحيز.</strong> التحليل التلوي لدراسات متحيزة يعطي إجابة دقيقة لكنها خاطئة.</li>
+</ol>
+<h2 id="exercises">تدرّب: 3 تمارين مع الحلول</h2>
+<div class="ex"><h3>التمرين 1. الوزن الأكبر</h3><p>في forest plot، أي دراسة لها الوزن الأكبر، ولماذا؟</p><details class="q"><summary>اعرض الحل</summary><p><strong>Dubois 2017</strong> (10.64%). فيها 170 مشاركًا وتقدير دقيق. الدراسات الأكبر والأدق تحصل على وزن أكبر.</p></details></div><div class="ex"><h3>التمرين 2. اقرأ I²</h3><p>تحليل تلوي آخر يذكر I² = 82%. ماذا يعني، وماذا ستفعل؟</p><details class="q"><summary>اعرض الحل</summary><p>تغاير كبير: الدراسات تختلف كثيرًا. لا تكتفِ بذكر المتوسط: ابحث عن الأسباب (المجتمع، الجرعة، خطر التحيز) بتحليل المجموعات الفرعية أو الانحدار التلوي، وفسّر الأثر المجمّع بحذر.</p></details></div><div class="ex"><h3>التمرين 3. دراسة واحدة</h3><p>دراسة Chen 2017 لها g = −0.15، 95% CI [−0.59، 0.29]. هل كانت دالة وحدها؟</p><details class="q"><summary>اعرض الحل</summary><p>لا: فترة الثقة تتضمن الصفر. ومع ذلك تسهم في النتيجة الكلية، وهي دالة. ولهذا بالضبط نُجري التحليلات التلوية.</p></details></div>
+<h2 id="maths">للفضوليين: المعادلات</h2>
+<details class="q math"><summary>اعرض المعادلات</summary>
+<p><strong>Hedges' g</strong> لدراسة واحدة (J يصحح تحيز العينات الصغيرة):</p>
+<div class="eq" dir="ltr">\[ g = J \times \frac{\bar{x}_T - \bar{x}_C}{s_p}, \qquad J = 1 - \frac{3}{4(n_T + n_C) - 9} \]</div>
+<p><strong>التقدير المجمّع بالتأثيرات العشوائية:</strong> تُوزن كل دراسة بـ \(w_i = 1/(v_i + \tau^2)\)، حيث \(v_i\) تباينها و\(\tau^2\) التباين بين الدراسات.</p>
+<div class="eq" dir="ltr">\[ \hat{\theta} = \frac{\sum w_i\, g_i}{\sum w_i} \qquad I^2 = \frac{Q - df}{Q} = \frac{15.76 - 11}{15.76} = 30\% \]</div>
+</details>
+<h2 id="faq">أسئلة شائعة</h2><details class="q"><summary>هل يمكنني إجراء تحليل تلوي بدراستين؟</summary><p>تقنيًا نعم، لكن مع عدد قليل جدًا من الدراسات لا يكون تقدير التأثيرات العشوائية والتغاير موثوقين. صِفهما سرديًا إذا اختلفتا كثيرًا.</p></details><details class="q"><summary>SPSS أم R أم RevMan؟</summary><p>كلها تعطي النتائج الأساسية نفسها. أصبح لدى SPSS 28 وما بعده قائمة كاملة للتحليل التلوي؛ و R (metafor) هو الأكثر مرونة.</p></details><details class="q"><summary>ما الذي يسبق التحليل التلوي؟</summary><p>مراجعة منهجية: بروتوكول مسجّل، وبحث شامل، وفرز، واستخراج بيانات، وتقييم خطر التحيز. التحليل التلوي هو الخطوة الأخيرة.</p></details><h2 id="refs">المراجع</h2><ul class="refs" dir="ltr"><li>Borenstein, M., Hedges, L. V., Higgins, J. P. T., &amp; Rothstein, H. R. (2021). <em>Introduction to meta-analysis</em> (2nd ed.). Wiley.</li><li>Egger, M., Davey Smith, G., Schneider, M., &amp; Minder, C. (1997). Bias in meta-analysis detected by a simple, graphical test. <em>BMJ, 315</em>(7109), 629–634. https://doi.org/10.1136/bmj.315.7109.629</li><li>Higgins, J. P. T., &amp; Thompson, S. G. (2002). Quantifying heterogeneity in a meta-analysis. <em>Statistics in Medicine, 21</em>(11), 1539–1558. https://doi.org/10.1002/sim.1186</li><li>Higgins, J. P. T., Thomas, J., Chandler, J., Cumpston, M., Li, T., Page, M. J., &amp; Welch, V. A. (Eds.). (2019). <em>Cochrane handbook for systematic reviews of interventions</em> (2nd ed.). Wiley. https://doi.org/10.1002/9781119536604</li></ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/hajm-al-ayyina/">الدرس 12: حجم العينة والقوة الإحصائية</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 

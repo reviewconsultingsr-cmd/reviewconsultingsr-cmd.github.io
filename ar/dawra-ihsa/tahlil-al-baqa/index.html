@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كابلان-ماير وانحدار كوكس في SPSS: تحليل البقاء</title>
-<meta name="description" content="تحليل البقاء في SPSS: منحنيات كابلان-ماير، الوسيط الزمني، اختبار لوغ-رانك ونسبة الخطر من انحدار كوكس، التفسير وكتابة APA. درس فيديو مجاني.">
+<title>كابلان-ماير وانحدار كوكس في SPSS بشرح مبسّط</title>
+<meta name="description" content="تحليل البقاء في SPSS بكلمات بسيطة: الأحداث، الرقابة (censoring)، منحنيات Kaplan-Meier، اختبار log-rank ونسب الخطر من انحدار Cox، مع الكتابة بأسلوب APA وملف مجاني وتمارين.">
 <link rel="canonical" href="https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-al-baqa/">
 <link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/">
 <link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/mathima-statistikis/analysi-epiviosis/">
@@ -13,11 +13,11 @@
 <link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/statistics-course/survival-analysis-kaplan-meier-cox/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-al-baqa/">
-<meta property="og:title" content="كابلان-ماير وانحدار كوكس في SPSS: تحليل البقاء">
-<meta property="og:description" content="تحليل البقاء في SPSS: منحنيات كابلان-ماير، الوسيط الزمني، اختبار لوغ-رانك ونسبة الخطر من انحدار كوكس، التفسير وكتابة APA. درس فيديو مجاني.">
+<meta property="og:title" content="كابلان-ماير وانحدار كوكس في SPSS بشرح مبسّط">
+<meta property="og:description" content="تحليل البقاء في SPSS بكلمات بسيطة: الأحداث، الرقابة (censoring)، منحنيات Kaplan-Meier، اختبار log-rank ونسب الخطر من انحدار Cox، مع الكتابة بأسلوب APA وملف مجاني وتمارين.">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="Review Consulting">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-al-baqa/#lesson", "name": "الدرس 8: تحليل البقاء، كابلان-ماير وكوكس", "description": "تحليل البقاء في SPSS: منحنيات كابلان-ماير، الوسيط الزمني، اختبار لوغ-رانك ونسبة الخطر من انحدار كوكس، التفسير وكتابة APA. درس فيديو مجاني.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "غادر مريض الدراسة في الشهر 18 دون أن يقع الحدث. كيف نرمزه؟", "acceptedAnswer": {"@type": "Answer", "text": "الزمن = 18، الحالة = 0 (مراقَب)."}}, {"@type": "Question", "name": "يعطي كوكس HR = 0.70 (فترة ثقة 95% من 0.55 إلى 0.89). ماذا يعني؟", "acceptedAnswer": {"@type": "Answer", "text": "للمجموعة المعالَجة خطر أقل بنحو 30% في أي وقت، وفترة الثقة لا تتضمن 1، فالنتيجة دالة إحصائيًا."}}, {"@type": "Question", "name": "تتقاطع منحنيات كابلان-ماير لمجموعتين. ماذا نفحص؟", "acceptedAnswer": {"@type": "Answer", "text": "افتراض الخطر التناسبي، والأرجح أنه منتهك، فقد تكون نسبة خطر واحدة مضللة."}}, {"@type": "Question", "name": "ما الرقابة؟", "acceptedAnswer": {"@type": "Answer", "text": "يكون المريض مراقَبًا عندما لا يقع الحدث حتى آخر متابعة له، ويُحتسب زمنه حتى تلك النقطة."}}, {"@type": "Question", "name": "كيف أفحص الخطر التناسبي في SPSS؟", "acceptedAnswer": {"@type": "Answer", "text": "بمخططات log-minus-log (Plots في Cox Regression مع العامل في Separate Lines) أو بمتغير مرتبط بالزمن."}}, {"@type": "Question", "name": "لماذا لا يظهر الوسيط؟", "acceptedAnswer": {"@type": "Answer", "text": "إذا وقع الحدث لأقل من نصف المجموعة لا يمكن تقدير الوسيط."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 8: تحليل البقاء، كابلان-ماير وكوكس", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-al-baqa/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "@id": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-al-baqa/#lesson", "name": "الدرس 10: تحليل البقاء", "description": "تحليل البقاء في SPSS بكلمات بسيطة: الأحداث، الرقابة (censoring)، منحنيات Kaplan-Meier، اختبار log-rank ونسب الخطر من انحدار Cox، مع الكتابة بأسلوب APA وملف مجاني وتمارين.", "inLanguage": "ar", "isAccessibleForFree": true, "learningResourceType": "Lesson", "isPartOf": {"@id": "https://reviewconsulting.eu/ar/dawra-ihsa/#course"}, "provider": {"@type": "Organization", "name": "Review Consulting", "url": "https://reviewconsulting.eu/"}, "timeRequired": "PT35M", "educationalLevel": "Beginner"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ما الفرق بين نسبة الخطر ونسبة الأرجحية؟", "acceptedAnswer": {"@type": "Answer", "text": "تقارن HR معدلات الأحداث عبر الزمن وتستخدم مدة متابعة كل شخص. وتقارن OR الأرجحيات عند نقطة واحدة وتتجاهل الزمن."}}, {"@type": "Question", "name": "Log-rank أم Breslow؟", "acceptedAnswer": {"@type": "Answer", "text": "Log-rank هو المعيار. يعطي Breslow وزنًا أكبر للأحداث المبكرة. اكتب log-rank ما لم يكن لديك سبب آخر."}}, {"@type": "Question", "name": "كيف أفحص تناسب المخاطر في SPSS؟", "acceptedAnswer": {"@type": "Answer", "text": "فحص بسيط: يجب ألا تتقاطع منحنيات Kaplan-Meier. والفحص الرسمي يضيف متغيرًا معتمدًا على الزمن (Analyze › Survival › Cox w/ Time-Dep Cov)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://reviewconsulting.eu/ar/"}, {"@type": "ListItem", "position": 2, "name": "دورة إحصاء مجانية", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/"}, {"@type": "ListItem", "position": 3, "name": "الدرس 10: تحليل البقاء", "item": "https://reviewconsulting.eu/ar/dawra-ihsa/tahlil-al-baqa/"}]}]}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%230E2038'/%3E%3Cpolygon points='100,30 124,66 76,66' fill='%2340C4B4'/%3E%3Cpolygon points='73,72 127,72 148,104 52,104' fill='%23F5F7FA'/%3E%3Cpolygon points='48,110 152,110 172,142 28,142' fill='%23F5F7FA' fill-opacity='.7'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Commissioner:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet">
@@ -317,6 +317,17 @@ details:not(.lsel)>summary:after{right:auto;left:6px}
 .toc ol{padding-right:22px;padding-left:0}
 ul,ol{padding-right:22px;padding-left:0}
 .ref,.refs li{direction:ltr;text-align:left}
+.eq{overflow-x:auto;margin:16px 0 20px;padding:12px 16px;background:#F1F4F7;border-inline-start:3px solid #40C4B4;border-radius:4px}
+.lo{margin:8px 0 40px;background:#E8F6F3;border-radius:6px;padding:26px 30px}.lo h2{font-size:26px;margin-bottom:12px}.lo ul{margin:0}.lo li{margin-bottom:6px}
+.dl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+.tip{background:#F1F4F7;padding:14px 18px;border-radius:4px}
+.rule{background:#FFF7E0;border-inline-start:4px solid #E3A008;padding:12px 18px;border-radius:4px;margin:16px 0}.rule p{margin:0}
+.steps li{margin-bottom:8px}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 26px}.four>div{border:1px solid #D6DDE6;border-radius:6px;padding:16px 18px}.four h3{margin:6px 0}.four p{margin:0;font-size:16px}.four .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E2038;color:#fff;font-weight:700}
+@media(max-width:600px){.four{grid-template-columns:1fr}}
+.ex{border:1px solid #D6DDE6;border-radius:6px;padding:18px 22px;margin:18px 0}.ex h3{margin-bottom:8px}
+.refs{padding-inline-start:0;list-style:none}.refs li{padding-inline-start:2em;text-indent:-2em;margin-bottom:10px;font-size:15.5px}
+.sx{text-align:center}.sx a{display:block;padding:10px 10px 0}.sx img{width:auto!important;max-width:100%;height:auto;margin:0 auto}.sx figcaption{text-align:start}
 </style>
 <style>.tw{overflow-x:auto;margin:20px 0}.tt{width:100%;border-collapse:collapse;min-width:560px;font-size:15.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--rule)}.tt thead th{border-bottom:1px solid var(--ink);color:var(--ink);font-weight:600}.tt tbody th{color:var(--ink);font-weight:600;width:26%}.tt td{color:var(--ink2)}.art h2{margin-top:44px}.art ul li,.art ol li{margin:6px 0}.tt th,.tt td{text-align:right}</style>
 <style>.ytw{margin:26px 0}.ytf{position:relative;display:block;width:100%;background:#0E2038;border-radius:10px;overflow:hidden;border:0;padding:0;cursor:pointer}.ytf.v{max-width:300px;aspect-ratio:9/16}.ytf.h{aspect-ratio:16/9}.ytf img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}.ytf span{position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;background:#c4302b;border-radius:12px}.ytf span:after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}.ytf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.ytf:focus-visible{outline:3px solid #40C4B4;outline-offset:2px}</style>
@@ -328,10 +339,11 @@ ul,ol{padding-right:22px;padding-left:0}
 <meta property="og:image:alt" content="Review Consulting: المراجعة المنهجية والتحليل التلوي ودعم الرسائل">
 <meta name="twitter:image" content="https://reviewconsulting.eu/img/og-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="كابلان-ماير وانحدار كوكس في SPSS: تحليل البقاء">
-<meta name="twitter:description" content="تحليل البقاء في SPSS: منحنيات كابلان-ماير، الوسيط الزمني، اختبار لوغ-رانك ونسبة الخطر من انحدار كوكس، التفسير وكتابة APA. درس فيديو مجاني.">
+<meta name="twitter:title" content="كابلان-ماير وانحدار كوكس في SPSS بشرح مبسّط">
+<meta name="twitter:description" content="تحليل البقاء في SPSS بكلمات بسيطة: الأحداث، الرقابة (censoring)، منحنيات Kaplan-Meier، اختبار log-rank ونسب الخطر من انحدار Cox، مع الكتابة بأسلوب APA وملف مجاني وتمارين.">
 <style id="nlpopfix">.nlpop{position:fixed;inset:0;z-index:200;background:rgba(14,32,56,.5);display:flex;align-items:center;justify-content:center;padding:18px}.nlpop[hidden]{display:none}.nlpop-box{position:relative;background:#fff;border-radius:6px;max-width:440px;width:100%;padding:36px 32px 28px;border-top:3px solid var(--teal-l)}.nlpop-x{position:absolute;top:8px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--slate);cursor:pointer}.nlpop h3{font-family:var(--serif);font-weight:500;font-size:24px;margin:0 0 8px}.nlpop p{margin:0 0 16px;color:var(--slate);font-size:15.5px}.nlpop form{gap:10px;position:relative}.nlpop .b{justify-self:stretch;text-align:center}.nlpop-s{font-size:13px!important;margin:12px 0 0!important}[dir=rtl] .nlpop-box{text-align:right}[dir=rtl] .nlpop-x{right:auto;left:12px}</style>
 <style>pre{background:#0E2038;color:#E6EDF5;border-radius:12px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.5;direction:ltr;text-align:left}.vw{margin:20px 0 30px}.vw .fr{position:relative;aspect-ratio:16/9;background:#0E2038;border-radius:12px;overflow:hidden}.vw iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lsn{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.lsn li{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid #d9e2ec;border-radius:12px}.lsn .n{flex:0 0 36px;height:36px;border-radius:50%;background:#40C4B4;color:#0E2038;font-weight:800;display:flex;align-items:center;justify-content:center}.lsn .s{margin-inline-start:auto;font-size:14px;color:#6b7a89}details.q{border:1px solid #d9e2ec;border-radius:10px;padding:12px 16px;margin:10px 0}details.q summary{cursor:pointer;font-weight:600}figure.sx{margin:22px 0;border:1px solid #d9e2ec;border-radius:12px;overflow:hidden;background:#fff}figure.sx img{display:block;width:100%;height:auto}figure.sx figcaption{padding:10px 14px;font-size:14px;color:#33475b;background:#f4f7fa}.note{font-size:14px;color:#6b7a89}blockquote.apa{margin:14px 0;padding:14px 18px;border-inline-start:4px solid #40C4B4;background:#f4f7fa;border-radius:8px;font-family:Georgia,serif}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]]}};</script><script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a><div class="pbar"><div class="pbar-in"><style>@media(max-width:520px){.pbar-in{padding:7px 12px!important}.pbar a{font-size:13px!important;padding:7px 11px!important;gap:6px!important}.pbar a svg{width:15px;height:15px}}</style><a class="pb-stat" href="/ar/dawra-ihsa/" style="background:#FFD166;margin-inline-end:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>دروس الإحصاء</span></a><a href="/portal/?lang=ar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>البوابة</span></a></div></div>
@@ -339,53 +351,82 @@ ul,ol{padding-right:22px;padding-left:0}
 <main id="main">
 
 <div class="hero"><div class="wrap">
-<div class="crumbs"><a href="/ar/">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 8: تحليل البقاء، كابلان-ماير وكوكس</div>
-<h1>الدرس 8: تحليل البقاء، كابلان-ماير وكوكس</h1>
-<p>عندما تكون النتيجة هي الزمن حتى وقوع حدث (وفاة، انتكاس، حمل)، لا يمر بعض الأشخاص بالحدث خلال المتابعة. يستخدم تحليل البقاء زمن الجميع، بما في ذلك هذه الحالات المراقَبة.</p>
-<div class="meta">دورة إحصاء مجانية · الدرس 8 من 9</div>
+<div class="crumbs"><a href="/?lang=ar">الرئيسية</a> › <a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> › الدرس 10: تحليل البقاء</div>
+<h1>الدرس 10: كم من الوقت حتى يحدث؟ (كابلان-ماير وانحدار كوكس)</h1>
+<p>كم من الوقت حتى ينسحب طالب، أو ينتكس مريض، أو يحدث حمل؟ عندما يكون الزمن مهمًا ولا يمر الجميع بالحدث أثناء المتابعة، تحتاج إلى تحليل البقاء. يشرحه هذا الدرس في SPSS بكلمات بسيطة.</p>
+<div class="meta">دورة إحصاء مجانية · الدرس 10 من 13 · نحو 35 دقيقة · البرنامج: IBM SPSS Statistics</div>
 </div></div>
 
 <section><div class="wrap art">
-<h2>الأفكار الرئيسية</h2>
-<ol><li><strong>متغيران.</strong> الزمن (حتى الحدث أو آخر متابعة) والحالة (1 = حدث، 0 = مراقَب).</li><li><strong>الرقابة.</strong> من فُقد من المتابعة أو بقي دون حدث حتى نهاية الدراسة يُعد مراقَبًا: نعرف أنه كان دون حدث حتى ذلك الوقت.</li><li><strong>كابلان-ماير.</strong> يرسم منحنى البقاء ويعطي الوسيط الزمني للبقاء. ويقارن اختبار لوغ-رانك المنحنيات بين المجموعات.</li><li><strong>انحدار كوكس.</strong> يعطي نسب خطر (HR) معدلة لمتغيرات أخرى. نسبة أقل من 1 تعني خطرًا أقل للحدث في أي وقت.</li><li><strong>الخطر التناسبي.</strong> يفترض كوكس ثبات نسبة الخطر عبر الزمن. نتحقق من ذلك (بواقي شونفيلد أو مخططات log-minus-log) ونكتب HR مع فترة الثقة 95%.</li></ol>
-<h2>مثال محلول في SPSS</h2>
-<p>متابعة 80 مريضًا (40 رعاية معتادة و 40 علاجًا جديدًا) حتى نحو 31 شهرًا؛ الزمن بالأشهر والحالة 1 = حدث، 0 = مراقَب.</p>
-<p class="note">نوافذ ومخرجات حقيقية من IBM SPSS Statistics. البيانات توضيحية لأغراض التعليم.</p>
-<figure class="sx"><img src="/assets/course/l8-kaplan-meier-dialog.jpg" width="856" height="536" loading="lazy" alt="Analyze › Survival › Kaplan-Meier: Time و Status مع Define Event = 1 والعلاج في Factor."><figcaption>Analyze › Survival › Kaplan-Meier: Time و Status مع Define Event = 1 والعلاج في Factor.</figcaption></figure><figure class="sx"><img src="/assets/course/l8-survival-curves.jpg" width="1100" height="649" loading="lazy" alt="منحنيات البقاء لكابلان-ماير؛ العلامات الصغيرة تمثل المرضى المراقَبين."><figcaption>منحنيات البقاء لكابلان-ماير؛ العلامات الصغيرة تمثل المرضى المراقَبين.</figcaption></figure><figure class="sx"><img src="/assets/course/l8-cox-hazard-ratios.jpg" width="1100" height="208" loading="lazy" alt="Cox Regression: قيمة Exp(B) هي نسبة الخطر مع فترة ثقة 95%."><figcaption>Cox Regression: قيمة Exp(B) هي نسبة الخطر مع فترة ثقة 95%.</figcaption></figure>
-<h3>كيف نقرأ المخرجات</h3>
-<ul><li><strong>الأحداث:</strong> 24 من 40 في الرعاية المعتادة و 18 من 40 مع العلاج الجديد.</li><li><strong>الوسيط الزمني للبقاء:</strong> 17.9 مقابل 24.9 شهرًا.</li><li><strong>لوغ-رانك:</strong> χ²(1) = 0.98، p = .322: لا فرق دال بين المنحنيين.</li><li><strong>كوكس:</strong> العلاج HR = 0.66، فترة ثقة [0.35، 1.25]، p = .201 بعد التعديل للعمر؛ العمر HR = 1.04 لكل سنة، p = .054.</li><li><strong>التفسير:</strong> التقدير يميل لصالح العلاج الجديد، لكن فترة الثقة تتضمن 1، فالبيانات متوافقة مع عدم وجود أثر.</li></ul>
-<h3>كتابة النتيجة بأسلوب APA</h3>
-<blockquote class="apa">بلغ الوسيط الزمني للبقاء 17.9 شهرًا مع الرعاية المعتادة و 24.9 شهرًا مع العلاج الجديد، لوغ-رانك χ²(1) = 0.98، p = .322. وبعد التعديل للعمر لم يرتبط العلاج ارتباطًا دالًا بخطر الحدث، HR = 0.66، فترة ثقة 95% [0.35، 1.25]، p = .201.</blockquote>
-<h3>أخطاء شائعة</h3>
-<ul><li>حذف المرضى المراقَبين من التحليل.</li><li>مقارنة متوسطات زمن المتابعة باختبار t.</li><li>تجاهل افتراض الخطر التناسبي.</li></ul>
-<h2>أي طريقة لبيانات الزمن حتى الحدث؟</h2>
-<div class="tw"><table class="tt"><thead><tr><th>السؤال</th><th>الطريقة</th><th>ما نكتبه</th></tr></thead><tbody><tr><th>وصف البقاء عبر الزمن</th><td>منحنى كابلان-ماير</td><td>الوسيط الزمني للبقاء (فترة ثقة 95%)، البقاء في أوقات محددة</td></tr><tr><th>مقارنة مجموعتين أو أكثر دون تعديل</th><td>اختبار لوغ-رانك</td><td>كاي تربيع، df، p</td></tr><tr><th>أثر معدل لمتغيرات أخرى</th><td>انحدار كوكس</td><td>HR، فترة ثقة 95%، p</td></tr><tr><th>فحص افتراض كوكس</th><td>بواقي شونفيلد أو log-minus-log</td><td>نتيجة الاختبار أو المخطط</td></tr></tbody></table></div>
-<h2>في SPSS</h2>
-<ol><li>Analyze › Survival › <strong>Kaplan-Meier</strong>.</li><li>ننقل الزمن إلى <strong>Time</strong> والحالة إلى <strong>Status</strong>، ثم نضغط <strong>Define Event</strong> ونكتب 1. والمجموعة إلى <strong>Factor</strong>.</li><li><strong>Compare Factor</strong>: نحدد Log rank. <strong>Options</strong>: نحدد Survival plot.</li><li>للآثار المعدلة: Analyze › Survival › <strong>Cox Regression</strong> بنفس Time و Status، والمتغيرات في Covariates.</li><li>في <strong>Options</strong> لانحدار كوكس نحدد CI for exp(B) ونقرأ Exp(B) على أنها نسبة الخطر.</li></ol>
-<h2>التحليل نفسه في R</h2>
-<pre><code>library(survival)
-fit &lt;- survfit(Surv(time, status) ~ group, data = df)
-fit; plot(fit)                                   # medians and curves
-survdiff(Surv(time, status) ~ group, data = df)  # log-rank test
 
-cx &lt;- coxph(Surv(time, status) ~ group + age, data = df)
-summary(cx)                                      # HR = exp(coef), 95% CI
-cox.zph(cx)                                      # proportional hazards check</code></pre>
-<h2>اختبر نفسك</h2>
-<details class="q"><summary>غادر مريض الدراسة في الشهر 18 دون أن يقع الحدث. كيف نرمزه؟</summary><p><strong>اعرض الإجابة:</strong> الزمن = 18، الحالة = 0 (مراقَب).</p></details>
-<details class="q"><summary>يعطي كوكس HR = 0.70 (فترة ثقة 95% من 0.55 إلى 0.89). ماذا يعني؟</summary><p><strong>اعرض الإجابة:</strong> للمجموعة المعالَجة خطر أقل بنحو 30% في أي وقت، وفترة الثقة لا تتضمن 1، فالنتيجة دالة إحصائيًا.</p></details>
-<details class="q"><summary>تتقاطع منحنيات كابلان-ماير لمجموعتين. ماذا نفحص؟</summary><p><strong>اعرض الإجابة:</strong> افتراض الخطر التناسبي، والأرجح أنه منتهك، فقد تكون نسبة خطر واحدة مضللة.</p></details>
-<h2>أسئلة شائعة</h2>
-<details class="q"><summary>ما الرقابة؟</summary><p>يكون المريض مراقَبًا عندما لا يقع الحدث حتى آخر متابعة له، ويُحتسب زمنه حتى تلك النقطة.</p></details>
-<details class="q"><summary>كيف أفحص الخطر التناسبي في SPSS؟</summary><p>بمخططات log-minus-log (Plots في Cox Regression مع العامل في Separate Lines) أو بمتغير مرتبط بالزمن.</p></details>
-<details class="q"><summary>لماذا لا يظهر الوسيط؟</summary><p>إذا وقع الحدث لأقل من نصف المجموعة لا يمكن تقدير الوسيط.</p></details>
-<h2>تدرّب</h2>
-<p>قدّر نسبة الخطر من المنحنيات المنشورة أو قيم p باستخدام <a href="/tools/hazard-ratio-calculator/">حاسبة نسبة الخطر</a> المجانية، واقرأ دليل <a href="/ar/dalil/taqdir-nisbat-al-khatar/">تقدير نسبة الخطر</a>.</p>
-<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/inhidar-lojisti/">الدرس 7: الانحدار اللوجستي</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/tahlil-talawi/">الدرس 9: التحليل التلوي</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
+<div class="lo"><h2>الدرس كله في 30 ثانية</h2><ul><li>تحتاج إلى عمودين: <strong>الزمن</strong> و<strong>الحدث</strong> (1 = حدث، 0 = مُراقَب/censored).</li><li>قارن المجموعات بـ <strong>منحنيات Kaplan-Meier</strong> و<strong>اختبار log-rank</strong>.</li><li>اضبط عدة متنبئات بـ <strong>انحدار Cox</strong>: اقرأ <strong>نسبة الخطر</strong>، Exp(B).</li><li>المهم هو عدد <strong>الأحداث</strong>، لا عدد الأشخاص.</li></ul></div>
+
+<h2 id="data">ما الذي تحتاجه</h2>
+<p>برنامج IBM SPSS Statistics وملف التدريب المجاني. كل دروس الدورة تستخدم الملف نفسه، فتنقر معنا وتحصل على أرقامنا نفسها تمامًا. يضم الملف 240 طالبًا في ثلاثة برامج (A وB وC)، مع درجات التوتر والقلق والنوم واستخدام وسائل التواصل الاجتماعي وإجابات استبيان والمعدل الدراسي.</p>
+<p class="note">البيانات مصنوعة لأغراض التعليم. ليسوا طلابًا حقيقيين.</p>
+<div class="dl">
+<a class="btn" href="/assets/course/data/student-wellbeing-study.sav" download>حمّل ملف التدريب (.sav)</a>
+<a class="btn ghost" href="/assets/course/data/student-wellbeing-study.csv" download>الملف نفسه بصيغة CSV</a>
+</div>
+<p>افتحه في SPSS من <strong>File › Open › Data</strong>.</p>
+<h2 id="words">خمس كلمات تحتاجها أولًا</h2>
+<div class="tw"><table class="tt"><thead><tr><th>الكلمة</th><th>ماذا تعني فعلًا</th><th>مثال من الحياة اليومية</th></tr></thead><tbody><tr><th>الحدث</th><td>الشيء الذي تنتظر وقوعه.</td><td>الانسحاب من البرنامج، الوفاة، الانتكاس، الحمل.</td></tr><tr><th>الزمن</th><td>مدة متابعة كل شخص حتى الحدث أو حتى توقفنا عن المتابعة.</td><td>عدد أشهر المتابعة.</td></tr><tr><th>مُراقَب (censored)</th><td>أشخاص لم يمروا بالحدث أثناء المتابعة. نعرف أنهم صمدوا <em>على الأقل</em> هذه المدة.</td><td>طالب ما زال مسجلًا عندما انتهت الدراسة.</td></tr><tr><th>منحنى البقاء (Kaplan-Meier)</th><td>درج يُظهر نسبة الأشخاص الذين ما زالوا «بلا حدث» مع مرور الوقت.</td><td>يبدأ من 100% وينزل درجة عند كل حدث.</td></tr><tr><th>نسبة الخطر (HR)</th><td>مدى سرعة وقوع الحدث في مجموعة مقارنة بأخرى.</td><td>HR = 0.5: نصف المعدل. HR = 2: ضعف المعدل.</td></tr></tbody></table></div>
+<h2 id="why">لماذا طريقة خاصة؟</h2>
+<p>تخيّل أنك تتابع طلابًا حتى سنتين وتعدّ من ينسحب. بعضهم التحق متأخرًا ولم يُتابَع إلا بضعة أشهر. إذا قارنت النسب المئوية فقط، تتجاهل أنهم أتيح لهم وقت أقل للانسحاب. يستخدم تحليل البقاء <strong>كلًا</strong> من: من مرّ بالحدث، و<strong>كم من الوقت</strong> تابعنا كل شخص.</p>
+<div class="rule"><p><strong>اختر طريقتك:</strong> مقارنة منحنيات البقاء بين مجموعات ← <strong>Kaplan-Meier + اختبار log-rank</strong>. عدة متنبئات معًا ← <strong>انحدار Cox</strong> (نسب الخطر).</p></div>
+<p>تحتاج إلى عمودين: <strong>الزمن</strong> (months_followed) و<strong>الحدث</strong> (dropout: 1 = انسحب، 0 = مُراقَب).</p>
+<h2 id="km">الخطوة 1. منحنيات Kaplan-Meier</h2>
+<p><strong>السؤال:</strong> هل ينسحب طلاب البرامج الثلاثة بمعدلات مختلفة؟</p>
+<ol class="steps"><li>انقر <strong>Analyze › Survival › Kaplan-Meier</strong>.</li><li>انقل <em>Months followed</em> إلى <strong>Time</strong> و<em>Dropped out</em> إلى <strong>Status</strong>. انقر <strong>Define Event</strong> واكتب <strong>1</strong>.</li><li>انقل <em>Study programme</em> إلى <strong>Factor</strong>.</li><li>انقر <strong>Compare Factor</strong>: حدد <strong>Log rank</strong>. انقر <strong>Options</strong>: حدد Survival plot. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l10-case-processing.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-case-processing.jpg" width="507" height="175" loading="lazy" alt="Case processing في SPSS: A 18 حدثًا، B 8، C 10."></a><figcaption>عدد الأحداث (الانسحابات) والطلاب المُراقَبين في كل برنامج.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l10-kaplan-meier.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-kaplan-meier.jpg" width="760" height="472" loading="lazy" alt="منحنيات البقاء Kaplan-Meier حسب البرنامج في SPSS."></a><figcaption>منحنيات Kaplan-Meier. كلما انخفض الخط، زاد عدد المنسحبين. العلامات الصغيرة طلاب مُراقَبون.</figcaption></figure>
+<p><strong>كيف تقرؤه:</strong> انسحب 18 من 80 طالبًا في البرنامج A، و8 في B، و10 في C. في الرسم، ينخفض خط البرنامج A أكثر من غيره. لا تنزل المنحنيات أبدًا تحت 50%، لذلك <strong>لا يمكن حساب الوسيط لزمن البقاء</strong> (يعرض SPSS نقطة): انسحب أقل من نصف الطلاب. اكتب بدلًا منه <strong>متوسط</strong> زمن البقاء.</p>
+<figure class="sx"><a href="/assets/course/v2/l10-means.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-means.jpg" width="760" height="216" loading="lazy" alt="متوسطات زمن البقاء في SPSS: A 19.8، B 22.0، C 21.5 شهرًا."></a><figcaption>متوسط زمن البقاء (بالأشهر) في كل برنامج.</figcaption></figure><figure class="sx"><a href="/assets/course/v2/l10-log-rank.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-log-rank.jpg" width="632" height="107" loading="lazy" alt="اختبار log-rank في SPSS: كاي تربيع 4.215، df 2، p = .122."></a><figcaption>اختبار log-rank: هل تختلف المنحنيات؟</figcaption></figure><div class="four"><div><span class="n">1</span><h3>الأحداث</h3><p>A <strong>18</strong>، B <strong>8</strong>، C <strong>10</strong> انسحابات من أصل 80 لكل برنامج.</p></div><div><span class="n">2</span><h3>متوسط الزمن</h3><p>A <strong>19.8</strong>، B <strong>22.0</strong>، C <strong>21.5</strong> شهرًا.</p></div><div><span class="n">3</span><h3>Log-rank</h3><p>χ²(2) = <strong>4.22</strong>، p = <strong>.122</strong>. غير دال.</p></div><div><span class="n">4</span><h3>العبرة</h3><p>فرق يبدو واضحًا، لكن هناك <strong>36 حدثًا</strong> فقط إجمالًا: عدد قليل جدًا لنكون متأكدين.</p></div></div><p class="tip"><strong>لماذا غير دال إذا كان A يبدو أسوأ؟</strong> في تحليل البقاء المهم هو عدد <em>الأحداث</em> لا عدد الأشخاص. 240 طالبًا مع 36 انسحابًا فقط دراسة صغيرة. «غير دال» هنا تعني «أدلة غير كافية»، لا «لا يوجد فرق».</p><blockquote class="apa">أظهر تحليل Kaplan-Meier أن 18 من 80 طالبًا في البرنامج A انسحبوا، مقارنة بـ 8 في البرنامج B و10 في البرنامج C (متوسط الزمن حتى الانسحاب 19.8 و22.0 و21.5 شهرًا على التوالي). لم يكن الفرق بين البرامج دالًا إحصائيًا، log-rank χ²(2) = 4.22، p = .122.</blockquote>
+<h2 id="cox">الخطوة 2. انحدار Cox</h2>
+<p>انحدار Cox يشبه الانحدار اللوجستي لكن لبيانات الزمن حتى الحدث. يعطي <strong>نسبة خطر</strong> لكل متنبئ مع تثبيت البقية.</p>
+<ol class="steps"><li>انقر <strong>Analyze › Survival › Cox Regression</strong>.</li><li>Time: <em>Months followed</em>. Status: <em>Dropped out</em>، Define Event: 1.</li><li>انقل <em>Study programme</em> و<em>Stress score, start of semester</em> إلى <strong>Covariates</strong>.</li><li>انقر <strong>Categorical</strong>: انقل البرنامج إليه، واختر Reference Category <strong>First</strong> (البرنامج A) وانقر Change.</li><li>انقر <strong>Options</strong>: حدد <strong>CI for exp(B)</strong>. OK.</li></ol><figure class="sx"><a href="/assets/course/v2/l10-cox.jpg" target="_blank" rel="noopener"><img src="/assets/course/v2/l10-cox.jpg" width="760" height="182" loading="lazy" alt="انحدار Cox في SPSS: البرنامج B HR .509، البرنامج C HR .633، التوتر HR 1.023."></a><figcaption>Variables in the Equation. اقرأ Exp(B) (نسبة الخطر) و Sig. و 95% CI.</figcaption></figure>
+<ul>
+<li><strong>البرنامج B مقابل A:</strong> HR = 0.51 [0.22، 1.18]، p = .117. نصف معدل الانسحاب، لكن CI تتضمن 1: غير دال.</li>
+<li><strong>البرنامج C مقابل A:</strong> HR = 0.63 [0.29، 1.40]، p = .257. غير دال.</li>
+<li><strong>التوتر:</strong> HR = 1.02 لكل نقطة [0.99، 1.06]، p = .209. غير دال.</li>
+</ul>
+<div class="rule"><p>HR <strong>أكبر من 1</strong>: يقع الحدث أسرع. <strong>أقل من 1</strong>: أبطأ. إذا <strong>تضمنت</strong> 95% CI <strong>الرقم 1</strong>: غير دال.</p></div><blockquote class="apa">في انحدار Cox مع ضبط التوتر الأولي، كان خطر الانسحاب أقل في البرنامج B (HR = 0.51، 95% CI [0.22، 1.18]، p = .117) والبرنامج C (HR = 0.63، 95% CI [0.29، 1.40]، p = .257) مقارنة بالبرنامج A، لكن أيًا من الفرقين لم يكن دالًا إحصائيًا.</blockquote>
+<h2 id="syntax">اختصار: انسخ والصق</h2>
+<pre dir="ltr"><code>KM months_followed BY programme
+  /STATUS=dropout(1)
+  /PRINT MEAN
+  /PLOT SURVIVAL
+  /TEST LOGRANK
+  /COMPARE OVERALL POOLED.
+COXREG months_followed
+  /STATUS=dropout(1)
+  /CATEGORICAL=programme
+  /CONTRAST (programme)=Indicator(1)
+  /METHOD=ENTER programme stress_pre
+  /PRINT=CI(95).</code></pre>
+<h2 id="mistakes">الأخطاء الخمسة الأكثر شيوعًا</h2>
+<ol>
+<li><strong>معاملة المُراقَبين على أنهم «بلا حدث».</strong> ليسوا كذلك: نحن فقط توقفنا عن المتابعة. استخدم طرق تحليل البقاء.</li>
+<li><strong>كتابة الوسيط عندما لا يصل المنحنى أبدًا إلى 50%.</strong> اكتب المتوسط أو نسبة من بقوا بلا حدث عند وقت محدد.</li>
+<li><strong>ترميز الحدث بالعكس.</strong> يجب أن يكون Define Event القيمة التي تعني «حدث».</li>
+<li><strong>أحداث قليلة جدًا لـ Cox.</strong> قاعدة تقريبية: 10 أحداث لكل متنبئ. 36 حدثًا: لا أكثر من 3 متنبئات.</li>
+<li><strong>تجاهل افتراض تناسب المخاطر.</strong> يفترض Cox أن HR ثابت عبر الزمن. إذا تقاطعت المنحنيات، اطلب المساعدة.</li>
+</ol>
+<h2 id="exercises">تدرّب: تمرينان مع الحلول</h2>
+<div class="ex"><h3>التمرين 1. الجنس والانسحاب</h3><p>شغّل Kaplan-Meier مع <em>sex</em> كـ Factor واختبار log-rank.</p><details class="q"><summary>اعرض الحل</summary><p>الأحداث: النساء 18/142، الرجال 18/98. Log-rank χ²(1) = 0.91، <strong>p = .342</strong>. لا فرق دال.</p></details></div><div class="ex"><h3>التمرين 2. النوم والانسحاب</h3><p>شغّل انحدار Cox للانسحاب مع <em>sleep_hours</em> كمتغير مشترك وحيد.</p><details class="q"><summary>اعرض الحل</summary><p>HR = 0.75 لكل ساعة نوم إضافية، 95% CI [0.56، 1.01]، <strong>p = .058</strong>. كل ساعة نوم إضافية ترتبط بمعدل انسحاب أقل بنسبة 25%، لكن CI تتضمن الرقم 1 بالكاد: نتيجة حدّية وغير دالة. اكتبها بأمانة على هذا النحو.</p></details></div>
+<h2 id="maths">للفضوليين: المعادلات</h2>
+<details class="q math"><summary>اعرض المعادلات</summary>
+<p><strong>Kaplan-Meier:</strong> عند كل زمن حدث \(t_i\)، مع \(n_i\) شخصًا ما زالوا معرضين للخطر و\(d_i\) حدثًا:</p>
+<div class="eq" dir="ltr">\[ \hat{S}(t) = \prod_{t_i \le t} \left(1 - \frac{d_i}{n_i}\right) \]</div>
+<p><strong>نموذج Cox:</strong> خطر الشخص i هو خطر أساسي مضروب في أثر المتنبئات:</p>
+<div class="eq" dir="ltr">\[ h_i(t) = h_0(t)\, e^{b_1 x_1 + b_2 x_2} \qquad HR = e^{b} \]</div>
+<p>للبرنامج B: b = −0.676، إذن HR = e<sup>−0.676</sup> = 0.51.</p>
+</details>
+<h2 id="faq">أسئلة شائعة</h2><details class="q"><summary>ما الفرق بين نسبة الخطر ونسبة الأرجحية؟</summary><p>تقارن HR معدلات الأحداث عبر الزمن وتستخدم مدة متابعة كل شخص. وتقارن OR الأرجحيات عند نقطة واحدة وتتجاهل الزمن.</p></details><details class="q"><summary>Log-rank أم Breslow؟</summary><p>Log-rank هو المعيار. يعطي Breslow وزنًا أكبر للأحداث المبكرة. اكتب log-rank ما لم يكن لديك سبب آخر.</p></details><details class="q"><summary>كيف أفحص تناسب المخاطر في SPSS؟</summary><p>فحص بسيط: يجب ألا تتقاطع منحنيات Kaplan-Meier. والفحص الرسمي يضيف متغيرًا معتمدًا على الزمن (Analyze › Survival › Cox w/ Time-Dep Cov).</p></details><h2 id="refs">المراجع</h2><ul class="refs" dir="ltr"><li>Clark, T. G., Bradburn, M. J., Love, S. B., &amp; Altman, D. G. (2003). Survival analysis part I: Basic concepts and first analyses. <em>British Journal of Cancer, 89</em>(2), 232–238. https://doi.org/10.1038/sj.bjc.6601118</li><li>Cox, D. R. (1972). Regression models and life-tables. <em>Journal of the Royal Statistical Society: Series B (Methodological), 34</em>(2), 187–220. https://doi.org/10.1111/j.2517-6161.1972.tb00899.x</li><li>Kaplan, E. L., &amp; Meier, P. (1958). Nonparametric estimation from incomplete observations. <em>Journal of the American Statistical Association, 53</em>(282), 457–481. https://doi.org/10.1080/01621459.1958.10501452</li><li>Field, A. (2024). <em>Discovering statistics using IBM SPSS Statistics</em> (6th ed.). SAGE.</li></ul>
+
+<p><strong>الدرس السابق:</strong> <a href="/ar/dawra-ihsa/inhidar-lojisti/">الدرس 9: الانحدار اللوجستي</a></p><p><strong>الدرس التالي:</strong> <a href="/ar/dawra-ihsa/mawthuqiya-tahlil-ameli/">الدرس 11: الاستبيانات: الموثوقية والتحليل العاملي</a></p><p><a href="/ar/dawra-ihsa/">دورة إحصاء مجانية</a> · <a href="/ar/dalil/tahlil-ihsai-spss/">أي اختبار إحصائي أستخدم؟</a> · <a href="/ar/dalil/kitabat-al-ihsaat-apa/">قوالب APA لكل اختبار</a></p>
 <div class="box" style="margin-top:44px">
-<h2>هل تواجه صعوبة في التحليل؟</h2>
-<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، وتشغيله في SPSS أو R، وقراءة النتائج، وكتابتها بشكل صحيح. يبقى التحليل عملك. تقييم مجاني وسري خلال 48 ساعة.</p>
-<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/ar/#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">المساعدة في التحليل الإحصائي</a></div>
+<h2>هل تواجه صعوبة في تحليلك؟</h2>
+<p>نقدّم دعمًا منهجيًا فقط: نساعدك على اختيار الاختبار المناسب، ويمكننا مساعدتك في التحليل الإحصائي في SPSS، ونراجع النتائج وطريقة كتابتها بشكل صحيح. يبقى التحليل ملكك. احصل على تقييم مجاني وسري خلال 48 ساعة.</p>
+<div class="cta"><a class="btn" href="https://cal.com/reviewconsulting-jp5vvj/free-consultation" target="_blank" rel="noopener">احجز مكالمة مجانية لمدة 30 دقيقة</a><a class="btn ghost" href="/?lang=ar#contact">اطلب تقييمًا مجانيًا</a><a class="btn ghost" href="/ar/tahlil-ihsai/">مساعدة في التحليل الإحصائي</a></div>
 </div>
 </div></section>
 
