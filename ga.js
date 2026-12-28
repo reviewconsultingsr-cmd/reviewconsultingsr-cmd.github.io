@@ -52,6 +52,7 @@
   var T = {
     en: ['We use cookies from Google Analytics only to count visits and downloads, so we can improve the free tools. Nothing is counted unless you accept.', 'Accept', 'Decline'],
     el: ['Χρησιμοποιούμε cookies του Google Analytics μόνο για να μετράμε επισκέψεις και λήψεις, ώστε να βελτιώνουμε τα δωρεάν εργαλεία. Δεν μετράμε τίποτα αν δεν το αποδεχτείτε.', 'Αποδοχή', 'Απόρριψη'],
+    es: ['Usamos cookies de Google Analytics solo para contar visitas y descargas y así mejorar las herramientas gratuitas. No se cuenta nada sin tu consentimiento.', 'Aceptar', 'Rechazar'],
     fr: ['Nous utilisons des cookies Google Analytics uniquement pour compter les visites et les téléchargements, afin d’améliorer les outils gratuits. Rien n’est compté sans votre accord.', 'Accepter', 'Refuser'],
     ar: ['نستخدم ملفات تعريف الارتباط من Google Analytics فقط لعدّ الزيارات والتنزيلات لتحسين الأدوات المجانية. لا يتم عدّ أي شيء إلا بموافقتك.', 'موافق', 'رفض']
   }[lang] || null;

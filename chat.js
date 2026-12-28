@@ -25,6 +25,12 @@
       c2: 'Μπορείτε να επικοινωνήσετε μαζί μου με SMS ή WhatsApp για το αίτημά μου και για μελλοντικές υπηρεσίες (προαιρετικό).',
       note: 'Χρησιμοποιούμε το email και το κινητό σας για να απαντήσουμε στη συνομιλία. Μπορείτε να ζητήσετε τη διαγραφή τους οποτεδήποτε.',
       go: 'Έναρξη συνομιλίας', err: 'Συμπληρώστε όνομα, σωστό email και κινητό.', close: 'Κλείσιμο' },
+    es: { btn: 'Chatea con nosotros', title: 'Antes de empezar', intro: 'Deja tu nombre, correo y móvil para que podamos responderte, aunque salgas de la página.',
+      name: 'Nombre completo', email: 'Correo electrónico', phone: 'Móvil', code: 'Prefijo',
+      c1: 'Quiero recibir por correo la newsletter y las novedades sobre herramientas gratuitas (opcional).',
+      c2: 'Podéis contactarme por SMS o WhatsApp sobre mi solicitud y futuros servicios (opcional).',
+      note: 'Usamos tu correo y tu móvil para responder a tu mensaje. Puedes pedir que los eliminemos en cualquier momento.',
+      go: 'Iniciar chat', err: 'Introduce tu nombre, un correo válido y un número de móvil.', close: 'Cerrar' },
     fr: { btn: 'Discuter avec nous', title: 'Avant de commencer', intro: 'Laissez votre nom, votre e-mail et votre mobile pour que nous puissions vous répondre, même si vous quittez la page.',
       name: 'Nom et prénom', email: 'E-mail', phone: 'Mobile', code: 'Indicatif',
       c1: "Je souhaite recevoir la newsletter et les nouveaux outils gratuits par e-mail (facultatif).",
@@ -39,7 +45,7 @@
       go: 'ابدأ المحادثة', err: 'يرجى إدخال الاسم وبريد إلكتروني ورقم جوال صحيحين.', close: 'إغلاق' }
   };
   var T = L[lang] || L.en;
-  var defCode = { el: '+30', fr: '+33', ar: '+966' }[lang] || '';
+  var defCode = { el: '+30', es: '+34', fr: '+33', ar: '+966' }[lang] || '';
 
   var css = '#rc-chat{position:fixed;bottom:20px;' + (rtl ? 'left' : 'right') + ':20px;z-index:2147483000;display:flex;align-items:center;gap:8px;' +
     'background:#1C7A70;color:#fff;border:0;border-radius:28px;padding:12px 18px;font:600 15px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;' +
@@ -71,7 +77,7 @@
     b.setAttribute('aria-busy', 'true');
     var d = document, w = window, c = 'BrevoConversations';
     w.BrevoConversationsID = CHAT_ID;
-    w.BrevoConversationsSetup = { language: lang === 'fr' ? 'fr' : 'en' };
+    w.BrevoConversationsSetup = { language: lang === 'fr' || lang === 'es' ? lang : 'en' };
     w[c] = w[c] || function () { (w[c].q = w[c].q || []).push(arguments); };
     if (lead) {
       w[c]('updateIntegrationData', {
@@ -100,7 +106,7 @@
 
   /* ---- Free FAQ bot shown before the live chat ---- */
   var CAL = 'https://cal.com/reviewconsulting-jp5vvj/free-consultation';
-  var HOME = { el: '/el/', fr: '/fr/', ar: '/ar/' }[lang] || '/';
+  var HOME = { el: '/el/', es: '/es/', fr: '/fr/', ar: '/ar/' }[lang] || '/';
   var BOT = {
     en: { hi: 'Hi {n}! How can we help? Choose a topic:', sr: 'Systematic review or meta-analysis', th: 'Bachelor, master or PhD thesis', what: 'What exactly do you offer?', call: 'Book a free 30-minute call', human: 'Talk to a person', back: 'Other topics', assess: 'Request a free assessment',
       a_sr: 'We guide you step by step through the methods of your systematic review, scoping review or meta-analysis: the question (PICO), the protocol and PROSPERO, the search strategy, screening, risk of bias, synthesis and meta-analysis in R or SPSS, and reporting to PRISMA 2020. You do the work; we teach, check and give feedback.',
@@ -114,6 +120,12 @@
       a_what: 'Μόνο μεθοδολογική υποστήριξη: καθοδήγηση, εκπαίδευση και σχόλια στη μεθοδολογία της εργασίας σας. Δεν γράφουμε εργασίες, διπλωματικές, ανασκοπήσεις ή άρθρα για λογαριασμό άλλων. Η πρώτη αξιολόγηση είναι δωρεάν και εμπιστευτική.',
       a_call: 'Μπορείτε να διαλέξετε την ώρα που σας βολεύει για μια δωρεάν διαδικτυακή κλήση 30 λεπτών:',
       a_human: 'Ανοίγει η συνομιλία. Γράψτε την ερώτησή σας και θα σας απαντήσουμε εδώ ή με email, αν κλείσετε τη σελίδα.' },
+    es: { hi: '¡Hola {n}! ¿Cómo podemos ayudarte? Elige un tema:', sr: 'Revisión sistemática o metaanálisis', th: 'TFG, TFM o tesis doctoral', what: '¿Qué ofrecéis exactamente?', call: 'Reserva una llamada gratuita de 30 minutos', human: 'Hablar con una persona', back: 'Otros temas', assess: 'Solicita una evaluación gratuita',
+      a_sr: 'Te guiamos paso a paso en la metodología de tu revisión sistemática, scoping review o metaanálisis: la pregunta (PICO), el protocolo y PROSPERO, la estrategia de búsqueda, el cribado, el riesgo de sesgo, la síntesis y el metaanálisis en R o SPSS, y el informe según PRISMA 2020. El trabajo lo haces tú; nosotros formamos, revisamos y comentamos.',
+      a_th: 'Apoyamos TFG, TFM y tesis doctorales en la metodología: pregunta de investigación, diseño del estudio, tamaño de muestra, cuestionarios y su validez, análisis estadístico en SPSS o R, y comentarios sobre tus borradores.',
+      a_what: 'Solo apoyo metodológico: orientación, formación y comentarios sobre los métodos de tu trabajo. No escribimos tesis, trabajos, revisiones ni artículos por nadie. La primera evaluación es gratuita y confidencial.',
+      a_call: 'Elige la hora que mejor te venga para una llamada en línea gratuita de 30 minutos:',
+      a_human: 'Abriendo el chat. Escribe tu pregunta y te responderemos aquí, o por correo si sales de la página.' },
     fr: { hi: 'Bonjour {n} ! Comment pouvons-nous vous aider ? Choisissez un sujet :', sr: 'Revue systématique ou méta-analyse', th: 'Mémoire de licence, de master ou thèse', what: 'Que proposez-vous exactement ?', call: 'Réserver un appel gratuit de 30 minutes', human: 'Parler à une personne', back: 'Autres sujets', assess: 'Demander une évaluation gratuite',
       a_sr: "Nous vous guidons pas à pas dans la méthodologie de votre revue systématique, scoping review ou méta-analyse : la question (PICO), le protocole et PROSPERO, la stratégie de recherche, la sélection, le risque de biais, la synthèse et la méta-analyse sous R ou SPSS, et le rapport selon PRISMA 2020. Vous faites le travail ; nous formons, vérifions et commentons.",
       a_th: "Nous accompagnons les mémoires de licence et de master et les thèses sur la méthodologie : question de recherche, plan d'étude, taille d'échantillon, questionnaires et validité, analyse statistique sous SPSS ou R, et commentaires sur vos brouillons.",
@@ -129,7 +141,7 @@
   };
 
   function showBot(lead) {
-    var Q = ({ en:1, el:1, fr:1, ar:1 })[lang] ? BOT[lang] : BOT.en;
+    var Q = ({ en:1, el:1, es:1, fr:1, ar:1 })[lang] ? BOT[lang] : BOT.en;
     var old = document.getElementById('rc-pc'); if (old) old.remove();
     var box = el('div', { id: 'rc-pc', role: 'dialog', 'aria-modal': 'false', 'aria-labelledby': 'rc-pc-t' });
     var hd = el('header'); hd.appendChild(el('b', { id: 'rc-pc-t' }, 'Review Consulting'));

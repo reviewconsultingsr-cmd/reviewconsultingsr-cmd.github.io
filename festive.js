@@ -10,6 +10,7 @@
   var T = {
     en: ['Merry Christmas and happy holidays!', 'Happy New Year 2027!', 'Stop the snow', 'Start the snow'],
     el: ['Καλά Χριστούγεννα και καλές γιορτές!', 'Καλή χρονιά! Ευτυχισμένο το 2027!', 'Σταμάτημα χιονιού', 'Έναρξη χιονιού'],
+    es: ['¡Feliz Navidad y felices fiestas!', '¡Feliz Año Nuevo 2027!', 'Detener la nieve', 'Activar la nieve'],
     fr: ['Joyeux Noël et bonnes fêtes !', 'Bonne année 2027 !', 'Arrêter la neige', 'Relancer la neige'],
     ar: ['أطيب التمنيات بموسم أعياد سعيد', 'عام جديد سعيد 2027', 'إيقاف الثلج', 'تشغيل الثلج']
   };
