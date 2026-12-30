@@ -7,7 +7,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -18,7 +18,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -29,7 +29,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -40,7 +40,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -529,7 +529,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -540,7 +540,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -551,7 +551,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -562,7 +562,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3389,5 +3389,49 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poiotiki-posotiki-erevna/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/recherche-qualitative-quantitative/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-bahth-al-kammi-wal-nawi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/el/odigos/poiotiki-posotiki-erevna/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poiotiki-posotiki-erevna/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/recherche-qualitative-quantitative/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-bahth-al-kammi-wal-nawi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/fr/guide/recherche-qualitative-quantitative/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poiotiki-posotiki-erevna/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/recherche-qualitative-quantitative/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-bahth-al-kammi-wal-nawi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reviewconsulting.eu/ar/dalil/al-bahth-al-kammi-wal-nawi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://reviewconsulting.eu/el/odigos/poiotiki-posotiki-erevna/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reviewconsulting.eu/fr/guide/recherche-qualitative-quantitative/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://reviewconsulting.eu/ar/dalil/al-bahth-al-kammi-wal-nawi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reviewconsulting.eu/guides/qualitative-vs-quantitative-research/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
